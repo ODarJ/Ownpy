@@ -15842,5 +15842,24 @@
       ],
       "score": 0.76
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13029",
+    "raw_title": "Miracle in Cell No. 7",
+    "query": "Miracle in Cell No. 7",
+    "tmdb": {
+      "tmdb_id": 637920,
+      "tmdb_type": "movie",
+      "tmdb_title": "Miracle in Cell No. 7",
+      "tmdb_year": "2019",
+      "poster": "/bOth4QmNyEkalwahfPCfiXjNh1r.jpg",
+      "backdrop": "/inEy3A5OPgeYW4rjRiGycfEeQzA.jpg",
+      "overview": "Separated from his daughter, a father with an intellectual disability must prove his innocence when he is jailed for the death of a commander's child.",
+      "rating": 8.2,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

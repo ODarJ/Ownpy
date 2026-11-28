@@ -135394,5 +135394,93 @@
   "imdb 7.6 rotten tomatoes 34|": [
     "none",
     null
-  ]
+  ],
+  "b-e-s-t p-a-n-c-a-k-e-s i-n t-h-e c-o-u-n-t-y|2026": [
+    "none",
+    null
+  ],
+  "sob fbi sob|": [
+    "none",
+    null
+  ],
+  "sob fbi|": [
+    "none",
+    null
+  ],
+  "s-i-n-g-h v-s k-a-ur2|2026": [
+    "none",
+    null
+  ],
+  "gippy grewal shehnaaz gill singh vs kaur 2|": [
+    "none",
+    null
+  ],
+  "return of the skate|2025": [
+    "ok",
+    {
+      "tmdb_id": 1580501,
+      "tmdb_type": "movie",
+      "tmdb_title": "Return of the Skate",
+      "tmdb_year": "2025",
+      "poster": "/gY299IGnSqBCmi0VbWh1l1yzFPV.jpg",
+      "backdrop": "/jqLQwPHuBbppdSaOzMiGPrl9QG8.jpg",
+      "overview": "Fish-like aliens crash-land on Earth, trapped in a granny's jar—until a band's visit sparks a bizarre, smell-off war.",
+      "rating": 2.0,
+      "genre_ids": [
+        35,
+        10402,
+        878,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1580501": {
+    "backdrop_path": "/jqLQwPHuBbppdSaOzMiGPrl9QG8.jpg",
+    "trailer": ""
+  },
+  "secret window|2004": [
+    "ok",
+    {
+      "tmdb_id": 1586,
+      "tmdb_type": "movie",
+      "tmdb_title": "Secret Window",
+      "tmdb_year": "2004",
+      "poster": "/hvzw4wufKZkDCTPVeG71Z7pGfZh.jpg",
+      "backdrop": "/dBSYDUZpps3LWru7ofUZAYoFgUj.jpg",
+      "overview": "Mort Rainey, a writer just emerging from a painful divorce with his ex-wife, is stalked at his remote lake house by a psychotic stranger and would-be scribe who claims Rainey swiped his best story idea. But as Rainey endeavors to prove his innocence, he begins to question his own sanity.",
+      "rating": 6.562,
+      "genre_ids": [
+        9648,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1586": {
+    "backdrop_path": "/dBSYDUZpps3LWru7ofUZAYoFgUj.jpg",
+    "trailer": "https://www.youtube.com/watch?v=QboGT3v7c5A"
+  },
+  "before i fall|2017": [
+    "ok",
+    {
+      "tmdb_id": 397837,
+      "tmdb_type": "movie",
+      "tmdb_title": "Before I Fall",
+      "tmdb_year": "2017",
+      "poster": "/eowzonDJMCuNXoJGVkP9Z7oCmiM.jpg",
+      "backdrop": "/q0X5l5GfbqxKuof0XHEIuh94RKb.jpg",
+      "overview": "Samantha Kingston has everything. Then, everything changes. After one fateful night, she wakes up with no future at all. Trapped into reliving the same day over and over, she begins to question just how perfect her life really was.",
+      "rating": 6.966,
+      "genre_ids": [
+        18,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:397837": {
+    "backdrop_path": "/q0X5l5GfbqxKuof0XHEIuh94RKb.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ADj35gDqM90"
+  }
 }
