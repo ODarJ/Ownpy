@@ -15861,5 +15861,88 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13030",
+    "raw_title": "Inuyashiki",
+    "query": "Inuyashiki",
+    "tmdb": {
+      "tmdb_id": 447743,
+      "tmdb_type": "movie",
+      "tmdb_title": "Inuyashiki",
+      "tmdb_year": "2018",
+      "poster": "/lyqkQ6y7d4YGVQrRjtmGTRMVcDY.jpg",
+      "backdrop": "/xPdnOm3ATLWgxvRJXXUywp519zs.jpg",
+      "overview": "A middle-aged office worker encounters aliens and is gifted with alien technology and limitless powers.",
+      "rating": 7.678,
+      "genre_ids": [
+        28,
+        12,
+        878,
+        14
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13031",
+    "raw_title": "ဂဏန်းသင်္ချာပညာရှင်  John Nash ရဲ့ဖြစ်ရပ်မှန်",
+    "query": "A Beautiful Mind",
+    "tmdb": {
+      "tmdb_id": 453,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Beautiful Mind",
+      "tmdb_year": "2001",
+      "poster": "/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+      "backdrop": "/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+      "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "rating": 7.855,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13032",
+    "raw_title": "ဂျပန်ခေတ်က လူတိုင်းကိုလှည့်စားနိုင်တဲ့ ခါးပိုက်နှိုက်မလေး ဒိုဒိုဟီး",
+    "query": "100 Days of Deception",
+    "tmdb": {
+      "tmdb_id": 293607,
+      "tmdb_type": "tv",
+      "tmdb_title": "100 Days of Deception",
+      "tmdb_year": "2026",
+      "poster": "/bZHEU42QynnMrHUWK1Hhvj2cdPA.jpg",
+      "backdrop": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "rating": 8.7,
+      "genre_ids": [
+        10759,
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13037",
+    "raw_title": "Farming Life in Another World / Isekai Nonbiri Nouka (2023)",
+    "query": "Farming Life in Another World Isekai Nonbiri Nouka",
+    "tmdb": {
+      "tmdb_id": 196285,
+      "tmdb_type": "tv",
+      "tmdb_title": "Farming Life in Another World",
+      "tmdb_year": "2023",
+      "poster": "/n8rforZjHAB9uxqbwy7g6EdertA.jpg",
+      "backdrop": "/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg",
+      "overview": "After Hiraku dies of a serious illness, God brings him back to life, gives his health and youth back, and sends him to a fantasy world of his choice. In order to enjoy his second shot, God bestows upon him the almighty farming tool! Watch as Hiraku digs, chops, and ploughs in another world in this laidback farming fantasy!",
+      "rating": 7.751,
+      "genre_ids": [
+        16,
+        35,
+        10765
+      ],
+      "score": 0.73
+    }
   }
 ]
