@@ -135693,5 +135693,84 @@
   "details:movie:14621": {
     "backdrop_path": "/f4cilOhPkg90LfH8jgzNuuVx12H.jpg",
     "trailer": "https://www.youtube.com/watch?v=evA9nkdOhKU"
-  }
+  },
+  "ugly duckling ms. maeng|2026": [
+    "ok",
+    {
+      "tmdb_id": 1083624,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ugly Duckling Ms. Maeng",
+      "tmdb_year": "2026",
+      "poster": "/yhAFZCxc0PyI3r3nwIKxfcTpWAr.jpg",
+      "backdrop": "/jm7KYDb6VomYqJn28JOJ1yqcTDz.jpg",
+      "overview": "Ms. Maeng, a small-town teacher, unexpectedly joins the team responsible for creating South Korea’s most important exam: the College Scholastic Ability Test. She thought it would be all about academic prestige and scholarly debate but instead finds herself locked away under spy-level security, her phone confiscated and surrounded by office politics. Can this unlikely underdog turn test stress into test success, or just test everyone's patience?",
+      "rating": 6.333,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1083624": {
+    "backdrop_path": "/jm7KYDb6VomYqJn28JOJ1yqcTDz.jpg",
+    "trailer": ""
+  },
+  "7 -d-o-g-f|2026": [
+    "none",
+    null
+  ],
+  "c-l-a-y f-a-c-e|2026": [
+    "none",
+    null
+  ],
+  "the fly hollywood horror|": [
+    "none",
+    null
+  ],
+  "(gotham city) (matt hagen) (markos szabo) (dr. caitlyn corr)|": [
+    "none",
+    null
+  ],
+  "c-la-y f-a-c-e|": [
+    "none",
+    null
+  ],
+  "the boss baby (1 2)|": [
+    "none",
+    null
+  ],
+  "animation action adventure comedy family fantasy|": [
+    "none",
+    null
+  ],
+  "imdb 6.3 rotten tomatoes 53|": [
+    "none",
+    null
+  ],
+  "(jiangshi)|": [
+    "ok",
+    {
+      "tmdb_id": 1623769,
+      "tmdb_type": "movie",
+      "tmdb_title": "Jiangshi",
+      "tmdb_year": "",
+      "poster": null,
+      "backdrop": null,
+      "overview": "",
+      "rating": 0.0,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "mr. vampire (1 to 5)|": [
+    "none",
+    null
+  ],
+  "action comedy fantasy horror|": [
+    "none",
+    null
+  ]
 }
