@@ -135772,5 +135772,183 @@
   "action comedy fantasy horror|": [
     "none",
     null
-  ]
+  ],
+  "l-u-l-k|2026": [
+    "none",
+    null
+  ],
+  "crime dark comedy|": [
+    "none",
+    null
+  ],
+  "durk bitcoin|": [
+    "none",
+    null
+  ],
+  "hendrik influencer femke bauke|": [
+    "none",
+    null
+  ],
+  "w-a-s-t-e-l-a-n-dc-o-p|2026": [
+    "none",
+    null
+  ],
+  "wasteland|": [
+    "ok",
+    {
+      "tmdb_id": 13927,
+      "tmdb_type": "tv",
+      "tmdb_title": "Wasteland",
+      "tmdb_year": "1999",
+      "poster": "/o8MzVs8PMB930lm7W3xkGKxGBbt.jpg",
+      "backdrop": null,
+      "overview": "Six post-collegiate professionals in New York City bond as they struggle to make sense of pointless jobs and unrequited love.",
+      "rating": 7.8,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "wasteland cop|": [
+    "ok",
+    {
+      "tmdb_id": 1587535,
+      "tmdb_type": "movie",
+      "tmdb_title": "Wasteland Cop",
+      "tmdb_year": "2026",
+      "poster": "/9RXE3CdUXEHzFfsI9gKwdUhY3Hn.jpg",
+      "backdrop": "/8jKHWo8ZYFzyQ674jkymwRpXYhA.jpg",
+      "overview": "After avenging the death of his family, an ex-soldier wanders through a post-apocalyptic landscape fending off nomadic tribes that prey upon outsiders. During his travels he meets an odd group of survivors, who convince him to become the law in a land where there is no law.",
+      "rating": 0.0,
+      "genre_ids": [
+        878,
+        14,
+        28,
+        12,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "magical secret tour|2026": [
+    "ok",
+    {
+      "tmdb_id": 1624812,
+      "tmdb_type": "movie",
+      "tmdb_title": "Magical Secret Tour",
+      "tmdb_year": "2026",
+      "poster": "/rKoD1FRbeqTMt2NC6UY5DJhFYnw.jpg",
+      "backdrop": "/tZ1MeBzQl62eKq8qiQVDDkGImlB.jpg",
+      "overview": "A mother of two who suddenly learns of her husband’s embezzlement and crushing debts; a researcher buried in debt; and an unmarried, pregnant woman with no savings. Three women who seem to have nothing to do with crime cross paths by chance and, through gold smuggling, form an unexpected bond as partners in crime. As they seize money and freedom, a revenge game begins—one that allows each of them to reclaim and rebuild their lives. The sight of women who have long gone with the flow of life, choosing to take their fate into their own hands even if it means crossing the line into crime, shines with a dazzling intensity.",
+      "rating": 7.3,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1624812": {
+    "backdrop_path": "/tZ1MeBzQl62eKq8qiQVDDkGImlB.jpg",
+    "trailer": "https://www.youtube.com/watch?v=vcxWXv1QucA"
+  },
+  "portrait of a lady on fire|": [
+    "ok",
+    {
+      "tmdb_id": 531428,
+      "tmdb_type": "movie",
+      "tmdb_title": "Portrait of a Lady on Fire",
+      "tmdb_year": "2019",
+      "poster": "/2LquGwEhbg3soxSCs9VNyh5VJd9.jpg",
+      "backdrop": "/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+      "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+      "rating": 8.086,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "episode 16 the end|": [
+    "none",
+    null
+  ],
+  "fist of legend fist of legend (1994)|1994": [
+    "none",
+    null
+  ],
+  "thanyawzin l9p57bguz2lhymml|": [
+    "none",
+    null
+  ],
+  "'the island' (clone)|": [
+    "none",
+    null
+  ],
+  "the island|2005": [
+    "ok",
+    {
+      "tmdb_id": 1635,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Island",
+      "tmdb_year": "2005",
+      "poster": "/9MaZYEyFmQwNeDTxZGQEN8E0e4p.jpg",
+      "backdrop": "/zZZ1FDl5FPClZ9OnMrlaPA4Iuxv.jpg",
+      "overview": "In 2019, Lincoln Six-Echo is a resident of a seemingly \"Utopian\" but contained facility. Like all of the inhabitants of this carefully-controlled environment, Lincoln hopes to be chosen to go to The Island — reportedly the last uncontaminated location on the planet. But Lincoln soon discovers that everything about his existence is a lie.",
+      "rating": 6.693,
+      "genre_ids": [
+        28,
+        53,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1635": {
+    "backdrop_path": "/zZZ1FDl5FPClZ9OnMrlaPA4Iuxv.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pZsDzeJh4nU"
+  },
+  "2026 dc villain|": [
+    "none",
+    null
+  ],
+  "the witch the vvitch|2015": [
+    "none",
+    null
+  ],
+  "drama horror mystery|": [
+    "none",
+    null
+  ],
+  "imdb 7.4 rotten tomatoes 90|": [
+    "none",
+    null
+  ],
+  "valak|": [
+    "none",
+    null
+  ],
+  "the nun|2018": [
+    "ok",
+    {
+      "tmdb_id": 439079,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Nun",
+      "tmdb_year": "2018",
+      "poster": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
+      "backdrop": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
+      "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
+      "rating": 5.908,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:439079": {
+    "backdrop_path": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
+    "trailer": "https://www.youtube.com/watch?v=UvMVjwwZOF4"
+  }
 }
