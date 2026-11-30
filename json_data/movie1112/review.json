@@ -10075,5 +10075,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9283",
+    "raw_title": "🇲🇼🇲🇬🇲🇼🇲🇳🇲🇬🇲🇬ငွေသွင်းထုတ်  limit ထိတယ်ဆိုတာ လုံးဝ ( လုံးဝ ) မရှိ /  စိတ်ကြိုက်သွင်း စိတ်ကြိုက်ထုတ်  /  ဂိမ်း  ကန့်သတ် ပိတ်ပင် ထားခြင်း လုံးဝ မရှိတဲ့ ဂိမ်းဆိုက်ကြီးပါရှင့်",
+    "query": "limit",
+    "tmdb": {
+      "tmdb_id": 74662,
+      "tmdb_type": "tv",
+      "tmdb_title": "Limit",
+      "tmdb_year": "2013",
+      "poster": "/zErJYzJ97GynnIDsGEJmMGNI0Eq.jpg",
+      "backdrop": "/h0pwcIGChZr0xempK535Jg4oLiZ.jpg",
+      "overview": "Mizuki Konno is a high school student. She belongs to the the most powerful group in the class, which is led by Sakura Himezawa, so she can have a peaceful school life. One day, on the way to a school exchange event, a school bus driver becomes unconscious due to overwork. The bus goes off a cliff.",
+      "rating": 5.8,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9285",
+    "raw_title": "Kuman Thong: Black Magic Baby (2024)",
+    "query": "Kuman Thong",
+    "tmdb": {
+      "tmdb_id": 1289018,
+      "tmdb_type": "movie",
+      "tmdb_title": "Kuman Thong",
+      "tmdb_year": "2024",
+      "poster": "/kHfYnZFwLsEmWlhBe8Zbugstq7X.jpg",
+      "backdrop": "/vvHrlLIev64j1ABSWnf4SU3kKjw.jpg",
+      "overview": "This supernatural thriller based on Thai folklore features Cindy Miranda as a grieving mother who ventures into a mystic part of Thailand with hopes of reviving the son she had lost. What she gains instead is a curse that will drive the family she has left to madness.",
+      "rating": 10.0,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
   }
 ]
