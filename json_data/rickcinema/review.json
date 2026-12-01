@@ -15964,5 +15964,64 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13052",
+    "raw_title": "Crash Season 2: Fury Road (2026)",
+    "query": "Episode 5",
+    "tmdb": {
+      "tmdb_id": 553380,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sellig : Épisode 5",
+      "tmdb_year": "2018",
+      "poster": "/o6OSuTOBnhIygMCXxURKRNnl0Du.jpg",
+      "backdrop": "/lpClwPFYmbM6dviFaXvobmoJllm.jpg",
+      "overview": "",
+      "rating": 9.0,
+      "genre_ids": [],
+      "score": 0.72
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13053",
+    "raw_title": "\" Don \" (2006)",
+    "query": "VIP",
+    "tmdb": {
+      "tmdb_id": 4397,
+      "tmdb_type": "tv",
+      "tmdb_title": "V.I.P.",
+      "tmdb_year": "1998",
+      "poster": "/2pHBPVGn2DpYEAHBdT62nc0untt.jpg",
+      "backdrop": "/axanatjrKAXS34wMOBtwYjXTbAb.jpg",
+      "overview": "While attending a Hollywood premiere with a famous action star, a crazed fan pulls a gun—but her movie hunk turns into a coward, and it's Vallery who becomes the hero. Suddenly, she's thrown into a world of action and danger as owner of a Hollywood protection agency, Vallery Irons Protection (V.I.P.), taking risks to protect others at a price few are willing to pay.",
+      "rating": 5.31,
+      "genre_ids": [
+        10759,
+        35,
+        80
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13054",
+    "raw_title": "\"အာရှမူးယစ်မှောင်ခိုလောကကို အောင်မြင်စွာ သိမ်းပိုက်ပြီးနောက် ဥရောပတိုက်အထိ အင်ပါယာချဲ့ထွင်ဖို့ ခြေလှမ်းပြင်လာတဲ့ ဒွန်... ရဲတပ်ဖွဲ့၊ ပြိုင်ဘက် ရာဇဝတ်ဂိုဏ်းတွေနဲ့ ရိုးမားတို့ကြားမှာ ဘယ်လို ဉာဏ်ကစားပြီး ",
+    "query": "VIP",
+    "tmdb": {
+      "tmdb_id": 4397,
+      "tmdb_type": "tv",
+      "tmdb_title": "V.I.P.",
+      "tmdb_year": "1998",
+      "poster": "/2pHBPVGn2DpYEAHBdT62nc0untt.jpg",
+      "backdrop": "/axanatjrKAXS34wMOBtwYjXTbAb.jpg",
+      "overview": "While attending a Hollywood premiere with a famous action star, a crazed fan pulls a gun—but her movie hunk turns into a coward, and it's Vallery who becomes the hero. Suddenly, she's thrown into a world of action and danger as owner of a Hollywood protection agency, Vallery Irons Protection (V.I.P.), taking risks to protect others at a price few are willing to pay.",
+      "rating": 5.31,
+      "genre_ids": [
+        10759,
+        35,
+        80
+      ],
+      "score": 1.0
+    }
   }
 ]

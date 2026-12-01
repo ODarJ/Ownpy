@@ -14654,5 +14654,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/dreamnightanimemm/2951",
+    "raw_title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+    "query": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+    "tmdb": {
+      "tmdb_id": 313068,
+      "tmdb_type": "tv",
+      "tmdb_title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "tmdb_year": "2026",
+      "poster": "/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+      "backdrop": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+      "overview": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete.",
+      "rating": 9.167,
+      "genre_ids": [
+        16,
+        35,
+        10765
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/dreamnightanimemm/2954",
+    "raw_title": "Kaiju No.8 Narumi's week at work day 1 \"The Platoon Leaders Real Feelings\"",
+    "query": "Special",
+    "tmdb": {
+      "tmdb_id": 134119,
+      "tmdb_type": "tv",
+      "tmdb_title": "NHK Special",
+      "tmdb_year": "1989",
+      "poster": "/iwq8APBvbc0uxomBmeS3fLPBdtV.jpg",
+      "backdrop": "/4dhHFxtpM7v7ZLmcZpIQVLXg8jD.jpg",
+      "overview": "An NHK flagship program, centered around a diverse range of documentaries, delves into the dynamic shifts of society, politics and history, as well as the breathtaking wonders of the natural world.",
+      "rating": 8.0,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.78
+    }
   }
 ]
