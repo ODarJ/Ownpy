@@ -180379,5 +180379,164 @@
       ],
       "score": 1.0
     }
+  ],
+  "p-a-n-t-h-a-m|2026": [
+    "none",
+    null
+  ],
+  "p-a-p-i r-i-c-k-y: l-a p-e-l- -c-u-l-a|2026": [
+    "none",
+    null
+  ],
+  "noti|": [
+    "none",
+    null
+  ],
+  "6 betongame is giving away playstation 5 gta vi|": [
+    "none",
+    null
+  ],
+  "the whole world is already diving into gta vi, and we’re celebrating the release of this legendary game with epic prizes for our players! now it’s your chance to explore vice city on a brand-new playstation 5!|": [
+    "none",
+    null
+  ],
+  "what’s up for grabs|": [
+    "none",
+    null
+  ],
+  "lst place playstation 5 gta vi|": [
+    "none",
+    null
+  ],
+  "episode 3,4|": [
+    "none",
+    null
+  ],
+  "blue lock blue lock eleven ... u-20 sae itoshi|": [
+    "none",
+    null
+  ],
+  "nasa found-footage sci-fi|": [
+    "none",
+    null
+  ],
+  "apollo 18|2011": [
+    "ok",
+    {
+      "tmdb_id": 50357,
+      "tmdb_type": "movie",
+      "tmdb_title": "Apollo 18",
+      "tmdb_year": "2011",
+      "poster": "/4bLqU6YncqvKETzvPZPPoVrLUYM.jpg",
+      "backdrop": "/4HAF3vOCHnCwLD2jLS6MN57HQ2n.jpg",
+      "overview": "Officially, Apollo 17 was the last manned mission to the moon. But a year later in 1973, three American astronauts were sent on a secret mission to the moon funded by the US Department of Defense. What you are about to see is the actual footage which the astronauts captured on that mission. While NASA denies its authenticity, others say it's the real reason we've never gone back to the moon.",
+      "rating": 5.3,
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:50357": {
+    "backdrop_path": "/4HAF3vOCHnCwLD2jLS6MN57HQ2n.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-82qd_rCzOs"
+  },
+  "cruel summer (2021 2023)|": [
+    "none",
+    null
+  ],
+  "kate wallis jeanette turner kate|": [
+    "none",
+    null
+  ],
+  "kate jeanette|": [
+    "none",
+    null
+  ],
+  "ghosts: the possession of button house|2026": [
+    "ok",
+    {
+      "tmdb_id": 1643567,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ghosts: The Possession of Button House",
+      "tmdb_year": "2026",
+      "poster": "/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+      "backdrop": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+      "rating": 7.3,
+      "genre_ids": [
+        14,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1643567": {
+    "backdrop_path": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+    "trailer": "https://www.youtube.com/watch?v=iLKGXt5JHKk"
+  },
+  "dune: prophecy|2024": [
+    "ok",
+    {
+      "tmdb_id": 90228,
+      "tmdb_type": "tv",
+      "tmdb_title": "Dune: Prophecy",
+      "tmdb_year": "2024",
+      "poster": "/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+      "backdrop": "/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
+      "overview": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind.",
+      "rating": 7.216,
+      "genre_ids": [
+        10765,
+        18,
+        10759
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:90228": {
+    "backdrop_path": "/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=CzVHWNosS2o"
+  },
+  "the tiger's apprentice|2024": [
+    "ok",
+    {
+      "tmdb_id": 598387,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Tiger's Apprentice",
+      "tmdb_year": "2024",
+      "poster": "/64ZktFMmTzsm47wdsaMOID0DzcY.jpg",
+      "backdrop": "/jXDIBCyGPEqdxGi5M6eC0fL3xf4.jpg",
+      "overview": "After the death of his grandmother, Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from a mythical tiger named Hu and the other Zodiac animal warriors, Tom trains to take on an evil force that threatens humanity.",
+      "rating": 7.2,
+      "genre_ids": [
+        16,
+        10751,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:598387": {
+    "backdrop_path": "/jXDIBCyGPEqdxGi5M6eC0fL3xf4.jpg",
+    "trailer": "https://www.youtube.com/watch?v=GGJnmXpT3Og"
+  },
+  "dune collection|": [
+    "none",
+    null
+  ],
+  "imdb part 1 (8.0 10) part 2 (8.4 10)|": [
+    "none",
+    null
+  ],
+  "arrakis atreides|": [
+    "none",
+    null
+  ],
+  "paul atreides fremen|": [
+    "none",
+    null
   ]
 }
