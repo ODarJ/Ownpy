@@ -41107,5 +41107,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14664",
+    "raw_title": "Portrait of a lady on fire",
+    "query": "Portrait of a lady on fire",
+    "tmdb": {
+      "tmdb_id": 531428,
+      "tmdb_type": "movie",
+      "tmdb_title": "Portrait of a Lady on Fire",
+      "tmdb_year": "2019",
+      "poster": "/2LquGwEhbg3soxSCs9VNyh5VJd9.jpg",
+      "backdrop": "/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+      "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+      "rating": 8.086,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14667",
+    "raw_title": "Chloe",
+    "query": "Chloe",
+    "tmdb": {
+      "tmdb_id": 28211,
+      "tmdb_type": "movie",
+      "tmdb_title": "Chloe",
+      "tmdb_year": "2010",
+      "poster": "/b1SQETW5XglZb8eGnmb648lVANw.jpg",
+      "backdrop": "/yo7rPvwjHHYDM1bw4OgTZJY6QYP.jpg",
+      "overview": "Catherine and David Stewart are a well-to-do couple living in a posh area of Toronto, but all is not well in paradise. Catherine suspects that David is cheating on her, so she hires an escort named Chloe to meet David and see if he gives in to temptation — but events spin out of control when Chloe spills the details of her torrid encounters.",
+      "rating": 6.147,
+      "genre_ids": [
+        18,
+        53,
+        9648
+      ],
+      "score": 1.0
+    }
   }
 ]

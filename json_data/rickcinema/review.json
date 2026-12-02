@@ -16023,5 +16023,85 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13060",
+    "raw_title": "ဖြစ်ရပ်မှန်စစ်ကား ကြိုက်သူများအတွက်",
+    "query": "Paltan",
+    "tmdb": {
+      "tmdb_id": 540612,
+      "tmdb_type": "movie",
+      "tmdb_title": "Paltan",
+      "tmdb_year": "2018",
+      "poster": "/nQ9G7JjxM2NWyOrWfhgsTA6mBM7.jpg",
+      "backdrop": "/gOz8M6u6Fwv30hz2yBqKrGskfZo.jpg",
+      "overview": "A war drama based on the Indo-China War of 1962, JP Dutta's \"PALTAN\" focuses on the hard-hitting truth of India's relations with China, and how it is important to acknowledge that China, an enormous power in world politics, poses to be a huge threat to India.",
+      "rating": 6.0,
+      "genre_ids": [
+        10752,
+        18,
+        28
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13062",
+    "raw_title": "Crash Season 2: Fury Road (2026)",
+    "query": "Episode 6",
+    "tmdb": {
+      "tmdb_id": 1236102,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sellig : Épisode 6",
+      "tmdb_year": "2024",
+      "poster": "/m8DBekh9biDAJBB2R4CMjE7ifAy.jpg",
+      "backdrop": "/sJi920yZ5elcXtGKorhjeQw529a.jpg",
+      "overview": "",
+      "rating": 6.0,
+      "genre_ids": [
+        35
+      ],
+      "score": 0.72
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13063",
+    "raw_title": "Stephen Chow (စတီဖင်ချောင်) နဲ့ Wilson Lam တို့ရဲ့ကားလေး",
+    "query": "VIP",
+    "tmdb": {
+      "tmdb_id": 4397,
+      "tmdb_type": "tv",
+      "tmdb_title": "V.I.P.",
+      "tmdb_year": "1998",
+      "poster": "/2pHBPVGn2DpYEAHBdT62nc0untt.jpg",
+      "backdrop": "/axanatjrKAXS34wMOBtwYjXTbAb.jpg",
+      "overview": "While attending a Hollywood premiere with a famous action star, a crazed fan pulls a gun—but her movie hunk turns into a coward, and it's Vallery who becomes the hero. Suddenly, she's thrown into a world of action and danger as owner of a Hollywood protection agency, Vallery Irons Protection (V.I.P.), taking risks to protect others at a price few are willing to pay.",
+      "rating": 5.31,
+      "genre_ids": [
+        10759,
+        35,
+        80
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13065",
+    "raw_title": "Squid Game  (2024) Season 2",
+    "query": "Squid Game Season 2",
+    "tmdb": {
+      "tmdb_id": 1412113,
+      "tmdb_type": "movie",
+      "tmdb_title": "Squid Game: Making Season 2",
+      "tmdb_year": "2025",
+      "poster": "/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
+      "backdrop": "/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
+      "overview": "From set designs to character arcs, get exclusive cast and director interviews on how Season 2 of the globally most-watched series was brought to life.",
+      "rating": 8.316,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.84
+    }
   }
 ]

@@ -180538,5 +180538,265 @@
   "paul atreides fremen|": [
     "none",
     null
-  ]
+  ],
+  "t-h-e n-a-m-a-d-a s-t-o-r-y|2026": [
+    "none",
+    null
+  ],
+  "madhya pradesh|": [
+    "none",
+    null
+  ],
+  "i-n-s-e-c-t-a|2026": [
+    "none",
+    null
+  ],
+  "swallow|2023": [
+    "none",
+    null
+  ],
+  "(woo jihyun)|": [
+    "none",
+    null
+  ],
+  "( park mihyun)|": [
+    "none",
+    null
+  ],
+  "t-h-e s-u-b-s-t-i-t-u-t-e|2026": [
+    "none",
+    null
+  ],
+  "ai (aigc) sci-fi horror|": [
+    "none",
+    null
+  ],
+  "relate max system|": [
+    "none",
+    null
+  ],
+  "paltan|": [
+    "ok",
+    {
+      "tmdb_id": 540612,
+      "tmdb_type": "movie",
+      "tmdb_title": "Paltan",
+      "tmdb_year": "2018",
+      "poster": "/nQ9G7JjxM2NWyOrWfhgsTA6mBM7.jpg",
+      "backdrop": "/gOz8M6u6Fwv30hz2yBqKrGskfZo.jpg",
+      "overview": "A war drama based on the Indo-China War of 1962, JP Dutta's \"PALTAN\" focuses on the hard-hitting truth of India's relations with China, and how it is important to acknowledge that China, an enormous power in world politics, poses to be a huge threat to India.",
+      "rating": 6.0,
+      "genre_ids": [
+        10752,
+        18,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "(sikkim)|": [
+    "ok",
+    {
+      "tmdb_id": 265631,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sikkim",
+      "tmdb_year": "1971",
+      "poster": "/3BgBI2eLjq5avQhQE2s9cR1prQo.jpg",
+      "backdrop": "/kEbYIWjBF2CpaI9Z1GFByltBeDy.jpg",
+      "overview": "Satyajit Ray's poetic documentary was commissioned by the Chogyal (King) of Sikkim at a time when he felt the sovereignty of Sikkim was under threat from both China and India. Ray's documentary is about the sovereignty of Sikkim. The film was banned by the government of India when Sikkim merged with India in 1975. The ban was finally lifted by the Ministry of External Affairs in September 2010.  Preserved by the Academy Film Archive in 2007.",
+      "rating": 6.7,
+      "genre_ids": [
+        99
+      ],
+      "score": 1.0
+    }
+  ],
+  "thugs|2023": [
+    "ok",
+    {
+      "tmdb_id": 1021792,
+      "tmdb_type": "movie",
+      "tmdb_title": "Thugs",
+      "tmdb_year": "2023",
+      "poster": "/pZK0AkM2YT9dNjZfRaNWDu1kkuJ.jpg",
+      "backdrop": "/rkg6OMYoETz0M8hQIHQ64KVaS03.jpg",
+      "overview": "Sethu, along with his prison inmates, plots a plan to escape from the district jail of Nagercoil. Can these remand prisoners carry out their plan despite all the odds they face every day?",
+      "rating": 3.0,
+      "genre_ids": [
+        28,
+        53,
+        80,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1021792": {
+    "backdrop_path": "/rkg6OMYoETz0M8hQIHQ64KVaS03.jpg",
+    "trailer": ""
+  },
+  "stephen chow wilson lam|": [
+    "none",
+    null
+  ],
+  "my hero|1990": [
+    "none",
+    null
+  ],
+  "squid game|2021": [
+    "ok",
+    {
+      "tmdb_id": 93405,
+      "tmdb_type": "tv",
+      "tmdb_title": "Squid Game",
+      "tmdb_year": "2021",
+      "poster": "/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
+      "backdrop": "/2meX1nMdScFOoV4370rqHWKmXhY.jpg",
+      "overview": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a tempting prize awaits — with deadly high stakes.",
+      "rating": 7.8,
+      "genre_ids": [
+        10759,
+        9648,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:93405": {
+    "backdrop_path": "/2meX1nMdScFOoV4370rqHWKmXhY.jpg",
+    "trailer": "https://www.youtube.com/watch?v=oqxAJKy0ii4"
+  },
+  "way of the warrior kid|2026": [
+    "ok",
+    {
+      "tmdb_id": 1280115,
+      "tmdb_type": "movie",
+      "tmdb_title": "Way of the Warrior Kid",
+      "tmdb_year": "2026",
+      "poster": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "backdrop": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "rating": 7.98,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1280115": {
+    "backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ"
+  },
+  "no one will save you|2023": [
+    "ok",
+    {
+      "tmdb_id": 820609,
+      "tmdb_type": "movie",
+      "tmdb_title": "No One Will Save You",
+      "tmdb_year": "2023",
+      "poster": "/ehGIDAMaYy6Eg0o8ga0oqflDjqW.jpg",
+      "backdrop": "/zYlgqIpqJ1VAbvFhRhktAzIybVs.jpg",
+      "overview": "A lonely woman battles extraterrestrials who threaten her future while forcing her to face her past.",
+      "rating": 6.703,
+      "genre_ids": [
+        27,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:820609": {
+    "backdrop_path": "/zYlgqIpqJ1VAbvFhRhktAzIybVs.jpg",
+    "trailer": "https://www.youtube.com/watch?v=IcA02w6rm44"
+  },
+  "edge of tomorrow|2014": [
+    "ok",
+    {
+      "tmdb_id": 137113,
+      "tmdb_type": "movie",
+      "tmdb_title": "Edge of Tomorrow",
+      "tmdb_year": "2014",
+      "poster": "/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg",
+      "backdrop": "/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
+      "overview": "Major Bill Cage is an officer who has never seen a day of combat when he is unceremoniously demoted and dropped into combat. Cage is killed within minutes, managing to take an alpha alien down with him. He awakens back at the beginning of the same day and is forced to fight and die again... and again - as physical contact with the alien has thrown him into a time loop.",
+      "rating": 7.644,
+      "genre_ids": [
+        28,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:137113": {
+    "backdrop_path": "/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
+    "trailer": "https://www.youtube.com/watch?v=eb8wTIcGLgQ"
+  },
+  "the nights before christmas|2026": [
+    "ok",
+    {
+      "tmdb_id": 1773345,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Nights Before Christmas",
+      "tmdb_year": "2026",
+      "poster": "/313RVYAdotWQQRuUSrZj9CIoEdk.jpg",
+      "backdrop": "/1gGAmrqzDMQp393M548iGER60EA.jpg",
+      "overview": "When a magical wish traps him in an endless Christmas Eve, a man makes the most of his extra time while trying to win the heart of a woman who forgets him each morning.",
+      "rating": 8.5,
+      "genre_ids": [
+        10749,
+        35,
+        10770,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1773345": {
+    "backdrop_path": "/1gGAmrqzDMQp393M548iGER60EA.jpg",
+    "trailer": "https://www.youtube.com/watch?v=IktQuVhcgok"
+  },
+  "raangi|2022": [
+    "ok",
+    {
+      "tmdb_id": 618907,
+      "tmdb_type": "movie",
+      "tmdb_title": "Raangi",
+      "tmdb_year": "2022",
+      "poster": "/zld0TGM1hOzRrbzzzQWWXqqT8v5.jpg",
+      "backdrop": "/lYXoJWYLKyimbVVqzx54I7DN9Iy.jpg",
+      "overview": "Thaiyal Nayagi, a journalist from Chennai, happens to connect with a terrorist in Tunisia through a fake account in the name of her 16-year-old cousin, Sushmitha. Little she knew that this would put herself and her cousin in danger.",
+      "rating": 3.1,
+      "genre_ids": [
+        28,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:618907": {
+    "backdrop_path": "/lYXoJWYLKyimbVVqzx54I7DN9Iy.jpg",
+    "trailer": ""
+  },
+  "jeevan ya bheema con?|2026": [
+    "ok",
+    {
+      "tmdb_id": 1389153,
+      "tmdb_type": "movie",
+      "tmdb_title": "Jeevan Ya Bheema Con?",
+      "tmdb_year": "2026",
+      "poster": "/coVpkBLzTpnn8yb4jTLidhUe75D.jpg",
+      "backdrop": "/fGy0xjaVTPkNsfrnnvMUb9pBplc.jpg",
+      "overview": "Jeevan and Yojna are a couple drowning in debt who hatch an insurance scheme after crossing paths with Bheema, a stranger who bears a striking resemblance to Jeevan - but things spiral out of control when he turns out to be tangled up in a diamond smuggling racket.",
+      "rating": 10.0,
+      "genre_ids": [
+        80,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1389153": {
+    "backdrop_path": "/fGy0xjaVTPkNsfrnnvMUb9pBplc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=NFDfjNwsmV0"
+  }
 }
