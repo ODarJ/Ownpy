@@ -180798,5 +180798,334 @@
   "details:movie:1389153": {
     "backdrop_path": "/fGy0xjaVTPkNsfrnnvMUb9pBplc.jpg",
     "trailer": "https://www.youtube.com/watch?v=NFDfjNwsmV0"
-  }
+  },
+  "him: who gives me strength|2026": [
+    "ok",
+    {
+      "tmdb_id": 1589073,
+      "tmdb_type": "movie",
+      "tmdb_title": "HIM: Who Gives Me Strength",
+      "tmdb_year": "2025",
+      "poster": "/1zKJJKZJKk43b7aqoOHLVZ4u373.jpg",
+      "backdrop": "/idUJCwccRz6vA05V47hZbUU2Zqr.jpg",
+      "overview": "A master martial artist infiltrates Seiri High to dismantle a gang—but when he spots a hardworking teen targeted by the school bully, he recruits the kid in a deadly game that changes everything.",
+      "rating": 0.0,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1589073": {
+    "backdrop_path": "/idUJCwccRz6vA05V47hZbUU2Zqr.jpg",
+    "trailer": ""
+  },
+  "couture|2026": [
+    "ok",
+    {
+      "tmdb_id": 1390382,
+      "tmdb_type": "movie",
+      "tmdb_title": "Couture",
+      "tmdb_year": "2026",
+      "poster": "/pie2ouNdXYKEMXtF2Kvj0H4LzOr.jpg",
+      "backdrop": "/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
+      "overview": "An American filmmaker faces challenges and self-discovery as she arrives in Paris for Fashion Week on a life-and-death journey.",
+      "rating": 6.3,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1390382": {
+    "backdrop_path": "/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
+    "trailer": "https://www.youtube.com/watch?v=lSw01dbUFXg"
+  },
+  "t-h-e m-a-n w-i-t-h t-h-e b-a-g|2026": [
+    "none",
+    null
+  ],
+  "(arnold schwarzenegger) (awkwafina) (naughty list) (alan ritchson)|": [
+    "none",
+    null
+  ],
+  "(berkeley james) (heist)|": [
+    "none",
+    null
+  ],
+  "jingle all the way arnold schwarzenegger|": [
+    "none",
+    null
+  ],
+  "pacific rim uprising|2018": [
+    "ok",
+    {
+      "tmdb_id": 268896,
+      "tmdb_type": "movie",
+      "tmdb_title": "Pacific Rim: Uprising",
+      "tmdb_year": "2018",
+      "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
+      "backdrop": "/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
+      "overview": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns.",
+      "rating": 6.1,
+      "genre_ids": [
+        28,
+        14,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:268896": {
+    "backdrop_path": "/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
+    "trailer": "https://www.youtube.com/watch?v=8BAhwgjMvnM"
+  },
+  "scrooge|": [
+    "ok",
+    {
+      "tmdb_id": 13188,
+      "tmdb_type": "movie",
+      "tmdb_title": "Scrooge",
+      "tmdb_year": "1951",
+      "poster": "/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
+      "backdrop": "/bW9fKeoIbq4bDclZ4h9D5BqSqmX.jpg",
+      "overview": "Ebenezer Scrooge malcontentedly shuffles through life as a cruel, miserly businessman, until he is visited by three spirits on Christmas Eve who show him how his unhappy childhood and adult behavior has left him a selfish, lonely old man.",
+      "rating": 7.442,
+      "genre_ids": [
+        14,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "a christmas carol|2009": [
+    "ok",
+    {
+      "tmdb_id": 17979,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Christmas Carol",
+      "tmdb_year": "2009",
+      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
+      "backdrop": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+      "rating": 6.916,
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:17979": {
+    "backdrop_path": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=HqK7ETwEE94"
+  },
+  "the polar express|2004": [
+    "ok",
+    {
+      "tmdb_id": 5255,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Polar Express",
+      "tmdb_year": "2004",
+      "poster": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "backdrop": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+      "rating": 6.726,
+      "genre_ids": [
+        12,
+        16,
+        10751,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:5255": {
+    "backdrop_path": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "trailer": "https://www.youtube.com/watch?v=f0oyHtZiJJs"
+  },
+  "you can see everything|": [
+    "ok",
+    {
+      "tmdb_id": 1765072,
+      "tmdb_type": "movie",
+      "tmdb_title": "You Can See Everything",
+      "tmdb_year": "2026",
+      "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "rating": 8.422,
+      "genre_ids": [
+        99
+      ],
+      "score": 1.0
+    }
+  ],
+  "clayface|": [
+    "ok",
+    {
+      "tmdb_id": 1400940,
+      "tmdb_type": "movie",
+      "tmdb_title": "Clayface",
+      "tmdb_year": "2026",
+      "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "rating": 7.427,
+      "genre_ids": [
+        27,
+        53,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "the mosquito bowl|": [
+    "ok",
+    {
+      "tmdb_id": 1458300,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Mosquito Bowl",
+      "tmdb_year": "2026",
+      "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "rating": 7.484,
+      "genre_ids": [
+        10752,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "wicker|": [
+    "ok",
+    {
+      "tmdb_id": 1195803,
+      "tmdb_type": "movie",
+      "tmdb_title": "Wicker",
+      "tmdb_year": "2026",
+      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "rating": 7.6,
+      "genre_ids": [
+        10749,
+        14,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "pride and prejudice and zombies|2016": [
+    "ok",
+    {
+      "tmdb_id": 58431,
+      "tmdb_type": "movie",
+      "tmdb_title": "Pride and Prejudice and Zombies",
+      "tmdb_year": "2016",
+      "poster": "/jsJlOhVHiz1xXr36616EI8tJ4b2.jpg",
+      "backdrop": "/zrDODDwUG8Yen9JDbWcE0ACH5aT.jpg",
+      "overview": "A zombie outbreak has fallen upon the land in this reimagining of Jane Austen's classic tale of the tangled relationships between lovers from different social classes in 19th century England. Feisty heroine Elizabeth Bennet is a master of martial arts and weaponry and the handsome Mr. Darcy is a fierce zombie killer, yet the epitome of upper class prejudice. As the zombie outbreak intensifies, they must swallow their pride and join forces on the blood-soaked battlefield in order to conquer the undead once and for all.",
+      "rating": 6.166,
+      "genre_ids": [
+        10749,
+        27,
+        35,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:58431": {
+    "backdrop_path": "/zrDODDwUG8Yen9JDbWcE0ACH5aT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=y5N7OyoTCXg"
+  },
+  "krypton (2018 2019) season 1 2|": [
+    "none",
+    null
+  ],
+  "seg-el krypton seg house of el|": [
+    "none",
+    null
+  ],
+  "adam strange seg brainiac|": [
+    "none",
+    null
+  ],
+  "the man with the bag|2026": [
+    "ok",
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Man with the Bag",
+      "tmdb_year": "2026",
+      "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "rating": 6.222,
+      "genre_ids": [
+        10751,
+        35,
+        28,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1137888": {
+    "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+  },
+  "how the grinch stole christmas|2000": [
+    "ok",
+    {
+      "tmdb_id": 8871,
+      "tmdb_type": "movie",
+      "tmdb_title": "How the Grinch Stole Christmas",
+      "tmdb_year": "2000",
+      "poster": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
+      "backdrop": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "rating": 6.8,
+      "genre_ids": [
+        10751,
+        35,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:8871": {
+    "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+    "trailer": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs"
+  },
+  "servant of the people (2015 2019)|": [
+    "none",
+    null
+  ],
+  "vasyl holoborodko|": [
+    "none",
+    null
+  ],
+  "vasyl|": [
+    "ok",
+    {
+      "tmdb_id": 1685677,
+      "tmdb_type": "movie",
+      "tmdb_title": "Vasyl",
+      "tmdb_year": "1955",
+      "poster": "/4QgGjxyF4yQMaE9r1uRYyTSNB73.jpg",
+      "backdrop": null,
+      "overview": "Two lovers cannot be together—the girl’s authoritarian father refuses to approve the marriage. When the young man kills him, a third figure—the couple’s childhood best friend—rushes to take revenge. He is faced with a difficult choice.",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ]
 }
