@@ -181730,5 +181730,243 @@
   "thriller series|": [
     "none",
     null
+  ],
+  "c-h-i-l-d-r-e-n o-f h-e-a-v-e-n|2026": [
+    "none",
+    null
+  ],
+  "lump of sugar|2006": [
+    "ok",
+    {
+      "tmdb_id": 199697,
+      "tmdb_type": "movie",
+      "tmdb_title": "Lump of Sugar",
+      "tmdb_year": "2006",
+      "poster": "/eDOhsgVvJxIsEK993kU5nkL3BCw.jpg",
+      "backdrop": "/tf2JOaDb79pHL0G17oY9JlecY3l.jpg",
+      "overview": "The daughter of a poor rancher, Si-eun's only hope is to one day, become a jockey. With her mother passing away at her birth, her favorite horse, Chun-doong, has become not only her friend, but also a soul mate. She is devastated when Chun-doong is sold to another owner, but when they are reunited two years later they have a chance to create a miracle by teaming up in a race.",
+      "rating": 7.3,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:199697": {
+    "backdrop_path": "/tf2JOaDb79pHL0G17oY9JlecY3l.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Q_Sp98bTQpU"
+  },
+  "m-a-l-t-r-a-t-a-d-a|2026": [
+    "none",
+    null
+  ],
+  "maltratada|2026": [
+    "ok",
+    {
+      "tmdb_id": 1787995,
+      "tmdb_type": "movie",
+      "tmdb_title": "Maltratada",
+      "tmdb_year": "2026",
+      "poster": "/23S8uEmw4Eeqy5fyTTwh8vdG8L.jpg",
+      "backdrop": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
+      "overview": "",
+      "rating": 8.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1787995": {
+    "backdrop_path": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
+    "trailer": ""
+  },
+  "s-c-e-n-e|2026": [
+    "none",
+    null
+  ],
+  "aavesham|": [
+    "ok",
+    {
+      "tmdb_id": 1084812,
+      "tmdb_type": "movie",
+      "tmdb_title": "Aavesham",
+      "tmdb_year": "2024",
+      "poster": "/k5RWPaNjgRcNvGoawYaQHQwyctI.jpg",
+      "backdrop": "/sJa3WaCx3IyU7zkudlMs7lb13gt.jpg",
+      "overview": "Three college freshmen in Bangalore befriend an eccentric gangster to get revenge on their senior bullies.",
+      "rating": 7.475,
+      "genre_ids": [
+        35,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "two moons the sleepless (2012)|2012": [
+    "none",
+    null
+  ],
+  "(park han byul), (park jin joo), (kim ji suk)|": [
+    "none",
+    null
+  ],
+  "(ra mi ran)|": [
+    "none",
+    null
+  ],
+  "episode 10 preview images|": [
+    "none",
+    null
+  ],
+  "ghosty|2023": [
+    "ok",
+    {
+      "tmdb_id": 1043199,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ghosty",
+      "tmdb_year": "2023",
+      "poster": "/8VPfGQDBYA3fldv2C5Cxh3gQ3nR.jpg",
+      "backdrop": "/nEf8IiSdP1bJ097VnXyxfq9diPL.jpg",
+      "overview": "An inspector embarks on a mission to track down a gangster who was once in her father's custody several decades ago. However, her quest leads to a string of absurd events that not only jeopardise her mission but also put her life in danger.",
+      "rating": 4.5,
+      "genre_ids": [
+        35,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1043199": {
+    "backdrop_path": "/nEf8IiSdP1bJ097VnXyxfq9diPL.jpg",
+    "trailer": ""
+  },
+  "jeevan ya bheema con|2026": [
+    "ok",
+    {
+      "tmdb_id": 1389153,
+      "tmdb_type": "movie",
+      "tmdb_title": "Jeevan Ya Bheema Con?",
+      "tmdb_year": "2026",
+      "poster": "/coVpkBLzTpnn8yb4jTLidhUe75D.jpg",
+      "backdrop": "/fGy0xjaVTPkNsfrnnvMUb9pBplc.jpg",
+      "overview": "Jeevan and Yojna are a couple drowning in debt who hatch an insurance scheme after crossing paths with Bheema, a stranger who bears a striking resemblance to Jeevan - but things spiral out of control when he turns out to be tangled up in a diamond smuggling racket.",
+      "rating": 10.0,
+      "genre_ids": [
+        80,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "slot ads|": [
+    "none",
+    null
+  ],
+  "lsub-eks|": [
+    "none",
+    null
+  ],
+  "underwater|2020": [
+    "ok",
+    {
+      "tmdb_id": 443791,
+      "tmdb_type": "movie",
+      "tmdb_title": "Underwater",
+      "tmdb_year": "2020",
+      "poster": "/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
+      "backdrop": "/tya34K7D4jtDrVbvExyvTx97Aen.jpg",
+      "overview": "After an earthquake destroys their underwater station, six researchers must navigate two miles along the dangerous, unknown depths of the ocean floor to make it to safety in a race against time.",
+      "rating": 6.323,
+      "genre_ids": [
+        27,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:443791": {
+    "backdrop_path": "/tya34K7D4jtDrVbvExyvTx97Aen.jpg",
+    "trailer": "https://www.youtube.com/watch?v=jCFWEzIVILc"
+  },
+  "the package|2018": [
+    "ok",
+    {
+      "tmdb_id": 70220,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Package",
+      "tmdb_year": "2017",
+      "poster": "/7PGqU5uLWOoUST15ED161PHqZDr.jpg",
+      "backdrop": "/mUnRhfis2MHl7c69pyPRKGPZVzP.jpg",
+      "overview": "A group of strangers meet as part of a sightseeing tour in France, but end up learning more about one another than the tourist spots that they visit.",
+      "rating": 6.3,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:70220": {
+    "backdrop_path": "/mUnRhfis2MHl7c69pyPRKGPZVzP.jpg",
+    "trailer": ""
+  },
+  "to your island|2026": [
+    "ok",
+    {
+      "tmdb_id": 1724637,
+      "tmdb_type": "movie",
+      "tmdb_title": "To Your Island",
+      "tmdb_year": "2026",
+      "poster": "/goewchMbcsmo8xtM4tvTHpKA4oB.jpg",
+      "backdrop": "/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
+      "overview": "A paper crane from his ex-boyfriend, a fantasy island composed of his memory, a rabbit with amnesia, some are covered, traces of separation and love. The film is adapted from the Jinjiang Literature City novel \"To Your Island\".",
+      "rating": 6.5,
+      "genre_ids": [
+        10749,
+        16,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1724637": {
+    "backdrop_path": "/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
+    "trailer": ""
+  },
+  "eyes|2026": [
+    "ok",
+    {
+      "tmdb_id": 255613,
+      "tmdb_type": "tv",
+      "tmdb_title": "Eyes",
+      "tmdb_year": "2026",
+      "poster": "/oHhLK5Dxi1Jpe4weMF9iuRp5cHL.jpg",
+      "backdrop": "/q4BYjFASgKG7LdbjYfd0xxo0TSr.jpg",
+      "overview": "Tina Sebastian, a police officer investigates disturbing cases involving women. As the investigation progresses, mental health professionals join forces with the police to understand the psychology of stalkers, identify warning signs and prevent situations from escalating.",
+      "rating": 10.0,
+      "genre_ids": [
+        80,
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:255613": {
+    "backdrop_path": "/q4BYjFASgKG7LdbjYfd0xxo0TSr.jpg",
+    "trailer": "https://www.youtube.com/watch?v=h-Bb_-fCPXY"
+  },
+  "kick-ass collection (2010 2013)|": [
+    "none",
+    null
+  ],
+  "imdb 7.6 10 (part 1) 6.5 10 (part 2)|": [
+    "none",
+    null
+  ],
+  "big daddy hit-girl|": [
+    "none",
+    null
   ]
 }
