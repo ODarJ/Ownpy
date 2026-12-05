@@ -41309,5 +41309,42 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14713",
+    "raw_title": "❗️❗️❗️❗️❗️❗️",
+    "query": "Scatter",
+    "tmdb": {
+      "tmdb_id": 1586411,
+      "tmdb_type": "movie",
+      "tmdb_title": "Scatter",
+      "tmdb_year": "2025",
+      "poster": null,
+      "backdrop": null,
+      "overview": "Fulfilling her late father’s dying wish to have his ashes scattered at a famous monument in the North of England, a non-hiking pragmatist confronts the grief she’s long kept buried as she tackles the arduous – and strikingly beautiful – route there.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14719",
+    "raw_title": "Carol",
+    "query": "Carol",
+    "tmdb": {
+      "tmdb_id": 258480,
+      "tmdb_type": "movie",
+      "tmdb_title": "Carol",
+      "tmdb_year": "2015",
+      "poster": "/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
+      "backdrop": "/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
+      "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
+      "rating": 7.487,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

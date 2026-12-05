@@ -16143,5 +16143,24 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13088",
+    "raw_title": "📺 Code Geass Lelouch Of The Rebellion R2 (2008) Season 2",
+    "query": "Code Geass Lelouch Of The Rebellion R2 Season 2",
+    "tmdb": {
+      "tmdb_id": 1263462,
+      "tmdb_type": "movie",
+      "tmdb_title": "Code Geass: Lelouch of the Rebellion R2 Special Edition - Zero Requiem",
+      "tmdb_year": "2009",
+      "poster": "/nYnr7wkwfMaOtqIzYYr4mrpDlZ9.jpg",
+      "backdrop": "/55TdBuoqHJdGAr9nWzDJ2GVn99c.jpg",
+      "overview": "An OVA summarizing all 25 episodes of season 2 (R2) from Lelouch's viewpoint.",
+      "rating": 8.3,
+      "genre_ids": [
+        16
+      ],
+      "score": 0.79
+    }
   }
 ]
