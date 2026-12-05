@@ -182215,5 +182215,1270 @@
   "details:movie:899112": {
     "backdrop_path": "/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
     "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s"
-  }
+  },
+  "m-i-k-a-e-l-a|2025": [
+    "none",
+    null
+  ],
+  "epiphany|": [
+    "ok",
+    {
+      "tmdb_id": 664474,
+      "tmdb_type": "movie",
+      "tmdb_title": "Epiphany",
+      "tmdb_year": "2019",
+      "poster": "/h0s0vNDYHZOnPUZR8ZK2VEl9rAN.jpg",
+      "backdrop": "/sCNeT7AH5yzDbBknxirXBPyb9Z3.jpg",
+      "overview": "A young girl struggles to create a relationship with her father after the death of her aunt who raised her.",
+      "rating": 3.2,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 1.0
+    }
+  ],
+  "daylight|": [
+    "ok",
+    {
+      "tmdb_id": 11228,
+      "tmdb_type": "movie",
+      "tmdb_title": "Daylight",
+      "tmdb_year": "1996",
+      "poster": "/bRWNxtm3q0QvIIM52uQqRIEvpl2.jpg",
+      "backdrop": "/uK4mks9XqF0LGinouk7BQvqZiR1.jpg",
+      "overview": "A group of armed robbers fleeing the police head for the New Jersey Tunnel and run right into trucks transporting toxic waste. The spectacular explosion that follows results in both ends of the tunnel collapsing and the handful of people who survived the explosion are now in peril. Kit Latura is the only man with the skill and knowledge to lead the band of survivors out of the tunnel before the structure collapses.",
+      "rating": 6.154,
+      "genre_ids": [
+        28,
+        12,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "t-h-e d-e-s-i-g-n-e-r|2026": [
+    "none",
+    null
+  ],
+  "gift|2026": [
+    "ok",
+    {
+      "tmdb_id": 314647,
+      "tmdb_type": "tv",
+      "tmdb_title": "GIFT",
+      "tmdb_year": "2026",
+      "poster": "/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg",
+      "backdrop": "/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "overview": "A reclusive genius astrophysicist takes on the challenge of transforming a struggling wheelchair rugby team into Japan’s champions, discovering teamwork, resilience, and purpose along the way.",
+      "rating": 8.167,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:314647": {
+    "backdrop_path": "/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+    "trailer": ""
+  },
+  "web link|": [
+    "none",
+    null
+  ],
+  "tele link|": [
+    "none",
+    null
+  ],
+  "sacred jewel|2026": [
+    "ok",
+    {
+      "tmdb_id": 258862,
+      "tmdb_type": "tv",
+      "tmdb_title": "Sacred Jewel",
+      "tmdb_year": "2026",
+      "poster": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "backdrop": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+      "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+      "rating": 10.0,
+      "genre_ids": [
+        18,
+        10759
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:258862": {
+    "backdrop_path": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+    "trailer": "https://www.youtube.com/watch?v=7tcOmzjf2m0"
+  },
+  "another family|2014": [
+    "ok",
+    {
+      "tmdb_id": 254441,
+      "tmdb_type": "movie",
+      "tmdb_title": "Another Family",
+      "tmdb_year": "2014",
+      "poster": "/qyKuH7Gnjuwi54JJBdlbwGQlmh6.jpg",
+      "backdrop": "/svibxKe2kLFnTGiRzqgYvB4MRhj.jpg",
+      "overview": "Taxi driver Sang-gu is an ordinary father who has made a happy family. Due to their unfortunate financial circumstances, he is sorry that he cannot afford to send his daughter Yoon-mi to university like other parents. Yet, with a bright smile on her face, Yoon-mi tells her father that she will one day buy him a new car and pay college tuition fees for her younger sibling. However, less than two years after Yoon-mi begins her job at a large corporate company, she gets seriously ill and returns home. Sang-gu is heartbroken to see his young daughter in such a condition.",
+      "rating": 6.2,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:254441": {
+    "backdrop_path": "/svibxKe2kLFnTGiRzqgYvB4MRhj.jpg",
+    "trailer": ""
+  },
+  "happy together|2008": [
+    "none",
+    null
+  ],
+  "you are my spring, seoul busters kim dong wook, second shot at love jo yoon hee, kim chung jung seung ho|": [
+    "none",
+    null
+  ],
+  "queen of mystery so1|2017": [
+    "none",
+    null
+  ],
+  "action mystery comedy queen of mystery season 1|": [
+    "none",
+    null
+  ],
+  "kwon sang woo protect the boss, hello me choi kang hee|": [
+    "none",
+    null
+  ],
+  "(choi kang hee)|": [
+    "none",
+    null
+  ],
+  "hellcats|2008": [
+    "ok",
+    {
+      "tmdb_id": 55788,
+      "tmdb_type": "movie",
+      "tmdb_title": "Hellcats",
+      "tmdb_year": "2008",
+      "poster": "/gtkd8hTQ4lurIWI7fArRm9CJOLW.jpg",
+      "backdrop": "/tTsHZOUzv38OcxqunbzoTxgTieM.jpg",
+      "overview": "A screenwriter dreams of success and has a boyfriend who is a member of an unsuccessful rock band. Her sister, an interior designer, meets an actor she falls for. Her niece is trying to figure out how to get her first kiss from her boyfriend. Three stories about life and dating.",
+      "rating": 5.5,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:55788": {
+    "backdrop_path": "/tTsHZOUzv38OcxqunbzoTxgTieM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=AERzmBOjKgo"
+  },
+  "summer scent|2003": [
+    "ok",
+    {
+      "tmdb_id": 14761,
+      "tmdb_type": "tv",
+      "tmdb_title": "Summer Scent",
+      "tmdb_year": "2003",
+      "poster": "/jeUxDUh9zpwWVDwSyBq5lu5wLbW.jpg",
+      "backdrop": "/125tZFK23HbGfJkJLgjtseIYH6V.jpg",
+      "overview": "After losing his first love in an accident, a young man meets a florist who reminds him of her. The florist has a strange reaction in her heart whenever she meets the young man. The two begin to fall in love under complicated circumstances.",
+      "rating": 8.182,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:14761": {
+    "backdrop_path": "/125tZFK23HbGfJkJLgjtseIYH6V.jpg",
+    "trailer": ""
+  },
+  "mystery, thriller, horror|": [
+    "none",
+    null
+  ],
+  "park han byul, park jin joo, monthly magazine home kim ji suk, ra mi ran|": [
+    "none",
+    null
+  ],
+  "homietv series main channel pinned a photo|": [
+    "none",
+    null
+  ],
+  "hot road|2014": [
+    "ok",
+    {
+      "tmdb_id": 300892,
+      "tmdb_type": "movie",
+      "tmdb_title": "Hot Road",
+      "tmdb_year": "2014",
+      "poster": "/lmXmKy3KTvbZZzT4T0JsSFagwXt.jpg",
+      "backdrop": "/tVKVIsKyrlyb66hAFdxdbNaL97s.jpg",
+      "overview": "Teenager Kazuki Miyaichi has always felt unloved by her mother due the circumstances surrounding her birth. Because she harbors anxiety and perceives herself as being worthless to others, she engages in acts of juvenile delinquency. One day, a transfer student from Yokohama named Eri introduces her to Hiroshi Haruyama, a reckless youth who’s a member of the “Nights” motorcycle gang. Kazuki finds herself increasingly drawn to Hiroshi over time, but he soon becomes leader of the Nights and gets caught up in a conflict with a rival gang.",
+      "rating": 6.8,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:300892": {
+    "backdrop_path": "/tVKVIsKyrlyb66hAFdxdbNaL97s.jpg",
+    "trailer": ""
+  },
+  "house of the seasons|2024": [
+    "ok",
+    {
+      "tmdb_id": 1172507,
+      "tmdb_type": "movie",
+      "tmdb_title": "House of the Seasons",
+      "tmdb_year": "2024",
+      "poster": "/utzd0gmB99CaYUG8n2doLUMUgPd.jpg",
+      "backdrop": "/igTJXYAgRNHzKXRMWP83nBwPAXo.jpg",
+      "overview": "It’s summer, and the whole Kim family has gathered in Daegu for the ancestral rites. This includes Seong-jin, the eldest grandson of the family, whose father has taken on the family business: a tofu factory. After the rites, family tensions start to rise and Seong-jin drops the bombshell that he won’t be taking on the family business.",
+      "rating": 7.0,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1172507": {
+    "backdrop_path": "/igTJXYAgRNHzKXRMWP83nBwPAXo.jpg",
+    "trailer": ""
+  },
+  "whenever possible s5|2026": [
+    "none",
+    null
+  ],
+  "guest- kim woo bin & yang hyun min|": [
+    "none",
+    null
+  ],
+  "the fish tale|2022": [
+    "ok",
+    {
+      "tmdb_id": 952438,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Fish Tale",
+      "tmdb_year": "2022",
+      "poster": "/udxhaO9oJE6mmHVp8REA11I4cu0.jpg",
+      "backdrop": "/1Cw6u2f3IQpC3ipueabpWw3AfD2.jpg",
+      "overview": "A young child is obsessed with learning about and drawing fish. The child seems a little odd, but if you are understanding and supportive you will be cheering in the end.",
+      "rating": 7.7,
+      "genre_ids": [
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:952438": {
+    "backdrop_path": "/1Cw6u2f3IQpC3ipueabpWw3AfD2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=bJ82ypodrgQ"
+  },
+  "imdb (7.2 10)|": [
+    "none",
+    null
+  ],
+  "s line woo jihyun, doctor slump yoon bak, make me tingle park sojin, the witch jang hee ryung, alchemy of souls yoo insoo black out park mihyun|": [
+    "none",
+    null
+  ],
+  "white: the melody of the curse|2011": [
+    "review",
+    {
+      "tmdb_id": 74860,
+      "tmdb_type": "movie",
+      "tmdb_title": "White: Melody of Death",
+      "tmdb_year": "2011",
+      "poster": "/vyjdFZMET5ZWk1pu480AQ7vKHlA.jpg",
+      "backdrop": "/jwQcqZ5tIjkhK4nzbuOngIzcY9m.jpg",
+      "overview": "When each member of Pink Dolls falls into a horrible accident, Eunju realizes that their hit song \"White\" is cursed and attempts to reveal the secret.",
+      "rating": 6.293,
+      "genre_ids": [
+        27,
+        10402,
+        9648
+      ],
+      "score": 0.72
+    }
+  ],
+  "2011 white: the melody of the curse|": [
+    "none",
+    null
+  ],
+  "t-ara ham eun jung the legend of the blue sea|": [
+    "none",
+    null
+  ],
+  "running man|2010": [
+    "ok",
+    {
+      "tmdb_id": 33238,
+      "tmdb_type": "tv",
+      "tmdb_title": "Running Man",
+      "tmdb_year": "2010",
+      "poster": "/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+      "backdrop": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+      "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+      "rating": 8.2,
+      "genre_ids": [
+        35,
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:33238": {
+    "backdrop_path": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+    "trailer": "https://www.youtube.com/watch?v=v90RObJapJI"
+  },
+  "the village barber season 2|2026": [
+    "none",
+    null
+  ],
+  "park bo-gum healing show season 2|": [
+    "none",
+    null
+  ],
+  "park bo-gum lee sang-yi kwak dong-yeon ko kyung-pyo|": [
+    "none",
+    null
+  ],
+  "extraordinary attorney minami|2026": [
+    "ok",
+    {
+      "tmdb_id": 332713,
+      "tmdb_type": "tv",
+      "tmdb_title": "Extraordinary Attorney Minami",
+      "tmdb_year": "2026",
+      "poster": "/xnNu56T04JDZRBIDxclpr83s7K.jpg",
+      "backdrop": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
+      "overview": "With her extraordinary memory and unique perspective, Minami takes on challenges in and out of the courtroom as a rookie lawyer on the autism spectrum.",
+      "rating": 7.308,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:332713": {
+    "backdrop_path": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
+    "trailer": ""
+  },
+  "tiger's trigger|2024": [
+    "ok",
+    {
+      "tmdb_id": 987536,
+      "tmdb_type": "movie",
+      "tmdb_title": "Tiger's Trigger",
+      "tmdb_year": "2024",
+      "poster": "/AvX9P5FuHuXKXsRzcGlHT6wFg7w.jpg",
+      "backdrop": "/cFL9a4pX1PhXe6y7FOIidgY1L4X.jpg",
+      "overview": "A girl is in a hospital room caring for her hopeless mother. When the girl is tired of her life, and tries to make her own decision, a silent old man who is taking care of another patient approaches her.",
+      "rating": 4.0,
+      "genre_ids": [
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:987536": {
+    "backdrop_path": "/cFL9a4pX1PhXe6y7FOIidgY1L4X.jpg",
+    "trailer": ""
+  },
+  "imdb rating (7.5) rotten tomatoes (77 )|": [
+    "none",
+    null
+  ],
+  "bring him down to a portable size|2025": [
+    "ok",
+    {
+      "tmdb_id": 1461775,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bring Him Down to a Portable Size",
+      "tmdb_year": "2025",
+      "poster": "/bJRpVBQZBYU8vXT3ZPEj6xF7BD4.jpg",
+      "backdrop": "/jgNRXM69ygunAnLHNMuI0RBpGiA.jpg",
+      "overview": "Four hectic days unfold as a family reunites after the death of the world’s most troublesome big brother.",
+      "rating": 6.9,
+      "genre_ids": [
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1461775": {
+    "backdrop_path": "/jgNRXM69ygunAnLHNMuI0RBpGiA.jpg",
+    "trailer": "https://www.youtube.com/watch?v=UkizgXOmu8w"
+  },
+  "remarried empress drama move on manhwa - free|": [
+    "none",
+    null
+  ],
+  "(ro)|": [
+    "none",
+    null
+  ],
+  "the remarried empress drama manhwa em channel free|": [
+    "none",
+    null
+  ],
+  "em channel the remarried empress manhwa side story|": [
+    "none",
+    null
+  ],
+  "honto ni atta kowai hanashi: aki no tokubetsu-hen|2026": [
+    "ok",
+    {
+      "tmdb_id": 1801644,
+      "tmdb_type": "movie",
+      "tmdb_title": "Honto ni Atta Kowai Hanashi: Aki no Tokubetsu-hen 2026",
+      "tmdb_year": "2026",
+      "poster": "/ohfjCXoDA1JkHg984ioY7yzwDWh.jpg",
+      "backdrop": "/aD4VBijSRJNf8N8GxDlYX1HAErR.jpg",
+      "overview": "",
+      "rating": 0.0,
+      "genre_ids": [
+        10770,
+        27
+      ],
+      "score": 0.95
+    }
+  ],
+  "details:movie:1801644": {
+    "backdrop_path": "/aD4VBijSRJNf8N8GxDlYX1HAErR.jpg",
+    "trailer": ""
+  },
+  "the devil's plan 3: dead again|2026": [
+    "none",
+    null
+  ],
+  "netflix variety show the devil plan season 3: dead again|": [
+    "none",
+    null
+  ],
+  "season entertainer season 2 season 3|": [
+    "none",
+    null
+  ],
+  "dead again season the devil plan season 3: dead again|": [
+    "none",
+    null
+  ],
+  "t-h-e r-e-m-a-r-r-i-e-d e-m-p-r-e-s-s|2026": [
+    "none",
+    null
+  ],
+  "lotr fan|": [
+    "none",
+    null
+  ],
+  "guest- rain & kim jae uck|": [
+    "none",
+    null
+  ],
+  "sixth sense: b-side|2026": [
+    "ok",
+    {
+      "tmdb_id": 334553,
+      "tmdb_type": "tv",
+      "tmdb_title": "Sixth Sense: B-Side",
+      "tmdb_year": "2026",
+      "poster": "/mGCQQlLobyKPianz2gU0vtVcnvT.jpg",
+      "backdrop": "/9oiHk75ouFejI5G3gBHq4oYZWBc.jpg",
+      "overview": "Bigger in scale, with twists even more cunning, Sixth Sense returns for a brand-new season!\n\nIs what you saw actually real?\n\nBeyond the frame, it’s time to uncover the hidden truth beneath.\n\nThe moment you let your guard down, your entire deduction is flipped upside down!\n\nFrom unpredictable personalities to spaces beyond imagination, fakes that seem real, and reals that seem fake!\n\nThe answer is always hidden on the flip side.\n\nAt the end of a deduction filled with twist upon twist, lies a truth you will never find unless you broaden your perspective.\n\nWill the Six-Sensers discover the meticulously hidden B-side and distinguish the 'real' from the 'fake'?",
+      "rating": 8.0,
+      "genre_ids": [
+        35,
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:334553": {
+    "backdrop_path": "/9oiHk75ouFejI5G3gBHq4oYZWBc.jpg",
+    "trailer": ""
+  },
+  "good partner season 2|": [
+    "none",
+    null
+  ],
+  "the sound of sugar cubes|2026": [
+    "ok",
+    {
+      "tmdb_id": 322051,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Sound of Sugar Cubes",
+      "tmdb_year": "2026",
+      "poster": "/g93FD4IwGc5ZokStoc8cYC8fu55.jpg",
+      "backdrop": "/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg",
+      "overview": "A high school boy who can hear the emotions and memories of others through sound tries to hide his unusual ability from the world. His encounter with a seemingly perfect idol trainee forces him to confront feelings he has long suppressed. As love, obsession, and emotional wounds intertwine, their relationship reveals the fragile boundary between salvation and destruction.",
+      "rating": 7.8,
+      "genre_ids": [
+        18,
+        9648,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:322051": {
+    "backdrop_path": "/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg",
+    "trailer": "https://www.youtube.com/watch?v=y1n7twlLNnA"
+  },
+  "the remarried empress|": [
+    "ok",
+    {
+      "tmdb_id": 279246,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Remarried Empress",
+      "tmdb_year": "2026",
+      "poster": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+      "backdrop": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+      "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+      "rating": 8.837,
+      "genre_ids": [
+        18,
+        10765
+      ],
+      "score": 1.0
+    }
+  ],
+  "manhwa k-drama|": [
+    "none",
+    null
+  ],
+  "remarried empress drama episode 7-8 original manhwa|": [
+    "none",
+    null
+  ],
+  "manhwa drama|": [
+    "none",
+    null
+  ],
+  "guest- go soo & yuk sng jae|": [
+    "none",
+    null
+  ],
+  "(copyright join )|": [
+    "none",
+    null
+  ],
+  "season 2 season lee min-ki kwak sun-young heo sung-tae lee ho-cheol moon hee nct park ji-sung|": [
+    "none",
+    null
+  ],
+  "lostl0|2026": [
+    "none",
+    null
+  ],
+  "we were never here|2026": [
+    "ok",
+    {
+      "tmdb_id": 1824723,
+      "tmdb_type": "movie",
+      "tmdb_title": "We Were Never Here",
+      "tmdb_year": "2026",
+      "poster": "/8h4BQJ2ps4EhaAu8ZhX67h1pYTf.jpg",
+      "backdrop": "/rSn259Ja2Gb6XVPRoXSK75c0yTv.jpg",
+      "overview": "A defiant hostess can't escape her client's grip. Two runaway thieves clash with their landlord. A sister witnesses unspeakable horror. Where will these outcasts find refuge?",
+      "rating": 0.0,
+      "genre_ids": [
+        53,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1824723": {
+    "backdrop_path": "/rSn259Ja2Gb6XVPRoXSK75c0yTv.jpg",
+    "trailer": ""
+  },
+  "guest- na yeon & ji soo|": [
+    "none",
+    null
+  ],
+  "midnight horror story s6|2026": [
+    "none",
+    null
+  ],
+  "t-h-e l-o-r-d o-f t-h-e r-i-n-g-s|": [
+    "none",
+    null
+  ],
+  "t-h-e r-i-n-g-s o-f p-o-w-e-r se|2026": [
+    "none",
+    null
+  ],
+  "love penalty|2026": [
+    "ok",
+    {
+      "tmdb_id": 344745,
+      "tmdb_type": "tv",
+      "tmdb_title": "Love Penalty",
+      "tmdb_year": "2026",
+      "poster": "/5za5QJYewWNwstrvy0szGJ1DqXf.jpg",
+      "backdrop": "/lr1NfFZZkiSXCYGzzUsP9QgNmz.jpg",
+      "overview": "The relationship that began with suspicion became the most dangerous foul. The story of three people that begins the moment they cross the line they should have stopped at.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  ],
+  "details:tv:344745": {
+    "backdrop_path": "/lr1NfFZZkiSXCYGzzUsP9QgNmz.jpg",
+    "trailer": ""
+  },
+  "(k-drama) episode 1-4|": [
+    "none",
+    null
+  ],
+  "ep 4 rashta heinrey ?|": [
+    "none",
+    null
+  ],
+  "heinrey rashta|": [
+    "none",
+    null
+  ],
+  "imdb rating (8.4) rotten tomatoes (94 )|": [
+    "none",
+    null
+  ],
+  "the odyssey imax|": [
+    "none",
+    null
+  ],
+  "(imax enhanced imax aspect ratio)|": [
+    "none",
+    null
+  ],
+  "special affairs team ten|2011": [
+    "ok",
+    {
+      "tmdb_id": 60293,
+      "tmdb_type": "tv",
+      "tmdb_title": "Special Affairs Team TEN",
+      "tmdb_year": "2011",
+      "poster": "/n0IDQhUW7Y8oLbTkm50TFaPBoZj.jpg",
+      "backdrop": "/w602RCHp5CnjfdUvEAv3JsJo2LL.jpg",
+      "overview": " \"Special Affairs Team TEN\" is a criminal investigation unit that tackles the most violent crimes in South Korea. These crimes usually have less than a 10% rate for arrests. They chase the most notorious killers who attempt to commit the perfect crimes. ",
+      "rating": 6.6,
+      "genre_ids": [
+        80,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:60293": {
+    "backdrop_path": "/w602RCHp5CnjfdUvEAv3JsJo2LL.jpg",
+    "trailer": ""
+  },
+  "the remarried empress !|": [
+    "ok",
+    {
+      "tmdb_id": 279246,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Remarried Empress",
+      "tmdb_year": "2026",
+      "poster": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+      "backdrop": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+      "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+      "rating": 8.837,
+      "genre_ids": [
+        18,
+        10765
+      ],
+      "score": 1.0
+    }
+  ],
+  "november 4 the remarried empress live-action drama|": [
+    "none",
+    null
+  ],
+  "1 romance|": [
+    "none",
+    null
+  ],
+  "empress|": [
+    "review",
+    {
+      "tmdb_id": 61148,
+      "tmdb_type": "tv",
+      "tmdb_title": "Empress Ki",
+      "tmdb_year": "2013",
+      "poster": "/cH9PMmBkhtVMlCdi8fgvMqekNKi.jpg",
+      "backdrop": "/pefCiIoIrWglxwpoqIdnhL0IlGZ.jpg",
+      "overview": "A woman born in Korea navigates her way through love, war, politics and national loyalties to become a powerful empress in China's Yuan dynasty.",
+      "rating": 7.261,
+      "genre_ids": [
+        18,
+        10768
+      ],
+      "score": 0.82
+    }
+  ],
+  "unbowed|2011": [
+    "ok",
+    {
+      "tmdb_id": 116323,
+      "tmdb_type": "movie",
+      "tmdb_title": "Unbowed",
+      "tmdb_year": "2011",
+      "poster": "/3XL5p5XNin3JHGh0iBzYWDvjXvc.jpg",
+      "backdrop": "/7av3YJSP1ANIkEDTtUJigpQI40P.jpg",
+      "overview": "Inspired by the true story of Kim Kyung-ho, a math professor who was arrested for shooting a crossbow at the presiding judge of his appeal against unfair dismissal.",
+      "rating": 6.714,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:116323": {
+    "backdrop_path": "/7av3YJSP1ANIkEDTtUJigpQI40P.jpg",
+    "trailer": "https://www.youtube.com/watch?v=I2uB6-eJ0Gw"
+  },
+  "guest- lee dong hwi & yang se jong|": [
+    "none",
+    null
+  ],
+  "snow in sea breeze|2015": [
+    "ok",
+    {
+      "tmdb_id": 348230,
+      "tmdb_type": "movie",
+      "tmdb_title": "Snow In Sea Breeze",
+      "tmdb_year": "2015",
+      "poster": "/7K7pw1twTUNpeuuAm9ac6tbbLDM.jpg",
+      "backdrop": "/24MLYqcUTOMsEljWIGTOo6F5z1P.jpg",
+      "overview": "On a snowy night, little Seon-mi is diagnosed with hemopoietic dysplasia. Years pass and Seon-mi, who has now become an adult, has overcome her pain and is adjusting to the adult world. Having decided to use her talent to become a perfumer, she travels to many different places to collect various scents and spices to help people with their inner pains. She meets Sang-woo at an aquarium and is strongly drawn to his scent which reminds her of her father.",
+      "rating": 7.5,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:348230": {
+    "backdrop_path": "/24MLYqcUTOMsEljWIGTOo6F5z1P.jpg",
+    "trailer": ""
+  },
+  "twisted tie|2026": [
+    "ok",
+    {
+      "tmdb_id": 318634,
+      "tmdb_type": "tv",
+      "tmdb_title": "Twisted Tie",
+      "tmdb_year": "2026",
+      "poster": "/3Xl69rVjSgY9oDFkGnZhXUpdDgp.jpg",
+      "backdrop": "/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg",
+      "overview": "A rookie falls for his intimidating boss after a stormy night together, but a rival's arrival turns their secret office romance into a tangled game.",
+      "rating": 6.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:318634": {
+    "backdrop_path": "/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg",
+    "trailer": ""
+  },
+  "hallelujah|1997": [
+    "ok",
+    {
+      "tmdb_id": 349220,
+      "tmdb_type": "movie",
+      "tmdb_title": "Hallelujah",
+      "tmdb_year": "1997",
+      "poster": "/1QBpkYazxfKWvQ0Z95JlWxBMsnl.jpg",
+      "backdrop": "/TNGON1pr4ypL5OzKCmw09LiOQ3.jpg",
+      "overview": "A swindler and pickpocket pretends to be a pastor in a coma for money.",
+      "rating": 6.7,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:349220": {
+    "backdrop_path": "/TNGON1pr4ypL5OzKCmw09LiOQ3.jpg",
+    "trailer": ""
+  },
+  "wow bring it on|2025": [
+    "ok",
+    {
+      "tmdb_id": 1445882,
+      "tmdb_type": "movie",
+      "tmdb_title": "WOW Bring it on",
+      "tmdb_year": "2025",
+      "poster": "/bLyJkts97BaiqDPlZ51gaCIPPVD.jpg",
+      "backdrop": "/qdyPdQyhl57QBjKuTQuTIwyR0F.jpg",
+      "overview": "",
+      "rating": 8.3,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1445882": {
+    "backdrop_path": "/qdyPdQyhl57QBjKuTQuTIwyR0F.jpg",
+    "trailer": ""
+  },
+  "breathless|2009": [
+    "none",
+    null
+  ],
+  "hellbound yang ik june|": [
+    "none",
+    null
+  ],
+  "i love camping kim kkot bi|": [
+    "none",
+    null
+  ],
+  "crime , drama|": [
+    "none",
+    null
+  ],
+  "honey|2018": [
+    "none",
+    null
+  ],
+  "shojo manga romantic comedy school life sho hirano yuna taira|": [
+    "none",
+    null
+  ],
+  "web|": [
+    "none",
+    null
+  ],
+  "tele|": [
+    "none",
+    null
+  ],
+  "the heartbeat operator|2017": [
+    "ok",
+    {
+      "tmdb_id": 493896,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Heartbeat Operator",
+      "tmdb_year": "2017",
+      "poster": "/emM8wNHI7ai5roTYdtNdijMgVEo.jpg",
+      "backdrop": "/j9lOkjGyJJBBLfuEytx0hOmeAOH.jpg",
+      "overview": "Hye Eun studies literature at Jeonju University. One day, she falls in love with Seung Bin but is disappointed to see that he has a girlfriend named Joo Ri. Suddenly, an Indian girl with magic appears in front of her and she gives her a heartbeat operator!\r Hye Eun is happy to lure Seung Bin with the device, but he has a problem with his heart. Eventually, he discovers what the device really is.\r Will Hye Eun receive true love?",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:493896": {
+    "backdrop_path": "/j9lOkjGyJJBBLfuEytx0hOmeAOH.jpg",
+    "trailer": ""
+  },
+  "family ties|2006": [
+    "ok",
+    {
+      "tmdb_id": 64223,
+      "tmdb_type": "movie",
+      "tmdb_title": "Family Ties",
+      "tmdb_year": "2006",
+      "poster": "/gIjYHaP98yGEPpJd7KsPX4uifom.jpg",
+      "backdrop": "/yz4WcFHck0jgYs0pxq52sDk9axe.jpg",
+      "overview": "A story of three families living different but similar lives. They always fight and quarrel, but love is the common denominator for their relationship, making people think about what families are for.",
+      "rating": 6.3,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:64223": {
+    "backdrop_path": "/yz4WcFHck0jgYs0pxq52sDk9axe.jpg",
+    "trailer": ""
+  },
+  "totto no ketsuraku seishunki|2025": [
+    "ok",
+    {
+      "tmdb_id": 1528529,
+      "tmdb_type": "movie",
+      "tmdb_title": "Totto no Ketsuraku Seishunki",
+      "tmdb_year": "2025",
+      "poster": "/nqwyo7u7fA3ybvnmTGvXDD0qpdq.jpg",
+      "backdrop": null,
+      "overview": "In 1946, one year after World War II, Tetsuko leaves her mother in Aomori and moves to Tokyo alone to discover her purpose. Enrolling at Koran Girls' School, her loud and impulsive nature intensifies. She becomes captivated by the world of cinema, frequently breaking school rules to sneak into theaters and watch movies on her way home.  As she explores her independence, her family life begins to rebuild. Her new home in Tokyo is completed, allowing her mother to rejoin her. Additionally, her father, who was rumored to be interned in Siberia, is confirmed safe and will soon return. While Tetsuko is overjoyed about the upcoming family reunion, she faces a pivotal moment where she must finally decide on her future path.",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        10770
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1528529": {
+    "backdrop_path": "",
+    "trailer": ""
+  },
+  "summer snow|2015": [
+    "ok",
+    {
+      "tmdb_id": 167531,
+      "tmdb_type": "movie",
+      "tmdb_title": "Summer Snow",
+      "tmdb_year": "2014",
+      "poster": "/tJlWSDxfqFIviCsB9NF2RmpSsKl.jpg",
+      "backdrop": "/8kNXkkQzy0Wf3olEHRq3JcaJnqa.jpg",
+      "overview": "Hallie Benson is a small girl with a big heart. Unfortunately, her creative ways of helping often create a mess. Dan Benson doesn't cook, do hair or know how to help his three children without his beautiful wife and her unshakable faith.",
+      "rating": 6.923,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:167531": {
+    "backdrop_path": "/8kNXkkQzy0Wf3olEHRq3JcaJnqa.jpg",
+    "trailer": ""
+  },
+  "viber-09 446 711 177|": [
+    "none",
+    null
+  ],
+  "telegram- ammme694|": [
+    "none",
+    null
+  ],
+  "line-mmmbt|": [
+    "none",
+    null
+  ],
+  "his girlfriend|2015": [
+    "ok",
+    {
+      "tmdb_id": 391004,
+      "tmdb_type": "movie",
+      "tmdb_title": "His Girlfriend",
+      "tmdb_year": "2015",
+      "poster": "/48jtJDEKIbfgnGNd0UIrgchv3of.jpg",
+      "backdrop": "/4w47q5Z81HfnY2pvydUhUcq88mT.jpg",
+      "overview": "Teen romance is complicated for a boy who's secretly in love with a college girl but who's also captured the heart of a high school freshman.",
+      "rating": 5.8,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:391004": {
+    "backdrop_path": "/4w47q5Z81HfnY2pvydUhUcq88mT.jpg",
+    "trailer": ""
+  },
+  "death bell 2: bloody camp|2010": [
+    "none",
+    null
+  ],
+  "yoon shi-yoon, ji chang-wook, park eun-bin, park ji-yeon, hwang jung-eum horror thriller|": [
+    "none",
+    null
+  ],
+  "one last love letter|2026": [
+    "ok",
+    {
+      "tmdb_id": 1593275,
+      "tmdb_type": "movie",
+      "tmdb_title": "One Last Love Letter",
+      "tmdb_year": "2026",
+      "poster": "/vsDnzDj8sfwKPgD7aWelqyZ99Ek.jpg",
+      "backdrop": "/z8W1NEn7jjqNJsfdwqmyYPgSoxi.jpg",
+      "overview": "A woman writes a letter to a young man, leading to a correspondence with his father that unveils the truth of a 24-year-old high school romance, his son's death, and the power of love letters.",
+      "rating": 7.3,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1593275": {
+    "backdrop_path": "/z8W1NEn7jjqNJsfdwqmyYPgSoxi.jpg",
+    "trailer": "https://www.youtube.com/watch?v=X2A8sufMn9k"
+  },
+  "kaguya-sama: love is war - final|2021": [
+    "ok",
+    {
+      "tmdb_id": 1608013,
+      "tmdb_type": "movie",
+      "tmdb_title": "Kaguya-sama: Love is War - Final Chapter",
+      "tmdb_year": "",
+      "poster": "/g6Vz25owtQeYGMZYjd2ZFQbrdjv.jpg",
+      "backdrop": null,
+      "overview": "Theatrical conclusion of Kaguya-sama: Love is War, based on an original story written by Aka Akasaka.",
+      "rating": 0.0,
+      "genre_ids": [
+        16,
+        10749,
+        35,
+        18
+      ],
+      "score": 0.88
+    }
+  ],
+  "details:movie:1608013": {
+    "backdrop_path": "",
+    "trailer": ""
+  },
+  "doctor x-surgeon michiko daimon so7|2021": [
+    "none",
+    null
+  ],
+  "season (7)|": [
+    "none",
+    null
+  ],
+  "doctor x final season season 7 covid-19|": [
+    "none",
+    null
+  ],
+  "homietv series main channel pinned a video|": [
+    "none",
+    null
+  ],
+  "kaguya-sama: love is war|2019": [
+    "ok",
+    {
+      "tmdb_id": 83121,
+      "tmdb_type": "tv",
+      "tmdb_title": "Kaguya-sama: Love Is War",
+      "tmdb_year": "2019",
+      "poster": "/5khbC6AuNgnvnoDbjIMKCOhEtIc.jpg",
+      "backdrop": "/dJ8yrSokdTMnhKJw06MllSfCegb.jpg",
+      "overview": "Considered a genius due to having the highest grades in the country, Miyuki Shirogane leads the prestigious Shuchiin Academy's student council as its president, working alongside the beautiful and wealthy vice president Kaguya Shinomiya. The two are often regarded as the perfect couple by students despite them not being in any sort of romantic relationship.",
+      "rating": 8.525,
+      "genre_ids": [
+        35,
+        16
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:83121": {
+    "backdrop_path": "/dJ8yrSokdTMnhKJw06MllSfCegb.jpg",
+    "trailer": "https://www.youtube.com/watch?v=IwpJJiQkZzI"
+  },
+  "not quite dead yet|2020": [
+    "ok",
+    {
+      "tmdb_id": 669663,
+      "tmdb_type": "movie",
+      "tmdb_title": "Not Quite Dead Yet",
+      "tmdb_year": "2020",
+      "poster": "/ixjO8gFzmzfSUSj7H4sDXG2wsqA.jpg",
+      "backdrop": "/slylEb05kgJ057BT8XJCobytF2o.jpg",
+      "overview": "After Nanase's father drops dead due to a drug that causes temporal death for 2 days, she is named the president of his pharmaceutical company. Nanase endeavors to prevent her father's enemies from prematurely cremating his body before the drug can wear off and allow him to revive.",
+      "rating": 6.0,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:669663": {
+    "backdrop_path": "/slylEb05kgJ057BT8XJCobytF2o.jpg",
+    "trailer": "https://www.youtube.com/watch?v=GQ254ZBpEkg"
+  },
+  "guest- seo hyun jin & lee chun hee|": [
+    "none",
+    null
+  ],
+  "men in black film collection (1997 2019)|": [
+    "none",
+    null
+  ],
+  "(neuralyzer) ... mib|": [
+    "none",
+    null
+  ],
+  "nikolas|": [
+    "review",
+    {
+      "tmdb_id": 1653447,
+      "tmdb_type": "movie",
+      "tmdb_title": "Meet Nikolas",
+      "tmdb_year": "2026",
+      "poster": "/ynPTfUnR1MaAdDi6o1Ce6sgbIdC.jpg",
+      "backdrop": "/4oBahemPpRARxwWoAWAqosAbdxd.jpg",
+      "overview": "Nikolas attends one of the most prestigious high-schools in the world, and aspires to study economics. However, building up to the exam that decides his fate in further education, Nikolas hopes that his persistent failure in mathematics may take a turn for the best.",
+      "rating": 9.0,
+      "genre_ids": [
+        35
+      ],
+      "score": 0.74
+    }
+  ],
+  "a boy called christmas|2021": [
+    "ok",
+    {
+      "tmdb_id": 615666,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Boy Called Christmas",
+      "tmdb_year": "2021",
+      "poster": "/1sRejtiHOZGggZd9RcmdqbapLM5.jpg",
+      "backdrop": "/7CBGl97hbCHsXlP0HyawszajJQo.jpg",
+      "overview": "An ordinary young boy called Nikolas sets out on an extraordinary adventure into the snowy north in search of his father who is on a quest to discover the fabled village of the elves, Elfhelm. Taking with him a headstrong reindeer called Blitzen and a loyal pet mouse, Nikolas soon meets his destiny in this magical and endearing story that proves nothing is impossible…",
+      "rating": 7.3,
+      "genre_ids": [
+        10751,
+        12,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:615666": {
+    "backdrop_path": "/7CBGl97hbCHsXlP0HyawszajJQo.jpg",
+    "trailer": "https://www.youtube.com/watch?v=aFI_aiidke0"
+  },
+  "thirteen lives|2022": [
+    "ok",
+    {
+      "tmdb_id": 698948,
+      "tmdb_type": "movie",
+      "tmdb_title": "Thirteen Lives",
+      "tmdb_year": "2022",
+      "poster": "/yi5KcJqFxy0D6yP8nCfcF8gJGg5.jpg",
+      "backdrop": "/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
+      "overview": "Based on the true nail-biting mission that captivated the world. Twelve boys and the coach of a Thai soccer team explore the Tham Luang cave when an unexpected rainstorm traps them in a chamber inside the mountain. Entombed behind a maze of flooded cave tunnels, they face impossible odds. A team of world-class divers navigate through miles of dangerous cave networks to discover that finding the boys is only the beginning.",
+      "rating": 7.824,
+      "genre_ids": [
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:698948": {
+    "backdrop_path": "/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
+    "trailer": "https://www.youtube.com/watch?v=R068Si4eb3Y"
+  },
+  "orijinal|2026": [
+    "ok",
+    {
+      "tmdb_id": 1740967,
+      "tmdb_type": "movie",
+      "tmdb_title": "Orijinal",
+      "tmdb_year": "2026",
+      "poster": "/6awkjiQxV4y8R19cDuHvBg85iyK.jpg",
+      "backdrop": "/vTninyGucuZViOAQGbLs3fPaBcc.jpg",
+      "overview": "",
+      "rating": 6.0,
+      "genre_ids": [
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1740967": {
+    "backdrop_path": "/vTninyGucuZViOAQGbLs3fPaBcc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=l7gkNLquGTw"
+  },
+  "player fortune garuda|": [
+    "none",
+    null
+  ],
+  "the designer|2026": [
+    "ok",
+    {
+      "tmdb_id": 1337187,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Designer",
+      "tmdb_year": "2026",
+      "poster": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+      "backdrop": "/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+      "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
+      "rating": 6.0,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1337187": {
+    "backdrop_path": "/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ZHD0Wtgk9nQ"
+  },
+  "mookuthi amman|2020": [
+    "ok",
+    {
+      "tmdb_id": 757545,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mookuthi Amman",
+      "tmdb_year": "2020",
+      "poster": "/4Dra3OG3hmezurQoX5UOI8Mholv.jpg",
+      "backdrop": "/tIWcZz0fmKfcjcApuwZDV5FDuth.jpg",
+      "overview": "A TV reporter, who has been gathering evidence to expose a self-styled godman for years, gets help from Goddess Mookuthi Amman. How does he utilise the situation to bring down the godman before the public?",
+      "rating": 5.8,
+      "genre_ids": [
+        35,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:757545": {
+    "backdrop_path": "/tIWcZz0fmKfcjcApuwZDV5FDuth.jpg",
+    "trailer": ""
+  },
+  "mookuthi amman 2|2026": [
+    "ok",
+    {
+      "tmdb_id": 1327835,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mookuthi Amman 2",
+      "tmdb_year": "2026",
+      "poster": "/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+      "backdrop": "/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+      "overview": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+      "rating": 3.0,
+      "genre_ids": [
+        14,
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1327835": {
+    "backdrop_path": "/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+    "trailer": ""
+  },
+  "the santa clauses (2022 2023)|": [
+    "none",
+    null
+  ],
+  "scott calvin santa claus|": [
+    "none",
+    null
+  ]
 }
