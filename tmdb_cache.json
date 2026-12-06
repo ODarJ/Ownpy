@@ -183480,5 +183480,1501 @@
   "scott calvin santa claus|": [
     "none",
     null
+  ],
+  "t-h-e n-a-t-i-o-n-'s g-a-m-b-i-t|2026": [
+    "none",
+    null
+  ],
+  "o-r-i-e-n-t-a-l c-u-p-i-d|2025": [
+    "none",
+    null
+  ],
+  "b-l-a-c-k g-o-l-d|2026": [
+    "none",
+    null
+  ],
+  "cunning single lady|2014": [
+    "ok",
+    {
+      "tmdb_id": 61150,
+      "tmdb_type": "tv",
+      "tmdb_title": "Cunning Single Lady",
+      "tmdb_year": "2014",
+      "poster": "/ntJmIhhRkd4JFAmYLPcTEpd64jx.jpg",
+      "backdrop": "/qB7BqLR74deIFYERTU6QUv1iFns.jpg",
+      "overview": "After suffering during their marriage, a divorcée hopes to seduce her ex husband into an apology – but he thinks she wants his newfound wealth.",
+      "rating": 7.6,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:61150": {
+    "backdrop_path": "/qB7BqLR74deIFYERTU6QUv1iFns.jpg",
+    "trailer": ""
+  },
+  "the honest realtor minerva special|2025": [
+    "ok",
+    {
+      "tmdb_id": 1533317,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Honest Realtor MINERVA Special",
+      "tmdb_year": "2025",
+      "poster": "/g55vE2P8FmQNv7ywlkouiz1dmOe.jpg",
+      "backdrop": "/8XMG0fa5MFzhLKcftdrp2l4QrsY.jpg",
+      "overview": "Kamiki is now the manager at Minerva’s new Tachikawa branch. His latest scheme is the Akiya Buy-up Project, a project for buying up vacant properties to revitalize the local community.",
+      "rating": 0.0,
+      "genre_ids": [
+        10770,
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1533317": {
+    "backdrop_path": "/8XMG0fa5MFzhLKcftdrp2l4QrsY.jpg",
+    "trailer": ""
+  },
+  "make it big|2002": [
+    "ok",
+    {
+      "tmdb_id": 57271,
+      "tmdb_type": "movie",
+      "tmdb_title": "Make It Big",
+      "tmdb_year": "2002",
+      "poster": "/uD5ZikinjRtuobvO5jzSqj46x3g.jpg",
+      "backdrop": "/laOP1BzIi1rcRYKTfbHcapX37RR.jpg",
+      "overview": "A detective and a gang of thieves trail three high-school students who found a bloody corpse and a bag of cash on top of their car.",
+      "rating": 7.0,
+      "genre_ids": [
+        35,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:57271": {
+    "backdrop_path": "/laOP1BzIi1rcRYKTfbHcapX37RR.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zActyUWDDoU"
+  },
+  "jealousy is my middle name|2002": [
+    "ok",
+    {
+      "tmdb_id": 140613,
+      "tmdb_type": "movie",
+      "tmdb_title": "Jealousy Is My Middle Name",
+      "tmdb_year": "2003",
+      "poster": "/xgF6Syq1iN4Qh3bXoTcQA57P3G8.jpg",
+      "backdrop": "/oRqOCmr0iPFnxm3ZrmyEgFjY6aX.jpg",
+      "overview": "Quiet, intelligent, solemn and recently dumped by his girlfriend, graduate student Lee Weon-san takes a job at a literary magazine, ostensibly to supplement his income, but really to get close to the editor - the reason he’s now single. The editor, unaware of who Lee is, takes a shine to him and makes him his personal assistant.",
+      "rating": 6.3,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:140613": {
+    "backdrop_path": "/oRqOCmr0iPFnxm3ZrmyEgFjY6aX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=CELz0jcflUE"
+  },
+  "doctor x-surgeon michiko daimon so6|2019": [
+    "none",
+    null
+  ],
+  "season (6)|": [
+    "none",
+    null
+  ],
+  "doctor x-surgeon michiko daimon season (1) season (6) bioscopeapp|": [
+    "none",
+    null
+  ],
+  "2002 vibe stranger, the east palace cho seung woo honour, romance is a bonus book lee na young|": [
+    "none",
+    null
+  ],
+  "dating game game programmer (cho seung woo)|": [
+    "none",
+    null
+  ],
+  "fresh off the sea season 3|2026": [
+    "none",
+    null
+  ],
+  "doctor x-surgeon michiko daimon so5|2017": [
+    "none",
+    null
+  ],
+  "season (5)|": [
+    "none",
+    null
+  ],
+  "doctor x-surgeon michiko daimon season (1) season (5) bioscopeapp|": [
+    "none",
+    null
+  ],
+  "boy, with caution|2026": [
+    "ok",
+    {
+      "tmdb_id": 322723,
+      "tmdb_type": "tv",
+      "tmdb_title": "Boy, with Caution",
+      "tmdb_year": "2026",
+      "poster": "/AonnClm8SEfKt1S5MNYrqGnKpD.jpg",
+      "backdrop": "/AnaPwTBGbjHcqlQXB7G29GRbiL8.jpg",
+      "overview": "A disgraced teacher finds comfort in an anonymous chat partner, unaware the troubled student behind the messages is growing closer to him.",
+      "rating": 7.7,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:322723": {
+    "backdrop_path": "/AnaPwTBGbjHcqlQXB7G29GRbiL8.jpg",
+    "trailer": ""
+  },
+  "homietv series main channel pinned deleted message|": [
+    "none",
+    null
+  ],
+  "deadly tag|2026": [
+    "ok",
+    {
+      "tmdb_id": 330932,
+      "tmdb_type": "tv",
+      "tmdb_title": "Deadly Tag",
+      "tmdb_year": "2026",
+      "poster": "/rH1t2pkgi3607o2THj09vYz4Iz5.jpg",
+      "backdrop": "/otMxoTaxvkj1hci9tJrgd1o51mq.jpg",
+      "overview": "A brutal chase for survival across a vast battlefield where no one can be trusted and only the last one standing wins.",
+      "rating": 0.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:330932": {
+    "backdrop_path": "/otMxoTaxvkj1hci9tJrgd1o51mq.jpg",
+    "trailer": "https://www.youtube.com/watch?v=8CwX3qgx3XI"
+  },
+  "street world fighter: directors’ war|2026": [
+    "ok",
+    {
+      "tmdb_id": 332179,
+      "tmdb_type": "tv",
+      "tmdb_title": "Street World Fighter: Directors' War",
+      "tmdb_year": "2026",
+      "poster": "/k4qGc0eVHcZyeTWPgXvM9SPsnME.jpg",
+      "backdrop": "/vwqeZwHtsdqsoTPMWfwFfcxc16E.jpg",
+      "overview": "Ten talented performance directors battle through high-stakes choreography challenges for the ultimate prize of directing a K-pop music video.",
+      "rating": 0.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:332179": {
+    "backdrop_path": "/vwqeZwHtsdqsoTPMWfwFfcxc16E.jpg",
+    "trailer": ""
+  },
+  "guest- chae soo bin & shin seung ho|": [
+    "none",
+    null
+  ],
+  "doctor x-surgeon michiko daimon so4|2016": [
+    "none",
+    null
+  ],
+  "season (4)|": [
+    "review",
+    {
+      "tmdb_id": 406951,
+      "tmdb_type": "movie",
+      "tmdb_title": "4 Season",
+      "tmdb_year": "2012",
+      "poster": "/hfNJZW0rre19LKYYMXzeAXGVDyw.jpg",
+      "backdrop": null,
+      "overview": "A story about 4 girls.",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.75
+    }
+  ],
+  "doctor x-surgeon michiko daimon season (3) bioscopeapp|": [
+    "none",
+    null
+  ],
+  "suspense drama nevertheless, ldk yokohama ryusei kingdom, human vapor oguri shun|": [
+    "none",
+    null
+  ],
+  "human suspense drama|": [
+    "none",
+    null
+  ],
+  "twists mystery suspense|": [
+    "none",
+    null
+  ],
+  "the curse|2026": [
+    "none",
+    null
+  ],
+  "doctor x-surgeon michiko daimon so3|2014": [
+    "none",
+    null
+  ],
+  "season (3)|": [
+    "review",
+    {
+      "tmdb_id": 51170,
+      "tmdb_type": "movie",
+      "tmdb_title": "Open Season 3",
+      "tmdb_year": "2010",
+      "poster": "/qEr9fkGLQUWcAnVfDV46L79bdFs.jpg",
+      "backdrop": "/jDO0O3mowmz5tl7S2MGGxJGn71R.jpg",
+      "overview": "Boog, Elliot, and their forest friends return with an all-new adventure, this time in a Big Top Circus! The comedy begins when Boog's pals choose their family obligations over the annual guy's trip, and a disappointed Boog decides to take a trip of his own, which leads him right into the middle of a circus ring...literally. When he switches places with a devious look-a-like circus grizzly and falls for an alluring Russian troupe member, he'll come to realize that maybe you don't have to choose between family and friendship after all.",
+      "rating": 5.646,
+      "genre_ids": [
+        12,
+        16,
+        10751,
+        35,
+        10770
+      ],
+      "score": 0.76
+    }
+  ],
+  "mission 6|": [
+    "ok",
+    {
+      "tmdb_id": 312746,
+      "tmdb_type": "tv",
+      "tmdb_title": "Mission V6",
+      "tmdb_year": "2010",
+      "poster": null,
+      "backdrop": "/qMe8c95PVYSURBAXtLR11p5JOeO.jpg",
+      "overview": "Idol group V6's mission to take down challenges in six minutes with six people.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 0.95
+    }
+  ],
+  "space rice cake shop|2026": [
+    "ok",
+    {
+      "tmdb_id": 327830,
+      "tmdb_type": "tv",
+      "tmdb_title": "Space Rice Cake",
+      "tmdb_year": "2026",
+      "poster": "/fj6x2sGpndSZVvoPfA8KzRT4xt.jpg",
+      "backdrop": "/v1DTZRkobEWloLKQ70xUA2sExTJ.jpg",
+      "overview": "The penalty has become a reality! A special rice cake shop is now open!\n\n\"Lee Eun-ji,\" \"Mimi,\" \"Lee Young-ji,\" and \"An Yu-jin\" received a penalty after failing Torong's room escape mission. As a result, the four are summoned to the \"Space Rice Cake: Earth Branch No. 1\" located in Goheung to run a rice cake shop. Bouncy and chewy rice cakes they make all by themselves starting at the crack of dawn, unique menus with recipes born of blood, sweat, and tears, plus a very special service that's anything but ordinary! They scream! They laugh! Their chaotic rice cake shop is open for business.\n\nFrom rice cakes to dishes, the Earth Arcade members' involuntary restaurant work adventure after falling victim to one of Torong's schemes.",
+      "rating": 8.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 0.86
+    }
+  ],
+  "details:tv:327830": {
+    "backdrop_path": "/v1DTZRkobEWloLKQ70xUA2sExTJ.jpg",
+    "trailer": ""
+  },
+  "doctor x-surgeon michiko daimon so2|2013": [
+    "none",
+    null
+  ],
+  "doctor x season 2|": [
+    "none",
+    null
+  ],
+  "freelance|": [
+    "ok",
+    {
+      "tmdb_id": 897087,
+      "tmdb_type": "movie",
+      "tmdb_title": "Freelance",
+      "tmdb_year": "2023",
+      "poster": "/7Bd4EUOqQDKZXA6Od5gkfzRNb0.jpg",
+      "backdrop": "/zIYROrkHJPYB3VTiW1L9QVgaQO.jpg",
+      "overview": "An ex-special forces operative takes a job to provide security for a journalist as she interviews a dictator, but a military coup breaks out in the middle of the interview, they are forced to escape into the jungle where they must survive.",
+      "rating": 6.387,
+      "genre_ids": [
+        28,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "street world fighter: last stage 24h|2026": [
+    "none",
+    null
+  ],
+  "street world fighter: last stage 24h|": [
+    "none",
+    null
+  ],
+  "street world fighter: directors’ war tele link|": [
+    "none",
+    null
+  ],
+  "guest- nam ji hyun & kim jae young|": [
+    "none",
+    null
+  ],
+  "the uninvited|2026": [
+    "ok",
+    {
+      "tmdb_id": 1113421,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Uninvited",
+      "tmdb_year": "2025",
+      "poster": "/clojTZu0mEYAMejfoU4fgJ6FLJU.jpg",
+      "backdrop": "/61u74L4YISOmFoCSjkgKNSLVivQ.jpg",
+      "overview": "Rose and Sammy enjoy an idyllic life with love, a Hollywood Hills home, and a curious son. During a party, Sammy assigns unusual significance to it, while Rose juggles preparations amid distractions.  The unexpected arrival of Helen, who claims residence there, oscillates between confusion and lucidity. Strangely, Helen possesses intimate knowledge of the house and its guests. Her revelations spark drama, unearthing hidden truths and compelling Rose to confront her past, future, and the desire for change.",
+      "rating": 5.7,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1113421": {
+    "backdrop_path": "/61u74L4YISOmFoCSjkgKNSLVivQ.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-0RAzCjgGwI"
+  },
+  "doctor-x: surgeon michiko daimon|2012": [
+    "ok",
+    {
+      "tmdb_id": 46052,
+      "tmdb_type": "tv",
+      "tmdb_title": "Doctor-X: Surgeon Michiko Daimon",
+      "tmdb_year": "2012",
+      "poster": "/kgA1JQ5szdoUF5X5y9TgTBILJeU.jpg",
+      "backdrop": "/le8QyslLxUVN5VeFLPoMPqfO1nm.jpg",
+      "overview": "Daimon Michiko is a 37-year-old freelance surgeon who is part of a questionable “doctor placement service” that has her wander from hospital to hospital. The harsh environment at the hospitals led many doctors to retire from their positions, forcing hospitals to make use of said program to fill the empty spots at least temporary. However, Michiko doesn’t look like a doctor at all with her flashy clothes and eccentric attitude. In the first episode she raises objections to a certain operation which is planned to be done by the head of a hospital who hasn’t performed an operation for a very long time. This causes Michiko to incur odium at the hospital, however, everyone becomes frozen when Michiko points out the outdated skills of the director. She also holds a scrupulous compliance when it comes to her working hours, never does any unnecessary chores that don’t require a medical license, and couldn’t care less about the power struggles within the hospitals. Nobody knows how she acquired such a top-level skill that allows her to claim exorbitant sums as reward, but her private life is an even greater mystery to everyone around her. Tanaka plays a rookie surgeon, Uchida an anesthetist, Kishibe the head of the placement service, and Ito the head of the surgical department of this institution.",
+      "rating": 7.7,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:46052": {
+    "backdrop_path": "/le8QyslLxUVN5VeFLPoMPqfO1nm.jpg",
+    "trailer": "https://www.youtube.com/watch?v=AS5y5Z2dmJI"
+  },
+  "tango at dawn|2026": [
+    "ok",
+    {
+      "tmdb_id": 1208270,
+      "tmdb_type": "movie",
+      "tmdb_title": "Tango at Dawn",
+      "tmdb_year": "2026",
+      "poster": "/zRQWJuDLEaK39e2ASZY3QGSFgQy.jpg",
+      "backdrop": "/kc6cVpMxhjupLifRjwJcAuUFjWr.jpg",
+      "overview": "Ji-won, who had cut ties with everyone, takes a job at a factory that provides lodging and meals. She finds her roommate Ju-hee, a girl who dances the Tango all the time, both burdensome and intriguing. Ji-won gets involved in Hyun-woo's accident and feels uneasy as she watches Ju-hee try to take all the responsibility herself.",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1208270": {
+    "backdrop_path": "/kc6cVpMxhjupLifRjwJcAuUFjWr.jpg",
+    "trailer": ""
+  },
+  "take charge of my heart|": [
+    "ok",
+    {
+      "tmdb_id": 289423,
+      "tmdb_type": "tv",
+      "tmdb_title": "Take Charge of My Heart",
+      "tmdb_year": "2026",
+      "poster": "/ecRrKGXfflZmDZBD4irdkybClT.jpg",
+      "backdrop": "/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg",
+      "overview": "A corporate heir with an artificial heart meets a woman who's literally electric. They strike a deal that makes his heart beat — in more ways than one.",
+      "rating": 8.6,
+      "genre_ids": [
+        10765,
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "t-h-e o-r-d-i-n-a-r-y j-a-c-k-p-o-t|2026": [
+    "none",
+    null
+  ],
+  "hana korea leaving north korea|2026": [
+    "none",
+    null
+  ],
+  "typhoon family kim min-ha, squid game kim joo-ryoung an seo-hyun|": [
+    "none",
+    null
+  ],
+  "guest- yoo jae myung & lee sun bin|": [
+    "none",
+    null
+  ],
+  "saimdang, memoir of colors|2017": [
+    "ok",
+    {
+      "tmdb_id": 67050,
+      "tmdb_type": "tv",
+      "tmdb_title": "Saimdang, Memoir of Colors",
+      "tmdb_year": "2017",
+      "poster": "/A6fstHMGWAr600TO0phKMJLkbiu.jpg",
+      "backdrop": "/rImlQGpGXu4iNfXao88eGr8sBkq.jpg",
+      "overview": "An art history lecturer, unfairly disgraced for refusing to certify a suspicious painting, endeavors to set the record straight by exploring the mystery of a 16th-century artist using a diary that may lead her to the genuine painting.",
+      "rating": 5.5,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:67050": {
+    "backdrop_path": "/rImlQGpGXu4iNfXao88eGr8sBkq.jpg",
+    "trailer": ""
+  },
+  "kian's bizarre b&b s2|2026": [
+    "none",
+    null
+  ],
+  "guest- dex|": [
+    "none",
+    null
+  ],
+  "guest- suho|": [
+    "none",
+    null
+  ],
+  "royal family|2011": [
+    "ok",
+    {
+      "tmdb_id": 46565,
+      "tmdb_type": "tv",
+      "tmdb_title": "Royal Family",
+      "tmdb_year": "2011",
+      "poster": "/vgcYfbRLSVoazIHYRsMXyEpYqwt.jpg",
+      "backdrop": "/tRqShGk9ONYV0odHxXefBVvjV6D.jpg",
+      "overview": "Two childhood friends grow up supporting each other through the difficulties of poverty, then meet again years later and stand by each other as they rise through the ranks of society. After marrying into a wealthy business family, Kim In Sook's life becomes a living hell. Seen by her in-laws as a gold-digging intruder, she is pushed to the margins. When her husband is killed in a helicopter accident, her mother-in-law takes away In Sook's beloved son. Enter Han Ji Hoon, an old friend of In Sook, and powerhouse new family lawyer determined to put a stop to In Sook's mistreatment. In Sook finally retaliates by launching a bold plan to take over the family company, and Ji Hoon supports her no matter the cost. In the midst of their battle for survival, their hearts are drawn together in a passion that could end up costing them everything.",
+      "rating": 7.2,
+      "genre_ids": [
+        18,
+        10751,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:46565": {
+    "backdrop_path": "/tRqShGk9ONYV0odHxXefBVvjV6D.jpg",
+    "trailer": ""
+  },
+  "choo young woo kim so hyun healing romance drama between steps|2026": [
+    "none",
+    null
+  ],
+  "eclipse cutter|2016": [
+    "none",
+    null
+  ],
+  "(the greatest love 11 )|2011": [
+    "none",
+    null
+  ],
+  "bioscopeapp.com|": [
+    "none",
+    null
+  ],
+  "viber - 09 2600 96 272|": [
+    "none",
+    null
+  ],
+  "telegram - abioscopeapp|": [
+    "none",
+    null
+  ],
+  "the final piece|2025": [
+    "ok",
+    {
+      "tmdb_id": 1418217,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Final Piece",
+      "tmdb_year": "2025",
+      "poster": "/tyf6yVVaDrFjOWrf8JkgaSgY8Aa.jpg",
+      "backdrop": "/fuJiEaf8NUESJQUEHouSPUUOXkt.jpg",
+      "overview": "Keisuke, a 10-year-old boy, living hard despite being abused by his father, finds a ray of light in the midst of his suffering and conflict ---- a shogi world where he fights quietly and passionately in his sharpened senses. Even though he gives up and tries to escape from the light, his passion for shogi continues to guide him thereafter. Eventually, he would learn the true meaning of life.",
+      "rating": 7.5,
+      "genre_ids": [
+        18,
+        9648,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1418217": {
+    "backdrop_path": "/fuJiEaf8NUESJQUEHouSPUUOXkt.jpg",
+    "trailer": ""
+  },
+  "heartless city cruel city|2013": [
+    "none",
+    null
+  ],
+  "heartless city bioscopeapp|2013": [
+    "none",
+    null
+  ],
+  "fujiko|2026": [
+    "ok",
+    {
+      "tmdb_id": 1454699,
+      "tmdb_type": "movie",
+      "tmdb_title": "Fujiko",
+      "tmdb_year": "2026",
+      "poster": "/1geX2K3nYweYFJvSQyGnNPy6FEj.jpg",
+      "backdrop": "/j1FYfJ7I1yoaikhJcD0KOtzjGIx.jpg",
+      "overview": "Subjected to harsh treatment by her husband Jiro’s family, Fujiko is devastated when Mari is kidnapped by Jiro’s relatives. With the help of her own mother, Chiyo, Fujiko regains her child. Against the advice and judgment of those around her, she chooses to raise Mari as a single mother.",
+      "rating": 7.2,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1454699": {
+    "backdrop_path": "/j1FYfJ7I1yoaikhJcD0KOtzjGIx.jpg",
+    "trailer": "https://www.youtube.com/watch?v=g-AysWtGaAE"
+  },
+  "moonfishing in aewol|2019": [
+    "ok",
+    {
+      "tmdb_id": 624584,
+      "tmdb_type": "movie",
+      "tmdb_title": "Moonfishing in Aewol",
+      "tmdb_year": "2019",
+      "poster": "/aZi0dvZ3hj5BcV6CyePvocZl14f.jpg",
+      "backdrop": "/5Js39HONUA0hMQShbLsLQ9sdFUA.jpg",
+      "overview": "A man on a bike trip across the country gets killed in an accident. His lover, So-wol, moves to the island where he died and settles down. 3 years later, the couple’s close friend, Cheol, pays her a surprise visit. Staying at her place, he goes fishing or ventures out looking for a particular lighthouse. Slowly, without knowing, the seemingly mundane daily life of island mends their broken heart.",
+      "rating": 5.8,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:624584": {
+    "backdrop_path": "/5Js39HONUA0hMQShbLsLQ9sdFUA.jpg",
+    "trailer": "https://www.youtube.com/watch?v=b-mcLj_Ko8Q"
+  },
+  "goodbye my car|2026": [
+    "ok",
+    {
+      "tmdb_id": 1654870,
+      "tmdb_type": "movie",
+      "tmdb_title": "Goodbye My Car",
+      "tmdb_year": "2026",
+      "poster": "/zhXGbk0YUHiVOTbiqQPO4fxIMFo.jpg",
+      "backdrop": "/aG1edVolwegoTk5nnW7qfQMi3VK.jpg",
+      "overview": "A veteran movie star faces a career crisis after a misinterpreted remark sparks public backlash and scrutiny over his driving and reputation.",
+      "rating": 0.0,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1654870": {
+    "backdrop_path": "/aG1edVolwegoTk5nnW7qfQMi3VK.jpg",
+    "trailer": "https://www.youtube.com/watch?v=nJ4TpWYXixo"
+  },
+  "not me that went viral|2025": [
+    "ok",
+    {
+      "tmdb_id": 1501242,
+      "tmdb_type": "movie",
+      "tmdb_title": "Not Me That Went Viral",
+      "tmdb_year": "2025",
+      "poster": "/nAvuksR3eQRok0VAr8Q7gW0o0Ma.jpg",
+      "backdrop": "/qJK0TdTDFS7aMtbCDuNwqI3yi6H.jpg",
+      "overview": "Yamagata is a middle-aged real estate sales manager. One day, a Twitter account that appears to belong to him seems to incriminate him for a murder of a young woman. He knows nothing about the account – but an online outrage declares him a dangerous criminal, and he ends up running for his life, both from the police and clout-chasing YouTubers. A body of another murdered young woman turns up at his house, and he receives an accusatory letter from the one who has framed him. But who would do such a thing? He's well-liked by everyone… or so he thinks.",
+      "rating": 5.8,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1501242": {
+    "backdrop_path": "/qJK0TdTDFS7aMtbCDuNwqI3yi6H.jpg",
+    "trailer": ""
+  },
+  "one week friends|2017": [
+    "ok",
+    {
+      "tmdb_id": 417760,
+      "tmdb_type": "movie",
+      "tmdb_title": "One Week Friends",
+      "tmdb_year": "2017",
+      "poster": "/A6UauiNi9G29kFQ6auKmYuBac88.jpg",
+      "backdrop": "/wMlcYOTlTwtjIxxOOgTfCpF7dsC.jpg",
+      "overview": "High school student Yuki Hase wants to become close with classmate Kaori Fujimiya who is alway by herself. Kaori Fujimiya refuses to become close with Yuki Hase, because she forgets her friends every new Monday. Even though Kaori tells Yuki why she doesn't want to become friends, Yuki still wants to become close to her.",
+      "rating": 6.7,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:417760": {
+    "backdrop_path": "/wMlcYOTlTwtjIxxOOgTfCpF7dsC.jpg",
+    "trailer": "https://www.youtube.com/watch?v=XNAh3ps_TKU"
+  },
+  "spec: close incarnation|2013": [
+    "ok",
+    {
+      "tmdb_id": 286737,
+      "tmdb_type": "movie",
+      "tmdb_title": "SPEC: Close~Incarnation",
+      "tmdb_year": "2013",
+      "poster": "/a3CCAoHlj46xr2Yu7X4ZOxFvkXE.jpg",
+      "backdrop": "/1uvz1fNbjcfmVFlNj4S2biXGZiQ.jpg",
+      "overview": "Mysteries are revealed like the words \"Simple Plan,\" \"Third Secret of Fatima\" and also the mysterious white man which are all mentioned in the movie \"SPEC: Heaven\".",
+      "rating": 7.3,
+      "genre_ids": [
+        80,
+        9648,
+        14,
+        35,
+        18
+      ],
+      "score": 0.98
+    }
+  ],
+  "details:movie:286737": {
+    "backdrop_path": "/1uvz1fNbjcfmVFlNj4S2biXGZiQ.jpg",
+    "trailer": ""
+  },
+  "go go 7os|2008": [
+    "none",
+    null
+  ],
+  "devils|": [
+    "ok",
+    {
+      "tmdb_id": 99741,
+      "tmdb_type": "tv",
+      "tmdb_title": "Devils",
+      "tmdb_year": "2020",
+      "poster": "/l4Pl7APWpRANULCirWTrcMPfdIl.jpg",
+      "backdrop": "/qynlO0iFgBPIM2aNbJKFBaBrxAx.jpg",
+      "overview": "After being implicated in a deadly scandal, a trader at a leading London bank fights to clear his name, but instead uncovers an intercontinental conspiracy masterminded by powerful forces operating in the shadows.",
+      "rating": 7.293,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "(cho seung-woo) (shin min-a)|": [
+    "none",
+    null
+  ],
+  "the ogre's bride|2026": [
+    "ok",
+    {
+      "tmdb_id": 293489,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Ogre's Bride",
+      "tmdb_year": "2026",
+      "poster": "/oZHzniVRilau9vY7mOe36smC09T.jpg",
+      "backdrop": "/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
+      "overview": "In a world where humans and ayakashi–supernatural beings–coexist, being chosen as an ayakashi’s bride is the ultimate honor. Yuzu, an ordinary schoolgirl, has been overlooked her whole life, eclipsed by the shadow of her sister Karin, a chosen bride. Just when Yuzu has had enough, she unexpectedly captures the heart of Reiya, a dashing ogre from a powerful clan who claims Yuzu as his own.",
+      "rating": 8.356,
+      "genre_ids": [
+        16,
+        18,
+        10765
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:293489": {
+    "backdrop_path": "/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
+    "trailer": "https://www.youtube.com/watch?v=mhEVYchaisg"
+  },
+  "guest- byun yo han & roh jae won|": [
+    "none",
+    null
+  ],
+  "attack the gas station 2|2010": [
+    "ok",
+    {
+      "tmdb_id": 38983,
+      "tmdb_type": "movie",
+      "tmdb_title": "Attack the Gas Station 2",
+      "tmdb_year": "2010",
+      "poster": "/xC4KG3ewDW4FwxtVQ5ptb7FGItK.jpg",
+      "backdrop": "/sE36pwtLFUzOPwmqBAvxtCQ8QXZ.jpg",
+      "overview": "It’s been 10 years since Mr. Park’s gas station was attacked by motorcycle gangs. To get his revenge, Park hires a quartet of dodgy boys: a lethal puncher, a footballer with a killer high kick, a potbellied wrestler, and a video game addict who mastered the art of bluffing. But these employees turn out to be more dangerous when they demand their overdue salaries.",
+      "rating": 6.059,
+      "genre_ids": [
+        28,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:38983": {
+    "backdrop_path": "/sE36pwtLFUzOPwmqBAvxtCQ8QXZ.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ufamsl-faS0"
+  },
+  "new recruit season 4: sabotage|2026": [
+    "none",
+    null
+  ],
+  "so1 to so3 tele|": [
+    "none",
+    null
+  ],
+  "lady vengeance|2005": [
+    "ok",
+    {
+      "tmdb_id": 4550,
+      "tmdb_type": "movie",
+      "tmdb_title": "Lady Vengeance",
+      "tmdb_year": "2005",
+      "poster": "/ifcxaKfzNQ6W8uSLpnGo7AfiSL8.jpg",
+      "backdrop": "/1N45Z1UQY3LMNJEHuyHj6NygOYq.jpg",
+      "overview": "Released after being wrongfully convicted and imprisoned for 13 years, a woman begins executing her elaborate plan of retribution.",
+      "rating": 7.502,
+      "genre_ids": [
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:4550": {
+    "backdrop_path": "/1N45Z1UQY3LMNJEHuyHj6NygOYq.jpg",
+    "trailer": "https://www.youtube.com/watch?v=deSJEDUi4rQ"
+  },
+  "black snake|2025": [
+    "ok",
+    {
+      "tmdb_id": 1556503,
+      "tmdb_type": "movie",
+      "tmdb_title": "Black Snake",
+      "tmdb_year": "2025",
+      "poster": "/gAzoz2sE3ZQOtCMf32ZrYFWEwkG.jpg",
+      "backdrop": "/DjHTSTGylwbKJFPSAo09z2P7rE.jpg",
+      "overview": "Tae-sik is a so-called \"Hit Man\" of a gang. But after his boss dies, the gang falls apart; and during a power struggle, Tae-sik's close gang member Gi-sun is murdered. Gi-sun was like a big brother to Tae-sik so he vows revenge. With the help of the dirty cop, Detectvie Han, Tae-sik is introduced to a woman named Mae-hwa. She provides clues for the murder and the two bond over their search for the killer. But during their search, Mae-hwa asks too many questions and it rubs the wrong people the wrong way that makes her end up being in danger; and now it is up to Tae-sik to rescue her.",
+      "rating": 5.0,
+      "genre_ids": [
+        80,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1556503": {
+    "backdrop_path": "/DjHTSTGylwbKJFPSAo09z2P7rE.jpg",
+    "trailer": ""
+  },
+  "the greatest love|2011": [
+    "ok",
+    {
+      "tmdb_id": 39273,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Greatest Love",
+      "tmdb_year": "2011",
+      "poster": "/foIZZlM7H8aB2AlA9xujrCdxDar.jpg",
+      "backdrop": "/1WtrLSriz1ACeuNMD30EPPsvkAU.jpg",
+      "overview": "Can you confidently love a person who you like but others don't? Muster up the courage and a love that seems like the worst to others can become the best for you. The most-liked guy in the country, who is loved by everyone, and the most-disliked woman in the country, who is criticized by everyone, squeeze out that courage as their feelings for each other grow.",
+      "rating": 7.543,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:39273": {
+    "backdrop_path": "/1WtrLSriz1ACeuNMD30EPPsvkAU.jpg",
+    "trailer": ""
+  },
+  "return the gift|2026": [
+    "ok",
+    {
+      "tmdb_id": 1696319,
+      "tmdb_type": "movie",
+      "tmdb_title": "Return the Gift",
+      "tmdb_year": "2026",
+      "poster": "/1mUhvxy0iFe1wOIF3b13Zg7WYmY.jpg",
+      "backdrop": "/xBk6lwSnzYmIWj0s9RcleOhPWwj.jpg",
+      "overview": "",
+      "rating": 0.0,
+      "genre_ids": [
+        10770,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1696319": {
+    "backdrop_path": "/xBk6lwSnzYmIWj0s9RcleOhPWwj.jpg",
+    "trailer": ""
+  },
+  "attack the gas station|1999": [
+    "ok",
+    {
+      "tmdb_id": 16606,
+      "tmdb_type": "movie",
+      "tmdb_title": "Attack the Gas Station!",
+      "tmdb_year": "1999",
+      "poster": "/z4EXiiifZCfqE9nc4FYhcCt12Kw.jpg",
+      "backdrop": "/kwAj4O11akIxRUj0mfxILKLGmK9.jpg",
+      "overview": "A quartet of disaffected Korean youths have robbed a Seoul gas station. After taking the gas station over, their wacky antics ensue; forcing the manager to sing, kidnapping customers that complain about the service, and staging fist-fights between street gang members and gas station employees; all of these reflect their own gripes against society.",
+      "rating": 6.608,
+      "genre_ids": [
+        28,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:16606": {
+    "backdrop_path": "/kwAj4O11akIxRUj0mfxILKLGmK9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=hFgtINKmWiA"
+  },
+  "love punch|2026": [
+    "ok",
+    {
+      "tmdb_id": 1467982,
+      "tmdb_type": "movie",
+      "tmdb_title": "Love Punch!",
+      "tmdb_year": "2026",
+      "poster": "/vIrzeYqCHsDX01YCHztApYAcTCb.jpg",
+      "backdrop": "/gEMeRXSlvdGHXlWQfP7kRqhAZeA.jpg",
+      "overview": "A delinquent who swore off fighting and love is tested when the leader of a rival school moves into his family's candy shop.",
+      "rating": 8.75,
+      "genre_ids": [
+        10749,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1467982": {
+    "backdrop_path": "/gEMeRXSlvdGHXlWQfP7kRqhAZeA.jpg",
+    "trailer": ""
+  },
+  "mash ville|2026": [
+    "ok",
+    {
+      "tmdb_id": 1287846,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mash Ville",
+      "tmdb_year": "2026",
+      "poster": "/bFg6uxKBEqnrrPhYEn1famAcqus.jpg",
+      "backdrop": "/eD24YZ1jxyOmMiK6ZYxhXyxIoYD.jpg",
+      "overview": "In a small rural town, Joo Se-jong sells bootleg alcohol with his two younger brothers. Thing is, someone has died after drinking their liquor, so they must take back the hooch they’ve brewed and sent to the town of Hwaseong, before another person perishes from it. While on a mission to retrieve their deadly booze, they come across two dangerous and homicidal cultists who are terrorizing the villagers. Now, they must also fight for their survival and go up against the murderous duo.",
+      "rating": 5.0,
+      "genre_ids": [
+        28,
+        37,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1287846": {
+    "backdrop_path": "/eD24YZ1jxyOmMiK6ZYxhXyxIoYD.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zZhMjx2fcdU"
+  },
+  "queen of ambition|2013": [
+    "ok",
+    {
+      "tmdb_id": 46594,
+      "tmdb_type": "tv",
+      "tmdb_title": "Queen of Ambition",
+      "tmdb_year": "2013",
+      "poster": "/o9H70FsxH4XoighY70YzWrXjq3o.jpg",
+      "backdrop": "/yjVhWDeK7A9yW9JhrfNhyJSS5Sd.jpg",
+      "overview": "When you grow up in extreme poverty, the experience can instill a steely resolve to succeed at all costs. Joo Da Hae is determined to leave her life of poverty behind and will stop at nothing until she achieves the wealth and lifestyle she so desires. Ha Ryu, who loved Da Hae and would have done anything for her, is used and betrayed by her in her greedy quest. He later becomes a public prosecutor who must bring her down. But the heartless Da Hae, who rises to become First Lady, has plenty of others who will sacrifice themselves at her whim, including the smitten Baek Do Hoon. Can the ruthless Da Hae be stopped before she goes too far?",
+      "rating": 7.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:46594": {
+    "backdrop_path": "/yjVhWDeK7A9yW9JhrfNhyJSS5Sd.jpg",
+    "trailer": ""
+  },
+  "street world fighter: directors’ war street world fighter: last stage 24h|": [
+    "none",
+    null
+  ],
+  "directors’ war dance director choreographer 24 last stage 24h directors’ war last stage 24h|": [
+    "none",
+    null
+  ],
+  "stella next to me|2025": [
+    "ok",
+    {
+      "tmdb_id": 1410957,
+      "tmdb_type": "movie",
+      "tmdb_title": "Stella Next to Me",
+      "tmdb_year": "2025",
+      "poster": "/ua4dAZAhwGNSWdwLB26lv5U0jam.jpg",
+      "backdrop": "/yynKsxf1DbP402QYMNXe9IEkh0W.jpg",
+      "overview": "A high school girl tries to hide her long-held feelings for her childhood friend-turned-actor – but the more famous he gets, the harder it becomes.",
+      "rating": 6.3,
+      "genre_ids": [
+        10749,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1410957": {
+    "backdrop_path": "/yynKsxf1DbP402QYMNXe9IEkh0W.jpg",
+    "trailer": "https://www.youtube.com/watch?v=TC4Q99FXJoA"
+  },
+  "shiri|1999": [
+    "ok",
+    {
+      "tmdb_id": 10355,
+      "tmdb_type": "movie",
+      "tmdb_title": "Shiri",
+      "tmdb_year": "1999",
+      "poster": "/7rmye0ThMHMT2VhZj7zdyCcHQVe.jpg",
+      "backdrop": "/7uvkSxYBRuFyZgO5usCctNaXXx8.jpg",
+      "overview": "North Korea's 8th Special Forces hijack a shipment of CTX, a potent new liquid explosive, and threatens South Korea as part of a plot to re-unify the two countries. Ryu and Lee, special agents of O.P.,  South Korea's secret intelligence service, attempt to track down the terrorists and find the CTX. Meanwhile Hee, the 8th's ultra-bad female sniper, resurfaces to wreak havoc and haunt Ryu.",
+      "rating": 6.389,
+      "genre_ids": [
+        28,
+        12,
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:10355": {
+    "backdrop_path": "/7uvkSxYBRuFyZgO5usCctNaXXx8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=iVGp7gBHz-4"
+  },
+  "i wish i had a wife|2001": [
+    "ok",
+    {
+      "tmdb_id": 161336,
+      "tmdb_type": "movie",
+      "tmdb_title": "I Wish I Had a Wife",
+      "tmdb_year": "2001",
+      "poster": "/tHe8cd5hC0a1JxmGOn19fSrGSw6.jpg",
+      "backdrop": "/HYXpzNRT82sxs1jwznynlSEdfM.jpg",
+      "overview": "A lonely Korean banker drags himself through the mundanity of his job and his vacuous social life in the hope that he will eventually find that special someone.",
+      "rating": 6.6,
+      "genre_ids": [
+        10749,
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:161336": {
+    "backdrop_path": "/HYXpzNRT82sxs1jwznynlSEdfM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=dnl6Y0MN6T0"
+  },
+  "season kian84 lee jun ho volleyball kim yeon koung le sserafim kazhua main cast|": [
+    "none",
+    null
+  ],
+  "seasonl season|": [
+    "none",
+    null
+  ],
+  "main cast|": [
+    "none",
+    null
+  ],
+  "some|2004": [
+    "none",
+    null
+  ],
+  "some korea action thriller|": [
+    "none",
+    null
+  ],
+  "green rose|2005": [
+    "ok",
+    {
+      "tmdb_id": 14057,
+      "tmdb_type": "tv",
+      "tmdb_title": "Green Rose",
+      "tmdb_year": "2005",
+      "poster": "/z80F465Qxwnp7ZyQ45iBiVEYypu.jpg",
+      "backdrop": "/tH5ghnt69gsTfs67hSmK1ZEMNEJ.jpg",
+      "overview": "Green Rose is a 2005 South Korean television series that aired on SBS from 19 March to 29 May 2005 on Saturdays and Sundays at 21:45 for 22 episodes. Starring Go Soo, Lee Da-hae, Lee Jong-hyuk and Kim Seo-hyung, Green Rose interweaves romance into a story of revenge to offer a fascinating drama.",
+      "rating": 7.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:14057": {
+    "backdrop_path": "/tH5ghnt69gsTfs67hSmK1ZEMNEJ.jpg",
+    "trailer": ""
+  },
+  "the 8 year engagement|2017": [
+    "ok",
+    {
+      "tmdb_id": 456063,
+      "tmdb_type": "movie",
+      "tmdb_title": "The 8-Year Engagement",
+      "tmdb_year": "2017",
+      "poster": "/8U2bPJMeNYKvQ9RkttiZJ5Jl5D1.jpg",
+      "backdrop": "/63q3Yk7yvMN1afU9j1YNJGyWx6d.jpg",
+      "overview": "Hisashi and Mai are a happy couple in their 20s who are engaged to be married. But three months before their wedding, Mai becomes seriously ill. Her heart stops momentarily, and she falls into a deep coma. Hisashi visits Mai at the hospital every day before work. With no idea if or when she will ever awake, Mai’s parents encourage Hisashi to find someone else, but he refuses to give up and continues to pray for her recovery. As if his prayers are answered, Mai begins to regain consciousness several years later, and even utters a few words. But tragically, she has suffered brain damage and has no memory of Hisashi.",
+      "rating": 7.274,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 0.98
+    }
+  ],
+  "details:movie:456063": {
+    "backdrop_path": "/63q3Yk7yvMN1afU9j1YNJGyWx6d.jpg",
+    "trailer": "https://www.youtube.com/watch?v=dDksVK2R5XA"
+  },
+  "spec: heaven|2012": [
+    "ok",
+    {
+      "tmdb_id": 137936,
+      "tmdb_type": "movie",
+      "tmdb_title": "SPEC: Heaven",
+      "tmdb_year": "2012",
+      "poster": "/eTVEQcDuqlKQVzKEcIq7yLBemMb.jpg",
+      "backdrop": "/l13M2f2UOlvCr3pmSnOvB48LzAv.jpg",
+      "overview": "Saya Toma is a female detective with an IQ of 201. Takeru Sebumi is a career detective with a distinguished background. They work on cases by postulating the \"SPEC\" of the unknown criminals and then deduce the criminal's unknown \"SPEC\" to make arrests. A mystery occurs when bodies are found on a cruiser in the ocean. Saya Toma and Ryo Kase of the Tokyo Metropolitan Police Department are brought in to solve the case.",
+      "rating": 7.2,
+      "genre_ids": [
+        80,
+        9648,
+        14,
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:137936": {
+    "backdrop_path": "/l13M2f2UOlvCr3pmSnOvB48LzAv.jpg",
+    "trailer": ""
+  },
+  "wrangler|2026": [
+    "ok",
+    {
+      "tmdb_id": 1208271,
+      "tmdb_type": "movie",
+      "tmdb_title": "Wrangler",
+      "tmdb_year": "2026",
+      "poster": "/k580gLw5GJLBBfFSp2DrMfrziwF.jpg",
+      "backdrop": "/sBvJ5otyjgBl5xr1myPeTLUJiP5.jpg",
+      "overview": "Hayoung, a successful dog trainer, is visited by her sister, Sora, who has a criminal record for murder. As Sora's bizarre behavior unsettles the training center and Hayoung's daily routine, buried truths and repressed desires start to rise to the surface.",
+      "rating": 6.333,
+      "genre_ids": [
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1208271": {
+    "backdrop_path": "/sBvJ5otyjgBl5xr1myPeTLUJiP5.jpg",
+    "trailer": ""
+  },
+  "the world of silence|2006": [
+    "ok",
+    {
+      "tmdb_id": 134768,
+      "tmdb_type": "movie",
+      "tmdb_title": "The World of Silence",
+      "tmdb_year": "2006",
+      "poster": "/tKoVY6jGruOC5hcyCq88jkttNzT.jpg",
+      "backdrop": "/kpXd9XNYFXrkCPsCWIgX7E8oFYf.jpg",
+      "overview": "A famous photographer with the ability to mind read returns after leaving due to his lover's suicide as she became aware of his ability. He becomes a guardian for a young girl, in midst of a serial killer's hunt.",
+      "rating": 6.857,
+      "genre_ids": [
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:134768": {
+    "backdrop_path": "/kpXd9XNYFXrkCPsCWIgX7E8oFYf.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2aGFwCdmn7o"
+  },
+  "summertime|2026": [
+    "ok",
+    {
+      "tmdb_id": 321984,
+      "tmdb_type": "tv",
+      "tmdb_title": "Summertime",
+      "tmdb_year": "2026",
+      "poster": "/fSilsCC2dtqVx1GBzseqHkBvI5d.jpg",
+      "backdrop": "/bBtRXEEXVT8aVqpa2tr4dm7wvWP.jpg",
+      "overview": "After 19 years of friendship, Eun-ho is oblivious to Do-hyun’s obsessive crush. But a new student’s arrival threatens to expose the perfect façade.",
+      "rating": 7.1,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:321984": {
+    "backdrop_path": "/bBtRXEEXVT8aVqpa2tr4dm7wvWP.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zY9mTImaoBg"
+  },
+  "burn|2026": [
+    "none",
+    null
+  ],
+  "neon japanese|": [
+    "none",
+    null
+  ],
+  "nana mori aoi yamada we are little zombies makoto nagahisa masterpiece|": [
+    "none",
+    null
+  ],
+  "toyoko kids|": [
+    "review",
+    {
+      "tmdb_id": 1776677,
+      "tmdb_type": "movie",
+      "tmdb_title": "Japan : Toyoko Kids",
+      "tmdb_year": "2026",
+      "poster": "/mRJbmsogt7Es2z4G3S8GwNo1RLo.jpg",
+      "backdrop": "/22DupStR9a3vp0K2R0tVCjbU0oG.jpg",
+      "overview": "Roaming the streets of Tokyo at night are the so-called \"Toyoko Kids\", marginalized youths rejected by Japanese society. They have found refuge in Kabukichō, the country's most notorious district. Officially, authorities count 300 Toyoko Kids; in reality, there are likely thousands of them, invisible or ignored.",
+      "rating": 7.3,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.79
+    }
+  ],
+  "tokyo taxi|2025": [
+    "ok",
+    {
+      "tmdb_id": 1422404,
+      "tmdb_type": "movie",
+      "tmdb_title": "Tokyo Taxi",
+      "tmdb_year": "2025",
+      "poster": "/PaWFgLV1os4yTGVMmaDgyJKPnc.jpg",
+      "backdrop": "/ay6qigYQARIOoxZUj0i9YtVlhou.jpg",
+      "overview": "One day, taxi driver Koji Usami is tasked with driving 85-year-old Sumire Takano from Shibamata, Tokyo to a senior care facility in Hayama, Kanagawa. Sumire asks Koji to make some detours. Gradually opening up to her, Sumire begins to tell the story of her grand past...",
+      "rating": 7.4,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1422404": {
+    "backdrop_path": "/ay6qigYQARIOoxZUj0i9YtVlhou.jpg",
+    "trailer": "https://www.youtube.com/watch?v=vtMGmg5dhaI"
+  },
+  "love against time|2026": [
+    "ok",
+    {
+      "tmdb_id": 329703,
+      "tmdb_type": "tv",
+      "tmdb_title": "Love Against Time",
+      "tmdb_year": "2026",
+      "poster": "/pzHUgSRZ7yPfmluUJqA4K3cBbCO.jpg",
+      "backdrop": "/sNJuYvCA5R1NrLJ4AqiJ7jjklAi.jpg",
+      "overview": "A group of young people who survived life-threatening health struggles moves into a house together to find true love. Having faced life's fragility firsthand, they look past the superficial to build deep, intense, and meaningful connections—without wasting a single second.",
+      "rating": 9.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:329703": {
+    "backdrop_path": "/sNJuYvCA5R1NrLJ4AqiJ7jjklAi.jpg",
+    "trailer": "https://www.youtube.com/watch?v=rayqADEP9HA"
+  },
+  "sl tele link|": [
+    "none",
+    null
+  ],
+  "s2 tele link|": [
+    "none",
+    null
+  ],
+  "the fin|2026": [
+    "ok",
+    {
+      "tmdb_id": 1418811,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Fin",
+      "tmdb_year": "2026",
+      "poster": "/azofjhgHBLvUkDAcrnBOWoosur2.jpg",
+      "backdrop": "/nmEC4cxuUVuWyzKMYzdCnLbhYw7.jpg",
+      "overview": "In a post-war, ecologically devastated Korea, mutated outcasts known as Omegas are exploited as cheap labor. Su-jin, a young government worker, begins to question the state's ideology as she pursues Mia, an Omega living in hiding.",
+      "rating": 6.4,
+      "genre_ids": [
+        14,
+        878,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1418811": {
+    "backdrop_path": "/nmEC4cxuUVuWyzKMYzdCnLbhYw7.jpg",
+    "trailer": "https://www.youtube.com/watch?v=mVy1IQXxTCM"
+  },
+  "heartless city cruel city|2026": [
+    "none",
+    null
+  ],
+  "2013 heartless city|": [
+    "none",
+    null
+  ],
+  "hospital playlist, pro bono jung kyung ho, children of nobody nam gyu ri, weightlifting fairy kim bok joo lee jae yoon crime, action, noir, romance|": [
+    "none",
+    null
+  ],
+  "hiv|": [
+    "ok",
+    {
+      "tmdb_id": 424237,
+      "tmdb_type": "movie",
+      "tmdb_title": "HIV",
+      "tmdb_year": "2014",
+      "poster": null,
+      "backdrop": null,
+      "overview": "Icflix presents the first Arabic film to portray the story of HIV and its impact on the social settings of those infected with the disease. This movie explores the life of an HIV patient Yousef as he tries to reclaim the life he once had.",
+      "rating": 8.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "our happy days|2026": [
+    "ok",
+    {
+      "tmdb_id": 313735,
+      "tmdb_type": "tv",
+      "tmdb_title": "Our Happy Days",
+      "tmdb_year": "2026",
+      "poster": "/3NyAGAgALv51AaYXPPHnDTISbJ7.jpg",
+      "backdrop": "/nydsd4EttPQyzgLaZpX8ybmZo7t.jpg",
+      "overview": "A developer risks everything to stop a powerful corporation from taking \"Joy,\" the AI she built.",
+      "rating": 8.0,
+      "genre_ids": [
+        10751,
+        18,
+        10766
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:313735": {
+    "backdrop_path": "/nydsd4EttPQyzgLaZpX8ybmZo7t.jpg",
+    "trailer": "https://www.youtube.com/watch?v=waV-T_-Lyds"
+  },
+  "new recruit so4 (kim dong-jun) han ga-in|2026": [
+    "none",
+    null
+  ],
+  "new recruit so4: sabotage|2026": [
+    "none",
+    null
+  ],
+  "s2 sl 10.26|": [
+    "none",
+    null
+  ],
+  "guest- joo woo jae & john park|": [
+    "none",
+    null
+  ],
+  "street restaurant fighter|2026": [
+    "ok",
+    {
+      "tmdb_id": 325056,
+      "tmdb_type": "tv",
+      "tmdb_title": "Street Restaurant Fighter",
+      "tmdb_year": "2026",
+      "poster": "/7o7WmXOybRKxGm0ygwyzSA8isQa.jpg",
+      "backdrop": "/6Cw6swnE9qTEvOwJ3XnXjQ4SeGU.jpg",
+      "overview": "Top chefs and restaurateurs from across Korea gather to launch new street food brands in a real-world business survival. From menu creation and pricing to service and turnover, every element of running a restaurant is tested. In a blind street battle where customers don’t know the chefs, only sales decide the winner.",
+      "rating": 9.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:325056": {
+    "backdrop_path": "/6Cw6swnE9qTEvOwJ3XnXjQ4SeGU.jpg",
+    "trailer": ""
+  },
+  "krack|2021": [
+    "ok",
+    {
+      "tmdb_id": 784572,
+      "tmdb_type": "movie",
+      "tmdb_title": "Krack",
+      "tmdb_year": "2021",
+      "poster": "/fMHGXVgtU9Vfb9Xg6S9SWShmRDz.jpg",
+      "backdrop": "/8c8ue83QX0mTEUNHmLmHcMfy8be.jpg",
+      "overview": "Pothuraju Veera Shankar is a hot-headed circle inspector from Andhra who doesn’t like to hear the word ‘background’. Wherever he is appointed in the state, he brings all the notorious gundas to their knees with his signature policing style. When Shankar is appointed in Ongole, the brutal Katari commits a spine-chilling murder and angers Shankar. How the rivalry between Pothuraju Veera Shankar and Katari turns worse is what Krack is all about.",
+      "rating": 5.882,
+      "genre_ids": [
+        28,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:784572": {
+    "backdrop_path": "/8c8ue83QX0mTEUNHmLmHcMfy8be.jpg",
+    "trailer": ""
+  },
+  "love, so divine|2004": [
+    "ok",
+    {
+      "tmdb_id": 49201,
+      "tmdb_type": "movie",
+      "tmdb_title": "Love, So Divine",
+      "tmdb_year": "2004",
+      "poster": "/8IPYhz6YcxASTg72XqOECfyAlSw.jpg",
+      "backdrop": "/1lwn2vhjoXGAr3jIkDXHNS1z4Nu.jpg",
+      "overview": "Kyu-sik is a seminary student, who one day falls during a church service, dropping a precious, pope-blessed relic. As punishment, he and his comic relief friend Seon-dal are sent away to a small church in rural Korea to work in a sort of priest limbo until they get their act together.",
+      "rating": 6.471,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:49201": {
+    "backdrop_path": "/1lwn2vhjoXGAr3jIkDXHNS1z4Nu.jpg",
+    "trailer": "https://www.youtube.com/watch?v=qR-h111HI7E"
+  },
+  "piranthanaal vazhthukal (2025|": [
+    "none",
+    null
+  ],
+  "december christmas|": [
+    "none",
+    null
+  ],
+  "ebenezer|": [
+    "ok",
+    {
+      "tmdb_id": 1567605,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ebenezer",
+      "tmdb_year": "2026",
+      "poster": "/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+      "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "rating": 7.513,
+      "genre_ids": [
+        14,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "dear santa|": [
+    "ok",
+    {
+      "tmdb_id": 1097870,
+      "tmdb_type": "movie",
+      "tmdb_title": "Dear Santa",
+      "tmdb_year": "2024",
+      "poster": "/fRbDHbGBXg6kwQYr3CRYeKPJW5q.jpg",
+      "backdrop": "/yYQDu8yX2zZaCa1hUWD24jq3JRu.jpg",
+      "overview": "Likeable 6th grader Liam writes to Santa asking him to prove that he's real. But Liam is dyslexic and accidentally sends his letter to Satan instead, who shows up at Liam's house, excited to have his first fanboy letter and wanting a little of Liam's soul.",
+      "rating": 6.127,
+      "genre_ids": [
+        35,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "endless journey of love|2025": [
+    "ok",
+    {
+      "tmdb_id": 1155234,
+      "tmdb_type": "movie",
+      "tmdb_title": "Endless Journey of Love",
+      "tmdb_year": "2025",
+      "poster": "/wrJ3kO7iXgGGGH4aFJIJXpCJOZJ.jpg",
+      "backdrop": "/buvV0wDXjyva8BY7MTBDaO9uHqt.jpg",
+      "overview": "In 1930s China, village girl Qian Xiao gains the power to control time, making her a target of powerful forces. As she uncovers the metropolis's hidden secrets, she faces peril and the cost of her gift.",
+      "rating": 9.051,
+      "genre_ids": [
+        10749,
+        16,
+        14,
+        12
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1155234": {
+    "backdrop_path": "/buvV0wDXjyva8BY7MTBDaO9uHqt.jpg",
+    "trailer": "https://www.youtube.com/watch?v=RNwvOW8tRmA"
+  },
+  "oriental cupid|2025": [
+    "none",
+    null
+  ],
+  "yue lao 914|": [
+    "none",
+    null
   ]
 }
