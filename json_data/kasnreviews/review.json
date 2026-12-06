@@ -41425,5 +41425,65 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14747",
+    "raw_title": "Chloe",
+    "query": "Chloe",
+    "tmdb": {
+      "tmdb_id": 28211,
+      "tmdb_type": "movie",
+      "tmdb_title": "Chloe",
+      "tmdb_year": "2010",
+      "poster": "/b1SQETW5XglZb8eGnmb648lVANw.jpg",
+      "backdrop": "/yo7rPvwjHHYDM1bw4OgTZJY6QYP.jpg",
+      "overview": "Catherine and David Stewart are a well-to-do couple living in a posh area of Toronto, but all is not well in paradise. Catherine suspects that David is cheating on her, so she hires an escort named Chloe to meet David and see if he gives in to temptation — but events spin out of control when Chloe spills the details of her torrid encounters.",
+      "rating": 6.147,
+      "genre_ids": [
+        18,
+        53,
+        9648
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14750",
+    "raw_title": "Closer",
+    "query": "Closer",
+    "tmdb": {
+      "tmdb_id": 2288,
+      "tmdb_type": "movie",
+      "tmdb_title": "Closer",
+      "tmdb_year": "2004",
+      "poster": "/fGGaokx4k00S0J603VG53Qlr9jz.jpg",
+      "backdrop": "/s7oDV92ltdecJ7BTfGSOgsDi900.jpg",
+      "overview": "The relationships of two couples become complicated and deceitful when the man from one couple meets the woman of the other.",
+      "rating": 6.832,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14751",
+    "raw_title": "18+မို့အမြင်မသင့်တော်ရင်ကျော်သွားပေးကြပါ🙏",
+    "query": "viva max",
+    "tmdb": {
+      "tmdb_id": 66485,
+      "tmdb_type": "movie",
+      "tmdb_title": "Viva Max!",
+      "tmdb_year": "1969",
+      "poster": "/9FRqnAuDNKmMtESwv98RaGMLgsE.jpg",
+      "backdrop": "/8DpmFCxyNckvLtnXe3AMMGX5jao.jpg",
+      "overview": "In order to prove his greatness to his unimpressed girlfriend, Mexican general Max takes a group of men across the border and recaptures the Alamo - international hijinks ensue!",
+      "rating": 5.4,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
   }
 ]
