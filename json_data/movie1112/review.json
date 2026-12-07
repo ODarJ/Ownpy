@@ -10392,5 +10392,26 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9405",
+    "raw_title": "D-o-u-b-l-e T-r-o-u-b-l-e (2026)",
+    "query": "Las Vegas",
+    "tmdb": {
+      "tmdb_id": 2389,
+      "tmdb_type": "tv",
+      "tmdb_title": "Las Vegas",
+      "tmdb_year": "2003",
+      "poster": "/AknZ6uDYvswlIrUKDm2Nte32xge.jpg",
+      "backdrop": "/mlEkLMkyL9ldRz4fnLANV4XsHsl.jpg",
+      "overview": "Ed Deline is a strict ex-CIA officer who went from being Head of Security to becoming President of Operations of the Montecito, whose job is to run the day-to-day operations of the casino. Following his departure, former Marine Danny McCoy, Ed's former protégé, becomes the Montecito's new President of Operations.",
+      "rating": 7.004,
+      "genre_ids": [
+        18,
+        10759,
+        80
+      ],
+      "score": 1.0
+    }
   }
 ]

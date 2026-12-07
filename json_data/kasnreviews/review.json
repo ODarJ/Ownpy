@@ -41525,5 +41525,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14762",
+    "raw_title": "Carol",
+    "query": "Carol",
+    "tmdb": {
+      "tmdb_id": 258480,
+      "tmdb_type": "movie",
+      "tmdb_title": "Carol",
+      "tmdb_year": "2015",
+      "poster": "/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
+      "backdrop": "/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
+      "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
+      "rating": 7.487,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14766",
+    "raw_title": "Closer",
+    "query": "Closer",
+    "tmdb": {
+      "tmdb_id": 2288,
+      "tmdb_type": "movie",
+      "tmdb_title": "Closer",
+      "tmdb_year": "2004",
+      "poster": "/fGGaokx4k00S0J603VG53Qlr9jz.jpg",
+      "backdrop": "/s7oDV92ltdecJ7BTfGSOgsDi900.jpg",
+      "overview": "The relationships of two couples become complicated and deceitful when the man from one couple meets the woman of the other.",
+      "rating": 6.832,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
   }
 ]
