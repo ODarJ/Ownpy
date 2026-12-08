@@ -16204,5 +16204,63 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13116",
+    "raw_title": "Signal Season 2 : The Second Signal (2026)",
+    "query": "The Second Signal",
+    "tmdb": {
+      "tmdb_id": 752422,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Second Signal",
+      "tmdb_year": "2020",
+      "poster": "/dk5TLLPBi3sSzYHBhl7xrJ6xu9A.jpg",
+      "backdrop": null,
+      "overview": "1987. Up-and-coming video artist K. Weston has abandoned her NYC post and returned to her empty childhood home in Santa Fe, NM. She works alone, but a mysterious \"second signal\" keeps appearing on the VHS tapes she records. Is it mundane interference, paranoid delusion, or is someone (or something) trying to communicate with her?",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13118",
+    "raw_title": "Doctor 2021",
+    "query": "Review",
+    "tmdb": {
+      "tmdb_id": 62611,
+      "tmdb_type": "tv",
+      "tmdb_title": "Review",
+      "tmdb_year": "2014",
+      "poster": "/igseZf0ClaW0kzqnAIORuXjNxkR.jpg",
+      "backdrop": "/dr8oooQY5BJuHihzk6JihNiOrdW.jpg",
+      "overview": "A review of a movie, or a restaurant, or a car—or whatever else that typically falls under a critic's domain—is all well and good, and can even be helpful at times. But how can one find out about myriad other experiences that are never tackled in reviews? Enter Forrest MacNeil, a critic who goes beyond overviews of life's more-common subjects—way beyond—to satisfy the curiosity of others: The adrenaline rush of stealing; the danger of drug addiction; the delight of sleeping with a celebrity. MacNeil tries anything suggested by viewers of his TV show, then presents a 1-to-5-star review. But his unwavering commitment to experiencing intense adventures means he must deal with the unintended consequences of such a goal.",
+      "rating": 7.5,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13121",
+    "raw_title": "Ben 10  Ultimate Alien 👑👑",
+    "query": "Ben 10 Ultimate Alien",
+    "tmdb": {
+      "tmdb_id": 31109,
+      "tmdb_type": "tv",
+      "tmdb_title": "Ben 10: Ultimate Alien",
+      "tmdb_year": "2010",
+      "poster": "/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
+      "backdrop": "/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
+      "overview": "With his secret identity now revealed to the world, Ben Tennyson continues to fight evil as a superhero with the help of the newly acquired Ultimatrix.",
+      "rating": 8.223,
+      "genre_ids": [
+        16,
+        10759,
+        10765,
+        10762
+      ],
+      "score": 1.0
+    }
   }
 ]

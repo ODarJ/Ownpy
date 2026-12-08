@@ -20441,5 +20441,25 @@
       "genre_ids": [],
       "score": 0.73
     }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4600",
+    "raw_title": "🌸 လူတိုင်းရဲ့အမြင်မှာ အေးအေးဆေးဆေးနဲ့ ဘာမှထူးခြားမှုမရှိတဲ့ မိန်းကလေးတစ်ယောက်ဟာ နှစ်ပေါင်းများစွာ အနိုင်ကျင့်ခံခဲ့ရပြီးနောက် သူမရဲ့အမှောင်ဘက်ခြမ်းကို ဖော်ထုတ်လာသောအခါ...",
+    "query": "Rhiannon",
+    "tmdb": {
+      "tmdb_id": 1584562,
+      "tmdb_type": "movie",
+      "tmdb_title": "Rhiannon",
+      "tmdb_year": "1984",
+      "poster": "/mGvW6PLcPv6FamPymo3p8KRtpF7.jpg",
+      "backdrop": null,
+      "overview": "A TV drama based on work by Welsh writer Dylan Thomas.",
+      "rating": 8.0,
+      "genre_ids": [
+        10770,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
