@@ -16301,5 +16301,24 @@
       ],
       "score": 0.81
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13128",
+    "raw_title": "Passenger",
+    "query": "Passenger",
+    "tmdb": {
+      "tmdb_id": 1368314,
+      "tmdb_type": "movie",
+      "tmdb_title": "Passenger",
+      "tmdb_year": "2026",
+      "poster": "/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
+      "backdrop": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+      "overview": "After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger that won't stop until it claims them both turns their van life adventure into a nightmare.",
+      "rating": 7.224,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
   }
 ]
