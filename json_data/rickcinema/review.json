@@ -16262,5 +16262,44 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13125",
+    "raw_title": "Signal Season 2 : The Second Signal (2026)",
+    "query": "The Second Signal",
+    "tmdb": {
+      "tmdb_id": 752422,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Second Signal",
+      "tmdb_year": "2020",
+      "poster": "/dk5TLLPBi3sSzYHBhl7xrJ6xu9A.jpg",
+      "backdrop": null,
+      "overview": "1987. Up-and-coming video artist K. Weston has abandoned her NYC post and returned to her empty childhood home in Santa Fe, NM. She works alone, but a mysterious \"second signal\" keeps appearing on the VHS tapes she records. Is it mundane interference, paranoid delusion, or is someone (or something) trying to communicate with her?",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13126",
+    "raw_title": "📺 Junji Ito Maniac : Japanese Tales",
+    "query": "Junji Ito Maniac : Japanese Tales",
+    "tmdb": {
+      "tmdb_id": 203704,
+      "tmdb_type": "tv",
+      "tmdb_title": "Junji Ito Maniac: Japanese Tales of the Macabre",
+      "tmdb_year": "2023",
+      "poster": "/eE3vyu2F8upsQujhS8IP7QiG8Hm.jpg",
+      "backdrop": "/tI4A1Md9J5QHARl60TsMpekSsvg.jpg",
+      "overview": "From the mind of horror manga maestro Junji Ito comes a spine-tingling selection of some of his most bizarre, disturbing and terrifying tales.",
+      "rating": 7.0,
+      "genre_ids": [
+        16,
+        9648,
+        10765,
+        18
+      ],
+      "score": 0.81
+    }
   }
 ]

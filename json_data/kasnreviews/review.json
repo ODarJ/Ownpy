@@ -41605,5 +41605,25 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/14790",
+    "raw_title": "Carol",
+    "query": "Carol",
+    "tmdb": {
+      "tmdb_id": 258480,
+      "tmdb_type": "movie",
+      "tmdb_title": "Carol",
+      "tmdb_year": "2015",
+      "poster": "/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
+      "backdrop": "/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
+      "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman.",
+      "rating": 7.487,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
