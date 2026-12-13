@@ -20478,5 +20478,65 @@
       "genre_ids": [],
       "score": 0.73
     }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4634",
+    "raw_title": "တန်ဖိုးကြီးအနုပညာလက်ရာတွေကို ခိုးယူဖို့ ဇိမ်ခံပင်ဟောက်စ်တစ်ခုထဲ ဝင်ရောက်ခဲ့တဲ့ သူခိုးတစ်ယောက်ဟာ လုံခြုံရေးစနစ်ကြောင့် အခန်းထဲမှာ ပိတ်မိသွားပြီး အပြင်ထွက်ပေါက်မရှိတဲ့ အခြေအနေမှာ အသက်ရှင်ဖို့ ကြိုးစားရတ",
+    "query": "Nemo",
+    "tmdb": {
+      "tmdb_id": 249836,
+      "tmdb_type": "movie",
+      "tmdb_title": "Dream One",
+      "tmdb_year": "1984",
+      "poster": "/fordUW0iffIjFgX2GCrb8Srmj31.jpg",
+      "backdrop": "/xPDmhbagWTbe08Hc7QqL4qlMVxK.jpg",
+      "overview": "Based on Winsor McCay's comic strip, a little boy embarks on a dream-like adventure. Also known as Dream One.",
+      "rating": 3.9,
+      "genre_ids": [
+        14,
+        12
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4636",
+    "raw_title": "လူဆိုးတွေကို တိုက်ဖျက်ဖို့ ဖန်တီးထားတဲ့ စက်ရုပ်ရဲတပ်ဖွဲ့ဝင်တစ်ယောက်ဟာ သူ့ရဲ့ လူသားအတိတ်ကို ပြန်လည်သတိရလာပြီး သူ့ကို ဖန်တီးခဲ့တဲ့ ကုမ္ပဏီကြီးရဲ့ လျှို့ဝှက်ချက်တွေနဲ့ အကျင့်ပျက်ခြစားမှုတွေကို ရင်ဆိုင်ရတ",
+    "query": "RoboCop",
+    "tmdb": {
+      "tmdb_id": 5548,
+      "tmdb_type": "movie",
+      "tmdb_title": "RoboCop",
+      "tmdb_year": "1987",
+      "poster": "/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+      "backdrop": "/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+      "overview": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company's nefarious plans, he turns on his masters.",
+      "rating": 7.375,
+      "genre_ids": [
+        28,
+        53,
+        878
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4637",
+    "raw_title": "သမိုင်းမှာ အထူးချွန်ဆုံး ပါရမီရှင်တစ်ယောက်အဖြစ် မှတ်တမ်းဝင်ခဲ့တဲ့ Leonardo da Vinci ဟာ ငယ်ရွယ်စဉ်ကတည်းက သူ့ရဲ့ ထူးခြားတဲ့ ဉာဏ်ရည်နဲ့ တီထွင်နိုင်စွမ်းတွေကို အသုံးချပြီး အာဏာရှင်တွေရဲ့ လျှို့ဝှက်ချက်တွေ",
+    "query": "Leonardo da Vinci",
+    "tmdb": {
+      "tmdb_id": 255451,
+      "tmdb_type": "tv",
+      "tmdb_title": "Leonardo da Vinci",
+      "tmdb_year": "2024",
+      "poster": "/omr3gOumHqrIILUcDoEzl8H2VsU.jpg",
+      "backdrop": "/3Bv91Fr75x2jex4ANLW8WZO8b3Y.jpg",
+      "overview": "This two-part, four-hour documentary delves into the world of a 15th-century art titan and unravels his journey while shedding light on his lasting impact on future generations.",
+      "rating": 7.8,
+      "genre_ids": [
+        99
+      ],
+      "score": 1.0
+    }
   }
 ]

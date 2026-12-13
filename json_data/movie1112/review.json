@@ -10740,5 +10740,26 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9525",
+    "raw_title": "🔡🔡😌😌🔡🔡ဖောက်ပင်မရှိ့တဲ့တစ်ပါတ်စာမပြောက်ပါတ်သီး။",
+    "query": "save",
+    "tmdb": {
+      "tmdb_id": 72690,
+      "tmdb_type": "tv",
+      "tmdb_title": "Save Me",
+      "tmdb_year": "2017",
+      "poster": "/oflwibJLRZZtYDUdjEu0XWD7lIi.jpg",
+      "backdrop": "/ssmKNLHwGJCSBUMcmo1FeBLCNqu.jpg",
+      "overview": "Four young men come to the rescue of a former classmate whose family has been sucked into the clutches of a religious cult and its charismatic leader.",
+      "rating": 8.1,
+      "genre_ids": [
+        80,
+        35,
+        18
+      ],
+      "score": 0.73
+    }
   }
 ]
