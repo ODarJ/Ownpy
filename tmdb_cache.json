@@ -212017,5 +212017,2666 @@
       ],
       "score": 1.0
     }
-  ]
+  ],
+  "i-n w-a-v-e-s|2026": [
+    "none",
+    null
+  ],
+  "(los angeles) (aj) (surfing) (kristen) (bone cancer)|": [
+    "none",
+    null
+  ],
+  "(surfing)|": [
+    "ok",
+    {
+      "tmdb_id": 654072,
+      "tmdb_type": "movie",
+      "tmdb_title": "Surfing",
+      "tmdb_year": "1982",
+      "poster": null,
+      "backdrop": null,
+      "overview": "Short documentary on surfing.",
+      "rating": 0.0,
+      "genre_ids": [
+        99
+      ],
+      "score": 1.0
+    }
+  ],
+  "m-y c-h-r-i-s-t-m-a-s c-o-w-b-o-y|2026": [
+    "none",
+    null
+  ],
+  "(news producer)|": [
+    "none",
+    null
+  ],
+  "c-o-m-i-n-g o-f a-g-e|2026": [
+    "none",
+    null
+  ],
+  "(gi ju-bong) (yang mal-bok)|": [
+    "none",
+    null
+  ],
+  "(ha yoon-kyung)|": [
+    "none",
+    null
+  ],
+  "n-i-r-a-m|2026": [
+    "none",
+    null
+  ],
+  "coming of age|2026": [
+    "ok",
+    {
+      "tmdb_id": 1532365,
+      "tmdb_type": "movie",
+      "tmdb_title": "Coming of Age",
+      "tmdb_year": "2026",
+      "poster": "/tR9kbyoS34wl11oQ6YJoNkn5F8e.jpg",
+      "backdrop": "/1zNnHqA1FwJOmUNXAoucMmr9YXl.jpg",
+      "overview": "Welding engineer Cheol-taek is diagnosed with terminal cancer one day. This news begins to affect not only his only daughter Jeong-mi, who works as a bit-part actress, but also the lives of Hyun-sook, who had effectively divorced Cheol-taek and was enjoying retirement after finishing her career as a civil servant; Ok-nam, Hyun-sook's mother approaching her nineties; Cheol-taek's older brother Kwan-taek; and Kwan-taek's grandson Dong-min.",
+      "rating": 6.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1532365": {
+    "backdrop_path": "/1zNnHqA1FwJOmUNXAoucMmr9YXl.jpg",
+    "trailer": ""
+  },
+  "group join|": [
+    "none",
+    null
+  ],
+  "group link|": [
+    "none",
+    null
+  ],
+  "adventure|": [
+    "review",
+    {
+      "tmdb_id": 15260,
+      "tmdb_type": "tv",
+      "tmdb_title": "Adventure Time",
+      "tmdb_year": "2010",
+      "poster": "/qk3eQ8jW4opJ48gFWYUXWaMT4l.jpg",
+      "backdrop": "/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
+      "overview": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo.",
+      "rating": 8.5,
+      "genre_ids": [
+        16,
+        35,
+        10765
+      ],
+      "score": 0.78
+    }
+  ],
+  "oro arrow head|2021": [
+    "none",
+    null
+  ],
+  "the yeti|2026": [
+    "ok",
+    {
+      "tmdb_id": 1418657,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Yeti",
+      "tmdb_year": "2026",
+      "poster": "/zaqEfoKcWkVni2eONhJ7DRhMO8Q.jpg",
+      "backdrop": "/1ytf7rzkZ7RLlMnBdGggQ0ENe6z.jpg",
+      "overview": "When an oil tycoon and a famous adventurer vanish into the harsh winter of remote northern Alaska, a hand-picked rescue team endeavors to bring them home. What they don’t know is that they are trespassing on The Yeti’s territory, and the elements are the least of their worries.",
+      "rating": 5.773,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1418657": {
+    "backdrop_path": "/1ytf7rzkZ7RLlMnBdGggQ0ENe6z.jpg",
+    "trailer": "https://www.youtube.com/watch?v=7rXJdyv5cRQ"
+  },
+  "little trouble girl|2025": [
+    "ok",
+    {
+      "tmdb_id": 1019871,
+      "tmdb_type": "movie",
+      "tmdb_title": "Little Trouble Girls",
+      "tmdb_year": "2025",
+      "poster": "/etH5TJk18eua1i4xke8E2rYEpqB.jpg",
+      "backdrop": "/uK2q3uZO6yd5aS9C6u1mJmtGdgU.jpg",
+      "overview": "Introverted 16-year-old Lucia befriends a popular student after joining an all-girl choir at Catholic school. When the choir travels to a convent for a weekend of rehearsals, Lucia starts to navigate the unfamiliar surroundings, complex teenage social structures, and her own sexual awakening.",
+      "rating": 6.875,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.97
+    }
+  ],
+  "details:movie:1019871": {
+    "backdrop_path": "/uK2q3uZO6yd5aS9C6u1mJmtGdgU.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Rm9m7u-NsN4"
+  },
+  "bedevilled|2010": [
+    "ok",
+    {
+      "tmdb_id": 59421,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bedevilled",
+      "tmdb_year": "2010",
+      "poster": "/uqvG28xhk34ExPZYu2wRGmKB34h.jpg",
+      "backdrop": "/5cnEvJ7W0lfR8auMXoSLxZOnEX1.jpg",
+      "overview": "A disillusioned Seoul woman visits a remote island to reconnect with a childhood friend, only to find her trapped in an oppressive cycle of physical, mental, and sexual abuse. As tensions escalate, the situation spirals into a harrowing tale of survival and retribution.",
+      "rating": 7.222,
+      "genre_ids": [
+        53,
+        80,
+        18,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:59421": {
+    "backdrop_path": "/5cnEvJ7W0lfR8auMXoSLxZOnEX1.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Bj6SCYSYwcI"
+  },
+  "descendants|2015": [
+    "ok",
+    {
+      "tmdb_id": 277217,
+      "tmdb_type": "movie",
+      "tmdb_title": "Descendants",
+      "tmdb_year": "2015",
+      "poster": "/65DkgHPSLVjgr6IYkpY9Aqqqid5.jpg",
+      "backdrop": "/20ncMtoy9Cxy6OQxgXZemHoFymz.jpg",
+      "overview": "A present-day idyllic kingdom where the benevolent teenage son of King Adam and Queen Belle offers a chance of redemption for the troublemaking offspring of Disney's classic villains: Cruella De Vil (Carlos), Maleficent (Mal), the Evil Queen (Evie) and Jafar (Jay).",
+      "rating": 7.184,
+      "genre_ids": [
+        10751,
+        12,
+        14,
+        10770
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:277217": {
+    "backdrop_path": "/20ncMtoy9Cxy6OQxgXZemHoFymz.jpg",
+    "trailer": "https://www.youtube.com/watch?v=t4UUQqefajc"
+  },
+  "comic girl squad|2019": [
+    "ok",
+    {
+      "tmdb_id": 680049,
+      "tmdb_type": "movie",
+      "tmdb_title": "Comic Girl Squad",
+      "tmdb_year": "2019",
+      "poster": "/tv7CSXhEnbryZ4yP0U0cXS8KQUK.jpg",
+      "backdrop": "/kV2r33a8Tlt3iIU5iTwNaXzvxj8.jpg",
+      "overview": "",
+      "rating": 4.0,
+      "genre_ids": [
+        18,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:680049": {
+    "backdrop_path": "/kV2r33a8Tlt3iIU5iTwNaXzvxj8.jpg",
+    "trailer": ""
+  },
+  "korea|": [
+    "review",
+    {
+      "tmdb_id": 73048,
+      "tmdb_type": "tv",
+      "tmdb_title": "SNL Korea",
+      "tmdb_year": "2011",
+      "poster": "/1feD9WnGOU19juCw79fACNmG7n4.jpg",
+      "backdrop": "/k82HByudvbDHPmu2gMRJ2E3oAJ5.jpg",
+      "overview": "Korea's version of the late-night live television sketch comedy and variety show. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory cast members.",
+      "rating": 8.2,
+      "genre_ids": [
+        10764,
+        35
+      ],
+      "score": 0.71
+    }
+  ],
+  "sci horror|": [
+    "none",
+    null
+  ],
+  "synchronic|2019": [
+    "ok",
+    {
+      "tmdb_id": 549294,
+      "tmdb_type": "movie",
+      "tmdb_title": "Synchronic",
+      "tmdb_year": "2020",
+      "poster": "/wgm4gdJwb7iSYX0uBsRAZmHQmPm.jpg",
+      "backdrop": "/zh1M8fE2vQ0BKxYzIvMYan7ryV.jpg",
+      "overview": "Two New Orleans paramedics' lives are ripped apart after encountering a series of horrific deaths linked to a designer drug with bizarre, otherworldly effects.",
+      "rating": 6.345,
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:549294": {
+    "backdrop_path": "/zh1M8fE2vQ0BKxYzIvMYan7ryV.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fl_kzTQvPVw"
+  },
+  "kanimangalam kovilakam|2026": [
+    "ok",
+    {
+      "tmdb_id": 1594591,
+      "tmdb_type": "movie",
+      "tmdb_title": "Kanimangalam Kovilakam",
+      "tmdb_year": "2026",
+      "poster": "/7iCV99rBXcrU34AU8LAeUUOudHu.jpg",
+      "backdrop": "/j8eu70oQnqakpKXWNZkV4ZGhDGV.jpg",
+      "overview": "A haunted cemetery draws attention away from the real supernatural force lurking in a nearby hostel, where three students become entangled with an unexplained energy.",
+      "rating": 1.0,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1594591": {
+    "backdrop_path": "/j8eu70oQnqakpKXWNZkV4ZGhDGV.jpg",
+    "trailer": "https://www.youtube.com/watch?v=_rVVbgCpVUg"
+  },
+  "about cherry|2012": [
+    "ok",
+    {
+      "tmdb_id": 94901,
+      "tmdb_type": "movie",
+      "tmdb_title": "About Cherry",
+      "tmdb_year": "2012",
+      "poster": "/gl6Q7GwDnwHDNd1emmQBoyUKiwB.jpg",
+      "backdrop": "/2kaBbThrOp8ZXf8iSuGmiuI2Zwd.jpg",
+      "overview": "18-year-old Angelina shuffles between school, a dead-end job, her exploitative boyfriend, and home, where her life consists of cleaning up after her alcoholic mother and protecting her younger sister from their menacing stepfather. After arranging an escape to San Francisco with her best friend Andrew, she soon finds herself dating a coke-addicted attorney and becoming immersed in the local porn industry, mentored by lesbian director Margaret, who has more than just a professional interest in Angelina's talents.",
+      "rating": 4.594,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:94901": {
+    "backdrop_path": "/2kaBbThrOp8ZXf8iSuGmiuI2Zwd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Pm6RlqnxI-Y"
+  },
+  "toxic relationship ...?|": [
+    "none",
+    null
+  ],
+  "sleeping with the enemy|1991": [
+    "ok",
+    {
+      "tmdb_id": 7442,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sleeping with the Enemy",
+      "tmdb_year": "1991",
+      "poster": "/zaUkndJP8IClB1gMsbw13PoVeLS.jpg",
+      "backdrop": "/apUbdi4nGrD5VGIaxErtpsn7ST8.jpg",
+      "overview": "A young woman fakes her own death in an attempt to escape her nightmarish marriage, but discovers it is impossible to elude her controlling husband.",
+      "rating": 6.528,
+      "genre_ids": [
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:7442": {
+    "backdrop_path": "/apUbdi4nGrD5VGIaxErtpsn7ST8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=FcQqsrf2gik"
+  },
+  "(1) m9 myanmar|": [
+    "none",
+    null
+  ],
+  "party|": [
+    "none",
+    null
+  ],
+  "the collection|2012": [
+    "ok",
+    {
+      "tmdb_id": 134597,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Collection",
+      "tmdb_year": "2012",
+      "poster": "/bd7FtchKEOybnfS3RfdXL9mJM83.jpg",
+      "backdrop": "/nomlXclaf2V5RzHp7OTq9GY8xSH.jpg",
+      "overview": "Arkin escapes with his life from the vicious grips of \"The Collector\" during an entrapment party where he adds beautiful Elena to his \"Collection.\" Instead of recovering from the trauma, Arkin is suddenly abducted from the hospital by mercenaries hired by Elena's wealthy father. Arkin is blackmailed to team up with the mercenaries and track down The Collector's booby trapped warehouse and save Elena.",
+      "rating": 6.375,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:134597": {
+    "backdrop_path": "/nomlXclaf2V5RzHp7OTq9GY8xSH.jpg",
+    "trailer": "https://www.youtube.com/watch?v=LSH58RofLWg"
+  },
+  "the blood of desire|2024": [
+    "ok",
+    {
+      "tmdb_id": 1218254,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Blood of Desire",
+      "tmdb_year": "2024",
+      "poster": "/8mXqH40gqYaMXbXeRTEcAPcdjNk.jpg",
+      "backdrop": "/qalu1ANZNxf2z6bzHOFkmxagEjE.jpg",
+      "overview": "Tortoise, a street thug with a hard life, happens to land a big mission, which he considers a ‘game changing’ chance; an opportunity to go from rags to riches. He volunteers to set up Hare to bring the liver of Hare for his big boss the Dragon King, who needs a transplant. As the fate would have it, however, he finds out that Hare is actually his childhood friend from the orphanage and Tortoise's sister owes Hare a lot from a long time ago. Torn between friendship and ‘a better life’, Tortoise is faced with a life and death choice.",
+      "rating": 5.0,
+      "genre_ids": [
+        28,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1218254": {
+    "backdrop_path": "/qalu1ANZNxf2z6bzHOFkmxagEjE.jpg",
+    "trailer": ""
+  },
+  "return to silent hill|2025": [
+    "ok",
+    {
+      "tmdb_id": 680493,
+      "tmdb_type": "movie",
+      "tmdb_title": "Return to Silent Hill",
+      "tmdb_year": "2026",
+      "poster": "/4xf7KoifUAjMbhSRcjuZv4Eu0FQ.jpg",
+      "backdrop": "/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
+      "overview": "When James receives a mysterious letter from his lost love Mary, he is drawn to Silent Hill—a once-familiar town now consumed by darkness. As he searches for her, James faces monstrous creatures and unravels a terrifying truth that will push him to the edge of his sanity.",
+      "rating": 5.272,
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "girl from nowhere : the reset|2026": [
+    "ok",
+    {
+      "tmdb_id": 310935,
+      "tmdb_type": "tv",
+      "tmdb_title": "Girl from Nowhere: The Reset",
+      "tmdb_year": "2026",
+      "poster": "/683nTrAK1DSgiuI9vfn4BbJLobT.jpg",
+      "backdrop": "/pJert4hRVNzagvtFr3vTYnpgBMH.jpg",
+      "overview": "In a new universe, the mysterious Nanno poses as a transfer student, exposing cruelty by turning power, guilt and desire against those who abuse them.",
+      "rating": 7.691,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:310935": {
+    "backdrop_path": "/pJert4hRVNzagvtFr3vTYnpgBMH.jpg",
+    "trailer": "https://www.youtube.com/watch?v=rY-D0oTHM1I"
+  },
+  "thai comedy|": [
+    "none",
+    null
+  ],
+  "beauty and the beat|2025": [
+    "ok",
+    {
+      "tmdb_id": 1318642,
+      "tmdb_type": "movie",
+      "tmdb_title": "Beauty and the Beat",
+      "tmdb_year": "2025",
+      "poster": "/xEzFDo64EVJ3vGudBvZqfmjzXKm.jpg",
+      "backdrop": "/jijKnQUI8CbK2J05zelxrSoYE7d.jpg",
+      "overview": "Imagine the excitement when four rival divas are brought together to perform on the same stage. But remember, when two ride on a horse, one must sit behind. So, how will these four divas share the spotlight without chaos?",
+      "rating": 4.7,
+      "genre_ids": [
+        35,
+        10402
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1318642": {
+    "backdrop_path": "/jijKnQUI8CbK2J05zelxrSoYE7d.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zZDGj8-k30g"
+  },
+  "bone keeper|2026": [
+    "ok",
+    {
+      "tmdb_id": 1477836,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bone Keeper",
+      "tmdb_year": "2026",
+      "poster": "/fTUloMRssypzehEwNBjVegvCLTy.jpg",
+      "backdrop": "/pDNW39lh6aqjUca3otNjaITLYBp.jpg",
+      "overview": "Six young friends investigate missing persons cases in a remote cave system, unaware they're being stalked by an ancient creature lurking in the depths.",
+      "rating": 5.0,
+      "genre_ids": [
+        27,
+        12,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1477836": {
+    "backdrop_path": "/pDNW39lh6aqjUca3otNjaITLYBp.jpg",
+    "trailer": "https://www.youtube.com/watch?v=cDJd9ZUE55E"
+  },
+  "iphonel7 promax|": [
+    "none",
+    null
+  ],
+  "m9 myanmar 6|": [
+    "none",
+    null
+  ],
+  "lucky wheel|": [
+    "ok",
+    {
+      "tmdb_id": 87742,
+      "tmdb_type": "tv",
+      "tmdb_title": "Lucky Wheel",
+      "tmdb_year": "2011",
+      "poster": "/yLxsRd34cZLxNkCfa9bSxpVX5PN.jpg",
+      "backdrop": "/uBOdTq47ihLDqsOgGc9I3N4fQgi.jpg",
+      "overview": "",
+      "rating": 0.0,
+      "genre_ids": [
+        10764
+      ],
+      "score": 1.0
+    }
+  ],
+  "the unborn child|2011": [
+    "ok",
+    {
+      "tmdb_id": 72745,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Unborn Child",
+      "tmdb_year": "2011",
+      "poster": "/riFvrGYmbibGSqVXnSS14pHHlUu.jpg",
+      "backdrop": "/hMKj8P2ko8JviIN7tXOipW0V4dc.jpg",
+      "overview": "A couple and their young daughter are tormented by a paranormal, malevolent presence which is soon connected to a temple and a series of abortions.",
+      "rating": 4.2,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:72745": {
+    "backdrop_path": "/hMKj8P2ko8JviIN7tXOipW0V4dc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=OGzrNKySTG0"
+  },
+  "pennum porattum|2025": [
+    "ok",
+    {
+      "tmdb_id": 1054493,
+      "tmdb_type": "movie",
+      "tmdb_title": "Pennum Porattum",
+      "tmdb_year": "2026",
+      "poster": "/m9WNMd4pQFOB3l6GudBw2YwVsN9.jpg",
+      "backdrop": "/ejvOMZ3vWAD9IYaFsHbB2Kntn3t.jpg",
+      "overview": "When a woman and her dog face public hostility, a village's hidden tensions erupt. A stark examination of mob mentality, social judgment, and how communities can turn cruel when seeking to punish perceived wrongs.",
+      "rating": 5.8,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1054493": {
+    "backdrop_path": "/ejvOMZ3vWAD9IYaFsHbB2Kntn3t.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zT3KNjnBuQo"
+  },
+  "slusher|": [
+    "none",
+    null
+  ],
+  "amsterdamned|1988": [
+    "ok",
+    {
+      "tmdb_id": 2093,
+      "tmdb_type": "movie",
+      "tmdb_title": "Amsterdamned",
+      "tmdb_year": "1988",
+      "poster": "/uNPQUEd13n9fIDliOYfOyxfyY4Y.jpg",
+      "backdrop": "/cbo6XxLWVtZCJpKHx5IZ8C0q7OE.jpg",
+      "overview": "A mysterious diver hiding in Amsterdam's canal system embarks on a rampage of gruesome murders, terrifying city officials and leaving few clues for the city's best detective, who doesn't suspect that both his new girlfriend and twelve-year-old daughter may be closer than he is to finding the killer.",
+      "rating": 6.41,
+      "genre_ids": [
+        28,
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:2093": {
+    "backdrop_path": "/cbo6XxLWVtZCJpKHx5IZ8C0q7OE.jpg",
+    "trailer": "https://www.youtube.com/watch?v=frPRkkh6GXE"
+  },
+  "the good boy|2026": [
+    "review",
+    {
+      "tmdb_id": 1755618,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Good Boy Report",
+      "tmdb_year": "2026",
+      "poster": "/62TrkeHRAUnNrS831Mi3OQ0Wkmb.jpg",
+      "backdrop": null,
+      "overview": "A young girl named Bunny hosts, edits and narrates a hard-hitting journalistic exposé about all the dogs in her neighborhood.",
+      "rating": 0.0,
+      "genre_ids": [
+        35,
+        16
+      ],
+      "score": 0.77
+    }
+  ],
+  "chris kathryn|": [
+    "none",
+    null
+  ],
+  "sci-fi thriller drama|": [
+    "none",
+    null
+  ],
+  "star people|2025": [
+    "ok",
+    {
+      "tmdb_id": 1507020,
+      "tmdb_type": "movie",
+      "tmdb_title": "Star People",
+      "tmdb_year": "2025",
+      "poster": "/jX1Eau4qJDwpKmSpNX22BHgfiN3.jpg",
+      "backdrop": "/iNtPHjEohhXYNHQDnHh5770m9Cp.jpg",
+      "overview": "A photographer receives a tip that could finally shed some light on her childhood UFO sighting. But a deadly heat wave and unexpected guests threaten to derail her obsessive search for answers.",
+      "rating": 4.8,
+      "genre_ids": [
+        878,
+        53,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1507020": {
+    "backdrop_path": "/iNtPHjEohhXYNHQDnHh5770m9Cp.jpg",
+    "trailer": "https://www.youtube.com/watch?v=5HeCSenKVmE"
+  },
+  "mirror life|2025": [
+    "ok",
+    {
+      "tmdb_id": 1568056,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mirror Life",
+      "tmdb_year": "2025",
+      "poster": "/lCj96toltQ5uMcIezuEO8cb0kb2.jpg",
+      "backdrop": "/2ymOQezTywYRzFXtNbtWUmwrbrI.jpg",
+      "overview": "Amidst a pandemic, a woman documents the search for her cousin who disappeared after entering a clinical trial for an experimental miracle drug called Dumitor.",
+      "rating": 5.2,
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1568056": {
+    "backdrop_path": "/2ymOQezTywYRzFXtNbtWUmwrbrI.jpg",
+    "trailer": ""
+  },
+  "jili|": [
+    "none",
+    null
+  ],
+  "customer|": [
+    "review",
+    {
+      "tmdb_id": 214132,
+      "tmdb_type": "tv",
+      "tmdb_title": "Customer Wars",
+      "tmdb_year": "2022",
+      "poster": "/kwltXNnQkwFR896wTPhkQSKykUX.jpg",
+      "backdrop": "/zL2IFr9H3o4H2YSN4r7pn5lRRLE.jpg",
+      "overview": "With supply chain shortages, prices skyrocketing and more shoplifting than ever before, positive customer relations are nearly impossible. “Customer Wars” spotlights the conflicts that arise when disgruntled and irrational customers come face-to-face with the employees doing their best to take care of their needs. From fiery exchanges at the fast-food drive thru to loss-prevention brawls, this series proves once and for all that “The customer is always right” is the exception rather than the rule.",
+      "rating": 6.8,
+      "genre_ids": [
+        10764,
+        99
+      ],
+      "score": 0.76
+    }
+  ],
+  "the little sister|2025": [
+    "ok",
+    {
+      "tmdb_id": 961077,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Little Sister",
+      "tmdb_year": "2025",
+      "poster": "/gzTNITDGOjgrd3QPJfuqSYCjDls.jpg",
+      "backdrop": "/vzIKxaav4Q5KBDDfYpphMzRQEOG.jpg",
+      "overview": "When Fatima leaves her close-knit suburban family to study philosophy in Paris, she finds herself caught between her religious upbringing and the freedom of student life in the city.",
+      "rating": 6.587,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:961077": {
+    "backdrop_path": "/vzIKxaav4Q5KBDDfYpphMzRQEOG.jpg",
+    "trailer": "https://www.youtube.com/watch?v=aHntkAmfiNs"
+  },
+  "my sister's friend 2|2017": [
+    "ok",
+    {
+      "tmdb_id": 461387,
+      "tmdb_type": "movie",
+      "tmdb_title": "My Sister's Friend 2",
+      "tmdb_year": "2017",
+      "poster": "/vOtKgodiTz7UMh0LjdxHIKyrvYU.jpg",
+      "backdrop": "/rkCZkMTdyvBx8lNIKCCsQ0jNXKk.jpg",
+      "overview": "Sang-woo's daily life changes 180 degrees ever since his sister's friend Jeong-hee comes to live in their house. Everytime he sees her walking around the house with wet hair and wearing just a big T-shirt, he gets erotic thoughts. He dreams of having sex with her just once until one day, he does. However, since then, Jeong-hee can't forget the night with Sang-woo and how much better he was than her fiance and starts coming back to his room...",
+      "rating": 6.5,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:461387": {
+    "backdrop_path": "/rkCZkMTdyvBx8lNIKCCsQ0jNXKk.jpg",
+    "trailer": ""
+  },
+  "power|1986": [
+    "none",
+    null
+  ],
+  "ready or not 2: here i come|2026": [
+    "ok",
+    {
+      "tmdb_id": 1266127,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ready or Not: Here I Come",
+      "tmdb_year": "2026",
+      "poster": "/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg",
+      "backdrop": "/lE9CIX0NqKppnwopQdnabID6hZ1.jpg",
+      "overview": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all.",
+      "rating": 7.457,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 0.96
+    }
+  ],
+  "details:movie:1266127": {
+    "backdrop_path": "/lE9CIX0NqKppnwopQdnabID6hZ1.jpg",
+    "trailer": "https://www.youtube.com/watch?v=jczr0KCloXk"
+  },
+  "restart the earth|2021": [
+    "ok",
+    {
+      "tmdb_id": 870096,
+      "tmdb_type": "movie",
+      "tmdb_title": "Restart the Earth",
+      "tmdb_year": "2021",
+      "poster": "/kl80N1g69v9QXe1wvkFza31WhD4.jpg",
+      "backdrop": "/rBXrCUya6Xj5wJeGAVXzHdMPNXH.jpg",
+      "overview": "When a drug to replicate plant cells creates a sentient form of flower, the planet is over taken by flora and humankind is depleted. A Chinese task force, a widowed father and his young daughter fight to survive in a mission to inject an antidote to the core of the plants to reverse their growth.",
+      "rating": 6.7,
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:870096": {
+    "backdrop_path": "/rBXrCUya6Xj5wJeGAVXzHdMPNXH.jpg",
+    "trailer": "https://www.youtube.com/watch?v=eAOEHkyhIKw"
+  },
+  "ibet877|": [
+    "none",
+    null
+  ],
+  "love on the danube: royal getaway|2025": [
+    "ok",
+    {
+      "tmdb_id": 1329919,
+      "tmdb_type": "movie",
+      "tmdb_title": "Love on the Danube: Royal Getaway",
+      "tmdb_year": "2024",
+      "poster": "/sJ5vbDUWKII6KE316Cn4uWmmjIp.jpg",
+      "backdrop": "/5tsOv2cYz6Jao7C0EnxftuE1LX2.jpg",
+      "overview": "Heartbroken after being jilted at the altar, Ava, a straight-talking urban art gallery manager, takes her honeymoon anyway and meets a charming European gentleman who shares her passion for art. However, trust and deception are an issue.",
+      "rating": 7.233,
+      "genre_ids": [
+        10770,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1329919": {
+    "backdrop_path": "/5tsOv2cYz6Jao7C0EnxftuE1LX2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KyFMufGrnYM"
+  },
+  "alles fifty fifty|2024": [
+    "ok",
+    {
+      "tmdb_id": 1149100,
+      "tmdb_type": "movie",
+      "tmdb_title": "Everything's Fifty Fifty",
+      "tmdb_year": "2024",
+      "poster": "/oI3nzx3ehnkbYzypNyDMeTGIHIT.jpg",
+      "backdrop": "/kVX6xU1ialL1MhkCvvPA8nT0loh.jpg",
+      "overview": "Marion and Andi thought they were happily divorced until their old love unexpectedly reignites during a family vacation with their son Milan.",
+      "rating": 6.429,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1149100": {
+    "backdrop_path": "/kVX6xU1ialL1MhkCvvPA8nT0loh.jpg",
+    "trailer": "https://www.youtube.com/watch?v=s8kRZjoca1Q"
+  },
+  "manga series a girl and her guard dog live action|": [
+    "none",
+    null
+  ],
+  "a girl & her guard dog|2025": [
+    "ok",
+    {
+      "tmdb_id": 1421053,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Girl & Her Guard Dog",
+      "tmdb_year": "2025",
+      "poster": "/1Nrap6OsgCo6YxU9yJvHNTdtZLc.jpg",
+      "backdrop": "/89O2lPCZ111jZBPMHfSobtHSrmL.jpg",
+      "overview": "Senagaki Isaku will be a first-year high school student starting in spring. Her grandfather is the third head of the Senagaki group, a yakuza organization, so she is feared by those around her. However, starting from spring, she hopes to make normal friends and normally fall in love. She is admitted into a high school further from her hometown, however, the overprotective young head of the Senagaki group, Utou Keiya, (26 years old) falsifies his age and enters the school with her through a backdoor admission…?! Keiya proclaims that love is too early for her although Isaku is perfectly ready. In truth, she has held an unrequited love for Keiya for quite some time.",
+      "rating": 5.3,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1421053": {
+    "backdrop_path": "/89O2lPCZ111jZBPMHfSobtHSrmL.jpg",
+    "trailer": ""
+  },
+  "putin|2025": [
+    "ok",
+    {
+      "tmdb_id": 1255795,
+      "tmdb_type": "movie",
+      "tmdb_title": "Putin",
+      "tmdb_year": "2025",
+      "poster": "/j3Q2MrpmaOrKfN2pInNvRNhYa4G.jpg",
+      "backdrop": "/8FSB22d8lFe7OIHNXVcw8t8OSri.jpg",
+      "overview": "A portrait of a formidable political figure, unraveling the contrasting facets of an iron-fisted tyrant and a man haunted by fear.",
+      "rating": 6.0,
+      "genre_ids": [
+        53,
+        80,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1255795": {
+    "backdrop_path": "/8FSB22d8lFe7OIHNXVcw8t8OSri.jpg",
+    "trailer": "https://www.youtube.com/watch?v=k2qgYK1CrkQ"
+  },
+  "ordinary girl in a tiara|2025": [
+    "ok",
+    {
+      "tmdb_id": 1503322,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ordinary Girl in a Tiara",
+      "tmdb_year": "2025",
+      "poster": "/a451h9T8FGFesCy6CXHKkzGL64e.jpg",
+      "backdrop": "/zZGASblRemYhPR0k1XrXOfIPTOt.jpg",
+      "overview": "When vintage fashion devotee Caro Cartwright agrees to harbor her childhood nemesis turned couture heiress Philippa Levreaux, fireworks explode.",
+      "rating": 3.0,
+      "genre_ids": [
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1503322": {
+    "backdrop_path": "/zZGASblRemYhPR0k1XrXOfIPTOt.jpg",
+    "trailer": ""
+  },
+  "re-election|2025": [
+    "ok",
+    {
+      "tmdb_id": 1107314,
+      "tmdb_type": "movie",
+      "tmdb_title": "Re-Election",
+      "tmdb_year": "2025",
+      "poster": "/cD2k0uVqJCpCSuekoY8z2qgnS0Z.jpg",
+      "backdrop": "/l2TSQP1Qed4846YXCumS7zbOUKW.jpg",
+      "overview": "A wry, warm, and witty coming of (middle) age comedy, RE-ELECTION follows a 40-something underdog who returns to high school to reboot his past and finally win the race for class president.",
+      "rating": 3.2,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1107314": {
+    "backdrop_path": "/l2TSQP1Qed4846YXCumS7zbOUKW.jpg",
+    "trailer": "https://www.youtube.com/watch?v=eF8SRtyI3Ik"
+  },
+  "morningside|2025": [
+    "ok",
+    {
+      "tmdb_id": 1212411,
+      "tmdb_type": "movie",
+      "tmdb_title": "Morningside",
+      "tmdb_year": "2025",
+      "poster": "/3oexcZqFt1PFizgaKVUxkBn0yxz.jpg",
+      "backdrop": "/xycWNLKdgxZCkQtc02EvWxk5Dd0.jpg",
+      "overview": "A powerful story about ambition, resilience, and the devastating impact of gun violence. It follows a young man striving to build a better future for himself, a teen influencer chasing musical stardom with raw talent and big dreams, and a security guard determined to earn his place on the police force. But their aspirations collide with harsh realities when a single act of violence sends shockwaves through their lives, forcing them to confront the true cost of their environment and the choices they make.",
+      "rating": 6.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1212411": {
+    "backdrop_path": "/xycWNLKdgxZCkQtc02EvWxk5Dd0.jpg",
+    "trailer": "https://www.youtube.com/watch?v=P_IoV8DZvFs"
+  },
+  "bewitched|2005": [
+    "ok",
+    {
+      "tmdb_id": 9722,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bewitched",
+      "tmdb_year": "2005",
+      "poster": "/8lx4EXmAZo8ogh4128UBZRQfCjI.jpg",
+      "backdrop": "/vBVRgryngFoqHazyLqFca6xNTeB.jpg",
+      "overview": "Thinking he can overshadow an unknown actress in the part, an egocentric actor unknowingly gets a witch cast in an upcoming television remake of the classic show \"Bewitched\".",
+      "rating": 5.093,
+      "genre_ids": [
+        35,
+        14,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:9722": {
+    "backdrop_path": "/vBVRgryngFoqHazyLqFca6xNTeB.jpg",
+    "trailer": "https://www.youtube.com/watch?v=hS05j44UKUU"
+  },
+  "moviichii|": [
+    "none",
+    null
+  ],
+  "starbright|2026": [
+    "ok",
+    {
+      "tmdb_id": 662707,
+      "tmdb_type": "movie",
+      "tmdb_title": "Starbright",
+      "tmdb_year": "2026",
+      "poster": "/m1Zl07DNYeSyNcz9hf8hDsS2oB5.jpg",
+      "backdrop": "/tZiRd4IpoNiaoLXr2o2YfhTMjE2.jpg",
+      "overview": "A young woman becomes the guardian of a fallen star, which she must protect from dangerous forces with the help of a brave stranger.",
+      "rating": 5.7,
+      "genre_ids": [
+        12,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:662707": {
+    "backdrop_path": "/tZiRd4IpoNiaoLXr2o2YfhTMjE2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=hBxMbl2V3ZA"
+  },
+  "one night stand|": [
+    "ok",
+    {
+      "tmdb_id": 12208,
+      "tmdb_type": "tv",
+      "tmdb_title": "One Night Stand",
+      "tmdb_year": "1989",
+      "poster": "/bW58NbN6s1wo3O9BkPwVnUHUtrW.jpg",
+      "backdrop": "/nswDu1FQPpuR4etDvvcoK2r27ON.jpg",
+      "overview": "A series of stand-up comedy specials.",
+      "rating": 8.1,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "a thousand faces|2024": [
+    "ok",
+    {
+      "tmdb_id": 1272979,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Thousand Faces",
+      "tmdb_year": "2024",
+      "poster": "/tLETswQG1lIc4NfxNHmMzMnQF82.jpg",
+      "backdrop": "/bHShNH0c10saPAJ48DTyn5JknN0.jpg",
+      "overview": "A disastrous one-night stand between strangers, Asha and Lucas, gets extended when a police lockdown traps the lovers in Asha’s Oakland apartment. As the night progresses, strange things occur, and nothing is as it seems. Asha and Lucas must survive the night without killing each other or falling in love.",
+      "rating": 7.8,
+      "genre_ids": [
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1272979": {
+    "backdrop_path": "/bHShNH0c10saPAJ48DTyn5JknN0.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2zAzyND8kkU"
+  },
+  "period romance drama|": [
+    "none",
+    null
+  ],
+  "cyrano de bergerac|1990": [
+    "ok",
+    {
+      "tmdb_id": 11673,
+      "tmdb_type": "movie",
+      "tmdb_title": "Cyrano de Bergerac",
+      "tmdb_year": "1990",
+      "poster": "/80XJ5UkGuYTKDuALeG03BLk1OT1.jpg",
+      "backdrop": "/bvpYJgsC5jcMJd43HRHXUQw7j5O.jpg",
+      "overview": "Famed swordsman and poet Cyrano de Bergerac is in love with his cousin Roxane. He has never expressed his love for her as he his large nose undermines his self-confidence. Then he finds a way to express his love to her, indirectly.",
+      "rating": 7.331,
+      "genre_ids": [
+        18,
+        35,
+        36,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:11673": {
+    "backdrop_path": "/bvpYJgsC5jcMJd43HRHXUQw7j5O.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fJyaXzAmYPs"
+  },
+  "24 citybet|": [
+    "none",
+    null
+  ],
+  "lost|2018": [
+    "none",
+    null
+  ],
+  "100 songs for stella|2025": [
+    "ok",
+    {
+      "tmdb_id": 667713,
+      "tmdb_type": "movie",
+      "tmdb_title": "100 Songs for Stella",
+      "tmdb_year": "2025",
+      "poster": "/tAow4DmN3Dj8KfSKsLe5UcEGomF.jpg",
+      "backdrop": "/t9EcTFVk5tQcrXVuPPLHdd7R9Jf.jpg",
+      "overview": "A ghostwritten song leads to a reunion between Stella and Fidel after several years — but old wounds and insecurities threaten their chance to find love.",
+      "rating": 4.5,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:667713": {
+    "backdrop_path": "/t9EcTFVk5tQcrXVuPPLHdd7R9Jf.jpg",
+    "trailer": "https://www.youtube.com/watch?v=WwoPEYUlRl4"
+  },
+  "aferican buffalo|": [
+    "none",
+    null
+  ],
+  "deli|": [
+    "none",
+    null
+  ],
+  "don't answer|2025": [
+    "ok",
+    {
+      "tmdb_id": 1558905,
+      "tmdb_type": "movie",
+      "tmdb_title": "Don't Answer",
+      "tmdb_year": "2025",
+      "poster": "/F5uFzHGEJQjt1NHiRtGNNDWvYU.jpg",
+      "backdrop": "/pQoD9VolfyVU5igSNbbEVKxcBQ1.jpg",
+      "overview": "Jack Nelson isn’t your average delivery driver.  Mistakenly let out of a mental institution with a new job in small-town California, the locals are in for a nightmare. Jack isn’t looking to deliver - he’s looking for his next victim.",
+      "rating": 0.0,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1558905": {
+    "backdrop_path": "/pQoD9VolfyVU5igSNbbEVKxcBQ1.jpg",
+    "trailer": "https://www.youtube.com/watch?v=SgidlWFpi0k"
+  },
+  "the untamed : living dead|2019": [
+    "none",
+    null
+  ],
+  "2019 the untamed|": [
+    "review",
+    {
+      "tmdb_id": 90761,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Untamed",
+      "tmdb_year": "2019",
+      "poster": "/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
+      "backdrop": "/ampkwvfwO7o5YMwYAVPKx1PLDaB.jpg",
+      "overview": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past.",
+      "rating": 8.5,
+      "genre_ids": [
+        10759,
+        18,
+        9648
+      ],
+      "score": 0.81
+    }
+  ],
+  "the untamed fatal journey|2020": [
+    "ok",
+    {
+      "tmdb_id": 683022,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Untamed: Fatal Journey",
+      "tmdb_year": "2020",
+      "poster": "/nOYlvVlLxZVBwQO5M43Y2WFuPLV.jpg",
+      "backdrop": "/XeZCto8sfwGTIDHOY2eLYURvDD.jpg",
+      "overview": "When supernatural evil threatens their ancestral realm, two brothers embark on a perilous journey to restore honor and protect their clan from dark forces.",
+      "rating": 7.3,
+      "genre_ids": [
+        28,
+        36,
+        18,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:683022": {
+    "backdrop_path": "/XeZCto8sfwGTIDHOY2eLYURvDD.jpg",
+    "trailer": ""
+  },
+  "her sey yolunda|2025": [
+    "ok",
+    {
+      "tmdb_id": 1426546,
+      "tmdb_type": "movie",
+      "tmdb_title": "Everything Is Fine",
+      "tmdb_year": "2026",
+      "poster": "/fJQD5fxOuWxCwsMBVB5SvDA0iHe.jpg",
+      "backdrop": "/qTSOhUTYgSvh5ZY1JwvyuJaPEDH.jpg",
+      "overview": "The film, which tells the action-packed fight of two women against evil, will focus on what happens after a bank robbery.",
+      "rating": 5.0,
+      "genre_ids": [
+        35,
+        28
+      ],
+      "score": 0.93
+    }
+  ],
+  "details:movie:1426546": {
+    "backdrop_path": "/qTSOhUTYgSvh5ZY1JwvyuJaPEDH.jpg",
+    "trailer": ""
+  },
+  "the chronology of water|2025": [
+    "ok",
+    {
+      "tmdb_id": 524635,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Chronology of Water",
+      "tmdb_year": "2025",
+      "poster": "/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
+      "backdrop": "/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
+      "overview": "Plagued by an abusive childhood, a woman finds escape in competitive swimming, sexual experimentation, toxic relationships, and addiction before ultimately finding her voice through writing.",
+      "rating": 6.7,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:524635": {
+    "backdrop_path": "/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Og1hVn5umZI"
+  },
+  "tully|2018": [
+    "ok",
+    {
+      "tmdb_id": 400579,
+      "tmdb_type": "movie",
+      "tmdb_title": "Tully",
+      "tmdb_year": "2018",
+      "poster": "/wDI4YXBXolMYi15Qx2kClvdSERM.jpg",
+      "backdrop": "/808PRFyIR04myiBwBuDlZ0DT2DS.jpg",
+      "overview": "Marlo, a mother of three, including a newborn, is gifted a night nanny by her brother. Hesitant at first, she quickly forms a bond with the thoughtful, surprising, and sometimes challenging nanny named Tully.",
+      "rating": 6.768,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:400579": {
+    "backdrop_path": "/808PRFyIR04myiBwBuDlZ0DT2DS.jpg",
+    "trailer": "https://www.youtube.com/watch?v=e5D3O4yCmCg"
+  },
+  "the sorcerer's apprentice|2010": [
+    "ok",
+    {
+      "tmdb_id": 27022,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Sorcerer's Apprentice",
+      "tmdb_year": "2010",
+      "poster": "/b5pIUsGll0418NyfNA5eYCI9aoK.jpg",
+      "backdrop": "/mtrfLUfUoQunolDhmQy0GfbRclC.jpg",
+      "overview": "Balthazar Blake is a master sorcerer in modern-day Manhattan trying to defend the city from his arch-nemesis, Maxim Horvath. Balthazar can't do it alone, so he recruits Dave Stutler, a seemingly average guy who demonstrates hidden potential, as his reluctant protégé. The sorcerer gives his unwilling accomplice a crash course in the art and science of magic, and together, these unlikely partners work to stop the forces of darkness.",
+      "rating": 6.146,
+      "genre_ids": [
+        14,
+        12,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:27022": {
+    "backdrop_path": "/mtrfLUfUoQunolDhmQy0GfbRclC.jpg",
+    "trailer": "https://www.youtube.com/watch?v=NDPPUJqFgks"
+  },
+  "the confidence man jp|2020": [
+    "review",
+    {
+      "tmdb_id": 607465,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Confidence Man JP: Fortune",
+      "tmdb_year": "2019",
+      "poster": "/jbNF8dMIceAElejs74BrlPcVDcT.jpg",
+      "backdrop": "/zFgBCkGKJ9BMipWz68hC4WkgAbm.jpg",
+      "overview": "How much of a role does luck play in a person's life? Some people believe you create your own luck. Kingpin Akutsu Akira relies only on himself to get what he wants. Dako gets a taste of her own medicine when Akutsu cheats her of her money to avenge his friend, who was a victim of Dako's scam. Will Dako give in to her fate? How will she climb out of the rut this time?",
+      "rating": 7.0,
+      "genre_ids": [
+        35,
+        9648
+      ],
+      "score": 0.84
+    }
+  ],
+  "confidence man|": [
+    "ok",
+    {
+      "tmdb_id": 982275,
+      "tmdb_type": "movie",
+      "tmdb_title": "Confidence Man",
+      "tmdb_year": "2021",
+      "poster": "/rkRrQH5IOTTTPS3Lzhedte8QVs1.jpg",
+      "backdrop": null,
+      "overview": "In the wake of his father's murder, Riley seeks vengeance on an underbelly thug known as the Confidence Man, a gambler who never loses. Riley challenges his father's killer to a round of Russian Roulette.",
+      "rating": 0.0,
+      "genre_ids": [
+        37
+      ],
+      "score": 1.0
+    }
+  ],
+  "maxwin|": [
+    "none",
+    null
+  ],
+  "ibet|": [
+    "none",
+    null
+  ],
+  "an american crime|2017": [
+    "ok",
+    {
+      "tmdb_id": 592033,
+      "tmdb_type": "movie",
+      "tmdb_title": "An American Hate Crime",
+      "tmdb_year": "2018",
+      "poster": "/hLNP4OLAfMhj30DsbRpLmqajRjp.jpg",
+      "backdrop": "/8aNe17L3Z4iuGIf5yfflpBARei1.jpg",
+      "overview": "Jake, a college drop out, along with his friends decide to take their homophobia to a whole other level when when they decide to download a gay oriented social media app where they would lure and attack innocent victims. Noah, a just coming to terms gay teen, doesn't know who to talk to about his feelings and turns to the same social media app the attackers use on their prey. Told from both perspectives of the main characters and a chilling conclusion that will alter everyone's lives forever.",
+      "rating": 4.9,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.87
+    }
+  ],
+  "details:movie:592033": {
+    "backdrop_path": "/8aNe17L3Z4iuGIf5yfflpBARei1.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fMT0Hrw2YtI"
+  },
+  "frewaka|2024": [
+    "ok",
+    {
+      "tmdb_id": 1189735,
+      "tmdb_type": "movie",
+      "tmdb_title": "Fréwaka",
+      "tmdb_year": "2025",
+      "poster": "/bMcqaWJv7dBzb8lDQLqawGH09PC.jpg",
+      "backdrop": "/1OUEVe8VtA6F1eISGMzIEpyrmcD.jpg",
+      "overview": "Care worker Shoo, who is haunted by a personal tragedy, is sent to a remote village to care for an agoraphobic woman, who fears both her neighbours and the Na Sídhe – sinister folkloric entities she believes abducted her decades before.",
+      "rating": 6.647,
+      "genre_ids": [
+        18,
+        14,
+        27
+      ],
+      "score": 0.86
+    }
+  ],
+  "details:movie:1189735": {
+    "backdrop_path": "/1OUEVe8VtA6F1eISGMzIEpyrmcD.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-FjzW6eFIsk"
+  },
+  "citybet 1000|": [
+    "none",
+    null
+  ],
+  "chat|": [
+    "ok",
+    {
+      "tmdb_id": 1735476,
+      "tmdb_type": "movie",
+      "tmdb_title": "CHAT",
+      "tmdb_year": "2026",
+      "poster": "/vrRq1li3Yfbz5ntRnH7k7zRkarO.jpg",
+      "backdrop": "/cVCFsTKdeNX7iA3PW850cqwjPU8.jpg",
+      "overview": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
+      "rating": 6.667,
+      "genre_ids": [
+        27,
+        35,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "citybet agent|": [
+    "none",
+    null
+  ],
+  "my little hero|2013": [
+    "ok",
+    {
+      "tmdb_id": 336729,
+      "tmdb_type": "tv",
+      "tmdb_title": "My Little Heroine",
+      "tmdb_year": "",
+      "poster": "/tmAHqIjPI28lshbInNT9pGhlHnk.jpg",
+      "backdrop": null,
+      "overview": "Little cutie Nora sets off alone to find her biological father, Adrian, CEO of the Blake Group, unearthing the youthful love‑hate misunderstandings between the male and female leads. The female protagonist Claire is framed by her uncle and imprisoned. Upon her release, she fights to reclaim her family enterprise. Antagonists repeatedly scheme to harm the mother and daughter. After uncovering the full truth, the male lead devotes himself wholeheartedly to protecting them. Surviving a life‑threatening kidnapping crisis, the pair resolve their emotional rifts. The whole family of three finally stays together in happiness.",
+      "rating": 0.0,
+      "genre_ids": [
+        16
+      ],
+      "score": 0.9
+    }
+  ],
+  "details:tv:336729": {
+    "backdrop_path": "",
+    "trailer": ""
+  },
+  "24 hr ready|": [
+    "none",
+    null
+  ],
+  "law of desire|1987": [
+    "ok",
+    {
+      "tmdb_id": 4043,
+      "tmdb_type": "movie",
+      "tmdb_title": "Law of Desire",
+      "tmdb_year": "1987",
+      "poster": "/tAKaUaYGPCUStvlOaLwsJldrOJQ.jpg",
+      "backdrop": "/kx3KdTmefo87oQEEhGqm6dLlAg0.jpg",
+      "overview": "Pablo, a successful film director, disappointed in his relationship with his young lover, Juan, concentrates in a new project, a monologue starring his transgender sister, Tina. Antonio, an uptight young man, falls possessively in love with the director and in his passion would stop at nothing to obtain the object of his desire.",
+      "rating": 7.078,
+      "genre_ids": [
+        18,
+        10749,
+        53,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:4043": {
+    "backdrop_path": "/kx3KdTmefo87oQEEhGqm6dLlAg0.jpg",
+    "trailer": "https://www.youtube.com/watch?v=PIJqY2ptTVI"
+  },
+  "one piece season 2 3|": [
+    "none",
+    null
+  ],
+  "one piece|2026": [
+    "review",
+    {
+      "tmdb_id": 241709,
+      "tmdb_type": "tv",
+      "tmdb_title": "THE ONE PIECE",
+      "tmdb_year": "2027",
+      "poster": "/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg",
+      "backdrop": "/x7sJQIA3IJpteVBe6mALwbn39zr.jpg",
+      "overview": "Determined to become King of the Pirates, Monkey D. Luffy leads his Straw Hat crew across treacherous seas in search of the legendary One Piece while facing ruthless rivals, powerful enemies, and countless dangers along the way.",
+      "rating": 0.0,
+      "genre_ids": [
+        16,
+        10759,
+        10765
+      ],
+      "score": 0.82
+    }
+  ],
+  "season - 2|": [
+    "review",
+    {
+      "tmdb_id": 13690,
+      "tmdb_type": "movie",
+      "tmdb_title": "Open Season 2",
+      "tmdb_year": "2008",
+      "poster": "/lM4bahouPblYcfngZtnNSkaWxCU.jpg",
+      "backdrop": "/dnZdaGpQ36DlPkyr2bvaxPvc2OA.jpg",
+      "overview": "After falling head over hooves in love with Giselle, Elliot's road to the altar takes a slight detour when Mr. Weenie is kidnapped by a group of pampered pets determined to return him to his owners.",
+      "rating": 5.879,
+      "genre_ids": [
+        12,
+        16,
+        35,
+        10751,
+        10770
+      ],
+      "score": 0.76
+    }
+  ],
+  "better off dead|2025": [
+    "ok",
+    {
+      "tmdb_id": 1393071,
+      "tmdb_type": "movie",
+      "tmdb_title": "Better Off Dead",
+      "tmdb_year": "2025",
+      "poster": "/1fD1fe52uB0ksQduxO8j00GMfcM.jpg",
+      "backdrop": "/hzYlLWrKE5nMY40JW6VMF7ywOoq.jpg",
+      "overview": "After his father's death, Gema, an awkward young man, is surprised by the warmth from his coworkers. When it fades, he begins to wonder who must die next, setting off a chain of lies that spirals into chaos.",
+      "rating": 7.789,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1393071": {
+    "backdrop_path": "/hzYlLWrKE5nMY40JW6VMF7ywOoq.jpg",
+    "trailer": "https://www.youtube.com/watch?v=DOlg0x5_b1k"
+  },
+  "the inn|2025": [
+    "ok",
+    {
+      "tmdb_id": 1229734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Inn",
+      "tmdb_year": "2024",
+      "poster": "/mj6NFbKbv58hiQ7VBH2hCxDkP1K.jpg",
+      "backdrop": "/Akt0ci5UTKzm9G7L7bk9uIPBLyx.jpg",
+      "overview": "Both Guests and Staff at the Palm Court Motel have become prey, after a serial killer checks in for the night.",
+      "rating": 0.0,
+      "genre_ids": [
+        35,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1229734": {
+    "backdrop_path": "/Akt0ci5UTKzm9G7L7bk9uIPBLyx.jpg",
+    "trailer": "https://www.youtube.com/watch?v=jh4vo4O1oJM"
+  },
+  "the rental|2020": [
+    "ok",
+    {
+      "tmdb_id": 587496,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Rental",
+      "tmdb_year": "2020",
+      "poster": "/3ynPnBXQVT2Y0s19fDIPlWKUlxH.jpg",
+      "backdrop": "/hwzBIfrje4mGYC1WiPGee2ZDYI6.jpg",
+      "overview": "Two couples on an oceanside getaway grow suspicious that the host of their seemingly perfect rental house may be spying on them. Before long, what should have been a celebratory weekend trip turns into something far more sinister.",
+      "rating": 5.543,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:587496": {
+    "backdrop_path": "/hwzBIfrje4mGYC1WiPGee2ZDYI6.jpg",
+    "trailer": "https://www.youtube.com/watch?v=MGdcTUMGxB0"
+  },
+  "trial period|2026": [
+    "ok",
+    {
+      "tmdb_id": 1541434,
+      "tmdb_type": "movie",
+      "tmdb_title": "Trial Period",
+      "tmdb_year": "2026",
+      "poster": "/jRU9yeqerg50QI8Eg6KeDXaGXsH.jpg",
+      "backdrop": "/hmOz9H96zTUnRGCEUaHCAgw9C6O.jpg",
+      "overview": "Polina is a glamorous businessman’s daughter accustomed to a carefree life. After her father’s betrayal, she ends up on probation at an advertising agency. There, over the course of a month, she competes for a position with Roman — an ambitious and principled colleague who sees the world very differently. Their professional rivalry gradually transforms into conflicts, unexpected closeness, and situations where it becomes difficult to separate work tasks from personal feelings.",
+      "rating": 4.0,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1541434": {
+    "backdrop_path": "/hmOz9H96zTUnRGCEUaHCAgw9C6O.jpg",
+    "trailer": ""
+  },
+  "1000 citybet|": [
+    "none",
+    null
+  ],
+  "exo leader suho time travel|": [
+    "none",
+    null
+  ],
+  "(cgi)|": [
+    "none",
+    null
+  ],
+  "black belt|2007": [
+    "ok",
+    {
+      "tmdb_id": 20225,
+      "tmdb_type": "movie",
+      "tmdb_title": "Black Belt",
+      "tmdb_year": "2007",
+      "poster": "/idWqTc6DSpeNWSmREKh9xGc71N0.jpg",
+      "backdrop": "/rRC1g3a4xRhz2EluSDUi1J7ZNoP.jpg",
+      "overview": "Set in 1932, amid the rise of militarism after the establishment of the Manchukuo colony in Northeast China, the story centers on a trio of karateka. Studying under their aging master in a small dojo in the woods of central Kyushu, Choei, Taikan and Giryu face a company of kempeitai military police come to requisition their dojo for use as a military base.",
+      "rating": 6.791,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:20225": {
+    "backdrop_path": "/rRC1g3a4xRhz2EluSDUi1J7ZNoP.jpg",
+    "trailer": "https://www.youtube.com/watch?v=430cNrrdCiM"
+  },
+  "citybet gaming channel link|": [
+    "none",
+    null
+  ],
+  "the last viking|2025": [
+    "ok",
+    {
+      "tmdb_id": 1295400,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Last Viking",
+      "tmdb_year": "2025",
+      "poster": "/cgvGExc0kfHRUffTKBSQHPKchrq.jpg",
+      "backdrop": "/zo1SfeASCrbHFaXJN9y1RW7uU2m.jpg",
+      "overview": "After serving fourteen years for robbery, Anker is released from prison and reunites with his mentally ill brother Manfred, who alone knows where the stolen money is hidden but has forgotten its location, sending them on a journey to recover the loot and confront who they are.",
+      "rating": 7.238,
+      "genre_ids": [
+        35,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1295400": {
+    "backdrop_path": "/zo1SfeASCrbHFaXJN9y1RW7uU2m.jpg",
+    "trailer": "https://www.youtube.com/watch?v=YdFbqryfdxg"
+  },
+  "2 4 citybet|": [
+    "none",
+    null
+  ],
+  "nak loves mak sooo much!|2025": [
+    "ok",
+    {
+      "tmdb_id": 1444384,
+      "tmdb_type": "movie",
+      "tmdb_title": "Nak Loves Mak Sooo Much!",
+      "tmdb_year": "2025",
+      "poster": "/ndEgvJqmCiNIPY9VgY55CML5Vbc.jpg",
+      "backdrop": "/chwVrHkHcK2gP20Ah8jsE9PLfMf.jpg",
+      "overview": "Two best friends, Peued and Uncle, set out to remake the timeless love legend of Mae Nak Phra Khanong, but things quickly spiral out of control when the real Mae Nak shows up to play herself. On a mission to find her true love, now reincarnated as Krist, a rising young actor.",
+      "rating": 5.0,
+      "genre_ids": [
+        35,
+        10749,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1444384": {
+    "backdrop_path": "/chwVrHkHcK2gP20Ah8jsE9PLfMf.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pU3gYnZq7Ug"
+  },
+  "kingsman|": [
+    "none",
+    null
+  ],
+  "kingsman : the secret service|2014": [
+    "ok",
+    {
+      "tmdb_id": 207703,
+      "tmdb_type": "movie",
+      "tmdb_title": "Kingsman: The Secret Service",
+      "tmdb_year": "2015",
+      "poster": "/r6q9wZK5a2K51KFj4LWVID6Ja1r.jpg",
+      "backdrop": "/qzUIOTk0E3F1zjvYjcBRTKUTgf9.jpg",
+      "overview": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius.",
+      "rating": 7.615,
+      "genre_ids": [
+        80,
+        35,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:207703": {
+    "backdrop_path": "/qzUIOTk0E3F1zjvYjcBRTKUTgf9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Th_KrhqmHk8"
+  },
+  "this time|2023": [
+    "none",
+    null
+  ],
+  "laela colin|": [
+    "none",
+    null
+  ],
+  "manners maketh man|": [
+    "none",
+    null
+  ],
+  "gentleman kingsman|": [
+    "none",
+    null
+  ],
+  "kingsman: the golden circle|2017": [
+    "ok",
+    {
+      "tmdb_id": 343668,
+      "tmdb_type": "movie",
+      "tmdb_title": "Kingsman: The Golden Circle",
+      "tmdb_year": "2017",
+      "poster": "/34xBL6BXNYFqtHO9zhcgoakS4aP.jpg",
+      "backdrop": "/eVHVwP71el20fofkCHo78ebQv7Q.jpg",
+      "overview": "When an attack on the Kingsman headquarters takes place and a new villain rises, Eggsy and Merlin are forced to work together with the American agency known as the Statesman to save the world.",
+      "rating": 6.934,
+      "genre_ids": [
+        80,
+        35,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:343668": {
+    "backdrop_path": "/eVHVwP71el20fofkCHo78ebQv7Q.jpg",
+    "trailer": "https://www.youtube.com/watch?v=0fvqnGmr9S8"
+  },
+  "final girl fan fan horror|": [
+    "none",
+    null
+  ],
+  "final girl|2015": [
+    "ok",
+    {
+      "tmdb_id": 277558,
+      "tmdb_type": "movie",
+      "tmdb_title": "Final Girl",
+      "tmdb_year": "2015",
+      "poster": "/7liOzGi6DNESPv5gFC7g6mpqBSK.jpg",
+      "backdrop": "/9gCbfeAs2TbAlEnfSxJrJrZoCj9.jpg",
+      "overview": "Veronica, the new girl in town, is lured into the woods by a group of senior boys looking to make her a victim. But the boys don't know that Veronica's been trained to handle herself in surprisingly lethal ways.",
+      "rating": 5.245,
+      "genre_ids": [
+        28,
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:277558": {
+    "backdrop_path": "/9gCbfeAs2TbAlEnfSxJrJrZoCj9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=AiWLKmlbF74"
+  },
+  "princess halle and the jester|2024": [
+    "ok",
+    {
+      "tmdb_id": 1273421,
+      "tmdb_type": "movie",
+      "tmdb_title": "Princess Halle and the Jester",
+      "tmdb_year": "2024",
+      "poster": "/nbkvHYheGBLvZKhT9FjyEaEmLsz.jpg",
+      "backdrop": "/6PiVx3YN09dPJQTedx9WuPl4tMD.jpg",
+      "overview": "When goblins attack and capture the king, the young princess escapes with a poor jester, returning to his village. Disguising herself as a peasant to conceal her true identity, she learns how the subjects of her father live. Meanwhile, her stepmother has taken over the throne and she must devise a plan with her new friends to rescue her father and restore peace to the kingdom once again.",
+      "rating": 3.0,
+      "genre_ids": [
+        14,
+        10751,
+        12
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1273421": {
+    "backdrop_path": "/6PiVx3YN09dPJQTedx9WuPl4tMD.jpg",
+    "trailer": "https://www.youtube.com/watch?v=XDUasaJ_ZAw"
+  },
+  "fright night 2|2013": [
+    "review",
+    {
+      "tmdb_id": 214597,
+      "tmdb_type": "movie",
+      "tmdb_title": "Fright Night 2: New Blood",
+      "tmdb_year": "2013",
+      "poster": "/lP3MHr2CZ7haubQ6E2mX44oYbuw.jpg",
+      "backdrop": "/xEdeW2mif652Opusa6wXVvhFdVu.jpg",
+      "overview": "By day Gerri Dandridge is a sexy professor, but by night she transforms into a real-life vampire with an unquenchable thirst for human blood. When a group of high school students travel abroad to study in Romania, they find themselves ensnared in her chilling web of lust and terror. Charlie and 'Evil' Ed must stop Gerri from drinking and bathing in the blood of a 'new moon virgin', who just so happens to be Charlie’s ex-girlfriend.",
+      "rating": 5.027,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 0.74
+    }
+  ],
+  "2011 fright night|": [
+    "none",
+    null
+  ],
+  "professor|": [
+    "ok",
+    {
+      "tmdb_id": 126660,
+      "tmdb_type": "tv",
+      "tmdb_title": "Professor T",
+      "tmdb_year": "2021",
+      "poster": "/jJ9SjrX7tEAwHigRq20TeANhH1Q.jpg",
+      "backdrop": "/b7ANUUupHb9sxoMyiArsxFvSJxm.jpg",
+      "overview": "Professor Jasper Tempest, a genius Cambridge University criminologist with OCD and an overbearing mother, advises the police. British version of the Belgian crime drama of the same name.",
+      "rating": 7.3,
+      "genre_ids": [
+        80,
+        9648,
+        18
+      ],
+      "score": 0.9
+    }
+  ],
+  "the death of snow white|2025": [
+    "ok",
+    {
+      "tmdb_id": 1409850,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Death of Snow White",
+      "tmdb_year": "2025",
+      "poster": "/sWTh1m8HtnV5glbUtL6syfiym9b.jpg",
+      "backdrop": "/48EF5gKstAIFEuWCmeGRsOAJLQT.jpg",
+      "overview": "Pursued by her stepmother for eternal beauty, Snow White flees into a terrifying forest and aligns with seven bloodthirsty dwarves - cold-blooded assassins with a knack for brutal killings. Her spirit is tested in this grim fairy tale.",
+      "rating": 4.6,
+      "genre_ids": [
+        14,
+        27,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1409850": {
+    "backdrop_path": "/48EF5gKstAIFEuWCmeGRsOAJLQT.jpg",
+    "trailer": ""
+  },
+  "sweetheart pinned deleted message|": [
+    "none",
+    null
+  ],
+  "fright night|2011": [
+    "ok",
+    {
+      "tmdb_id": 58151,
+      "tmdb_type": "movie",
+      "tmdb_title": "Fright Night",
+      "tmdb_year": "2011",
+      "poster": "/ySQ3v4Fzpy3fePs86eoLiDzwLYM.jpg",
+      "backdrop": "/hTfAhmwSqr79bQAAf5n68q2lw0v.jpg",
+      "overview": "A teenager suspects his new neighbour is a vampire. Unable to convince anyone, he tries to enlist the help of a self-proclaimed vampire hunter and magician.",
+      "rating": 6.256,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:58151": {
+    "backdrop_path": "/hTfAhmwSqr79bQAAf5n68q2lw0v.jpg",
+    "trailer": "https://www.youtube.com/watch?v=txgGhyjPZGg"
+  },
+  "jeff fahey judd nelson|": [
+    "none",
+    null
+  ],
+  "the final run|2025": [
+    "ok",
+    {
+      "tmdb_id": 1444327,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Final Run",
+      "tmdb_year": "2025",
+      "poster": "/umBTqmDFpXhSbmxL0ghM3pu0lJt.jpg",
+      "backdrop": "/tGO5ysGW0fqJ4SaT2I19atpPpiE.jpg",
+      "overview": "Pierce Butler, a former Marine and long-retired marijuana smuggler, whose wife is suffering from a rare type of cancer, must return to his drug-running ways and make one Final Load in order to save his house, his company, and his wife.",
+      "rating": 6.7,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1444327": {
+    "backdrop_path": "/tGO5ysGW0fqJ4SaT2I19atpPpiE.jpg",
+    "trailer": "https://www.youtube.com/watch?v=0-bT3Eeto0g"
+  },
+  "promo code|": [
+    "none",
+    null
+  ],
+  "promo code mmx2|": [
+    "none",
+    null
+  ],
+  "siccin (or) sijjin|": [
+    "none",
+    null
+  ],
+  "siccin 6|2019": [
+    "ok",
+    {
+      "tmdb_id": 615982,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sijjin 6",
+      "tmdb_year": "2019",
+      "poster": "/2sQWnbH1sFvA1Ug9Jtm8HBDnL16.jpg",
+      "backdrop": "/vKuwZeAwJZ9NoZJ9pWTcBRbnUYe.jpg",
+      "overview": "A girl is haunted by an evil spirit in her family home. Several bad things begin to happen around her house and to her family members. An old character rises back and tries to save the family from their doomed fate.",
+      "rating": 5.231,
+      "genre_ids": [
+        27
+      ],
+      "score": 0.88
+    }
+  ],
+  "details:movie:615982": {
+    "backdrop_path": "/vKuwZeAwJZ9NoZJ9pWTcBRbnUYe.jpg",
+    "trailer": "https://www.youtube.com/watch?v=G6WLG6If5UM"
+  },
+  "viber : 09696165914|": [
+    "none",
+    null
+  ],
+  "telegram : 09696165914 asexi289|": [
+    "none",
+    null
+  ],
+  "sijjin 7|2024": [
+    "ok",
+    {
+      "tmdb_id": 1289004,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sijjin 7",
+      "tmdb_year": "2024",
+      "poster": "/be0WZZquz3cxlzebOV5ryd7J82T.jpg",
+      "backdrop": "/bTonah7ZVdrTrnnI9daCwH4KJIL.jpg",
+      "overview": "A woman intent on fulfilling the conditions of a ritual insinuates herself into a family home.",
+      "rating": 3.406,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1289004": {
+    "backdrop_path": "/bTonah7ZVdrTrnnI9daCwH4KJIL.jpg",
+    "trailer": "https://www.youtube.com/watch?v=OjfK9jypiSo"
+  },
+  "poster siccin|": [
+    "none",
+    null
+  ],
+  "siccin 8|2025": [
+    "ok",
+    {
+      "tmdb_id": 1315706,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sijjin 8",
+      "tmdb_year": "2025",
+      "poster": "/huSTHhweTkObQvHi85ebSsaAwwR.jpg",
+      "backdrop": "/tpdpdQtRueqrYjT8JgOWbGUFVzQ.jpg",
+      "overview": "Fatih, who lives with his family in his mother Gönül's house, cannot stand the pressure of his wife Berna and puts his beloved mother in a nursing home. However, the silence that descends on the house after this decision is a harbinger of an approaching storm rather than peace. The house is no longer under their control; a dark force has insidiously surrounded every corner. As the paranormal events become increasingly frightening, Fatih's guilty conscience weighs heavily on his shoulders. Finally, he decides to bring his mother back from the nursing home. But it is no longer his mother who returns home...Every secret comes with a price. And secrets written in blood never go to the grave!",
+      "rating": 3.25,
+      "genre_ids": [
+        27
+      ],
+      "score": 0.88
+    }
+  ],
+  "details:movie:1315706": {
+    "backdrop_path": "/tpdpdQtRueqrYjT8JgOWbGUFVzQ.jpg",
+    "trailer": "https://www.youtube.com/watch?v=XBUZZGtlYoM"
+  },
+  "you shall not sleep tonight|2024": [
+    "ok",
+    {
+      "tmdb_id": 1265517,
+      "tmdb_type": "movie",
+      "tmdb_title": "You Shall Not Sleep Tonight",
+      "tmdb_year": "2024",
+      "poster": "/3FbjpuKjtE03DNEuoImle42fQxA.jpg",
+      "backdrop": "/oqFdBPhutu8nbfNg1g5zTmEScbd.jpg",
+      "overview": "A boy is haunted by terrifying nightmares where a monster lurks inside the closet. To his relief, his father appears in the middle of the night helping him to face his fears. But the boy will begin to question the true nature of these apparitions, having to face the truth about his father's destiny and the evil force that threatens to consume him.",
+      "rating": 5.9,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1265517": {
+    "backdrop_path": "/oqFdBPhutu8nbfNg1g5zTmEScbd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=A_jhOPb_JUM"
+  },
+  "sweetheart pinned this channel can’t be displayed because it violated telegram's terms of service|": [
+    "none",
+    null
+  ],
+  "the worlds end|2013": [
+    "ok",
+    {
+      "tmdb_id": 107985,
+      "tmdb_type": "movie",
+      "tmdb_title": "The World's End",
+      "tmdb_year": "2013",
+      "poster": "/kpglnOBYmKn0AkkWDzGxzKHDbds.jpg",
+      "backdrop": "/stAPkorBeBkvEZ6DQs30Ke4cPyr.jpg",
+      "overview": "Five friends who reunite in an attempt to top their epic pub crawl from 20 years earlier unwittingly become humankind's only hope for survival.",
+      "rating": 6.812,
+      "genre_ids": [
+        35,
+        28,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:107985": {
+    "backdrop_path": "/stAPkorBeBkvEZ6DQs30Ke4cPyr.jpg",
+    "trailer": "https://www.youtube.com/watch?v=hFo7eJR2cvc"
+  },
+  "lgbt|": [
+    "none",
+    null
+  ],
+  "nancy boy|2025": [
+    "ok",
+    {
+      "tmdb_id": 1488899,
+      "tmdb_type": "movie",
+      "tmdb_title": "Nancy Boy",
+      "tmdb_year": "2025",
+      "poster": "/aRGHV4RrHaYo6IV8IsmyxyA8Peg.jpg",
+      "backdrop": "/77ZMvm4UG57GqTGQrQsWw1eJEBY.jpg",
+      "overview": "A heartwarming and humorous tale of a tight-knit group of rural LGBTQ+ friends—known as the \"Isan Queer Gang\"—who may have different dreams but share one common goal: saving up for a trip to Japan.",
+      "rating": 7.0,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1488899": {
+    "backdrop_path": "/77ZMvm4UG57GqTGQrQsWw1eJEBY.jpg",
+    "trailer": "https://www.youtube.com/watch?v=eWDlwiEvmbU"
+  },
+  "martyrs|2008": [
+    "ok",
+    {
+      "tmdb_id": 9539,
+      "tmdb_type": "movie",
+      "tmdb_title": "Martyrs",
+      "tmdb_year": "2008",
+      "poster": "/6CHGHLfhmNBdwSRHhL0vWr6yA0d.jpg",
+      "backdrop": "/fO1hwjlUqDe1ixO7eMfxTby62Ut.jpg",
+      "overview": "A young woman’s quest for revenge against the people who kidnapped and tortured her as a child leads her and her best friend, also a victim of child abuse, on a terrifying journey into a living hell of depravity.",
+      "rating": 7.293,
+      "genre_ids": [
+        27,
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:9539": {
+    "backdrop_path": "/fO1hwjlUqDe1ixO7eMfxTby62Ut.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1a9AgSIpobc"
+  },
+  "art of the devil ii|2005": [
+    "ok",
+    {
+      "tmdb_id": 44935,
+      "tmdb_type": "movie",
+      "tmdb_title": "Art of the Devil 2",
+      "tmdb_year": "2005",
+      "poster": "/fdS7qZFeayKtqEBKRnIFd3SudkG.jpg",
+      "backdrop": "/x7rTIi9QJDZ6B228IZwjad62RhT.jpg",
+      "overview": "A beautiful teacher is wronged by six of her students. Calling on demons and forces of black magic, she extracts an ultra-gruesome retribution against each of them.",
+      "rating": 6.8,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 0.92
+    }
+  ],
+  "details:movie:44935": {
+    "backdrop_path": "/x7rTIi9QJDZ6B228IZwjad62RhT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=0_A-tamgYhA"
+  },
+  "art of the devil iii|2008": [
+    "ok",
+    {
+      "tmdb_id": 49236,
+      "tmdb_type": "movie",
+      "tmdb_title": "Art of the Devil 3",
+      "tmdb_year": "2008",
+      "poster": "/8adFAprCXfdAdlNYav0wa518iKK.jpg",
+      "backdrop": "/3zUGPtZ4ET45JOdkdU9qddLjMNt.jpg",
+      "overview": "After Ta's mother is poisoned by his father, he finds himself in a dark and dangerous situation among demons when his family uses black magic to bring her back.",
+      "rating": 6.9,
+      "genre_ids": [
+        53,
+        27
+      ],
+      "score": 0.89
+    }
+  ],
+  "details:movie:49236": {
+    "backdrop_path": "/3zUGPtZ4ET45JOdkdU9qddLjMNt.jpg",
+    "trailer": "https://www.youtube.com/watch?v=b32jPTdw9jk"
+  },
+  "toxic relationship|": [
+    "ok",
+    {
+      "tmdb_id": 757058,
+      "tmdb_type": "movie",
+      "tmdb_title": "Toxic Relationships",
+      "tmdb_year": "2018",
+      "poster": "/qLOh64M0v0EeD7PAVA75NutVo3C.jpg",
+      "backdrop": null,
+      "overview": "“Human race will just surrender to fear by betraying our true feeling.” – Taizo Kato.  The value and happiness of people should not be built on others. If you try to find someone to complete your life, your self-value will become dependent on others and will feel incomplete when you lose this person.",
+      "rating": 0.0,
+      "genre_ids": [
+        16,
+        10749
+      ],
+      "score": 0.97
+    }
+  ],
+  "caught by love|2026": [
+    "ok",
+    {
+      "tmdb_id": 1591919,
+      "tmdb_type": "movie",
+      "tmdb_title": "Caught by Love",
+      "tmdb_year": "2026",
+      "poster": "/vuYeFhJn6MfrPJ36OF7mT0sE360.jpg",
+      "backdrop": "/zQmeIPkaPlle1tWjrx7Nnja11tN.jpg",
+      "overview": "While on a journey of self-discovery, a resort guest gets swept into an undercover investigation for stolen jewels that turns into an unexpected and adventurous romance.",
+      "rating": 6.5,
+      "genre_ids": [
+        10749,
+        10770
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1591919": {
+    "backdrop_path": "/zQmeIPkaPlle1tWjrx7Nnja11tN.jpg",
+    "trailer": "https://www.youtube.com/watch?v=UbllWv8wtEE"
+  },
+  "money heist albert pint|": [
+    "none",
+    null
+  ],
+  "barren land|2025": [
+    "ok",
+    {
+      "tmdb_id": 1305273,
+      "tmdb_type": "movie",
+      "tmdb_title": "Barren Land",
+      "tmdb_year": "2025",
+      "poster": "/7GO6vjOFA4Uft5USA1j2NnJ5Zcl.jpg",
+      "backdrop": "/h0HMzt2uFBsgXRUvC5cMNBT70Ll.jpg",
+      "overview": "Barren Land is the story of three friends. All three trapped between the abandonment of the institutions, the violent and unstoppable rise of the narco in the province and the dangerous increase of social discontent. Three friends trapped in a powder keg that will test their friendship.",
+      "rating": 6.416,
+      "genre_ids": [
+        53,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1305273": {
+    "backdrop_path": "/h0HMzt2uFBsgXRUvC5cMNBT70Ll.jpg",
+    "trailer": ""
+  },
+  "agen 62|2025": [
+    "ok",
+    {
+      "tmdb_id": 1403688,
+      "tmdb_type": "movie",
+      "tmdb_title": "Agen +62",
+      "tmdb_year": "2025",
+      "poster": "/gWK5gp25vqWO9M6WtaWWLRWgq66.jpg",
+      "backdrop": "/uKHxtIF0wgvU9ftlPUEsWfOlRkt.jpg",
+      "overview": "Dito and Martha are two secret agents from PUANAS (National Agency Center), the lowest-ranking secret agency in Indonesia. Ironically, because of this low status, their data was spared from the massive hack that leaked intelligence information across the country. Seizing the opportunity, PUANAS takes on its biggest mission to uncover the nation's most troubling case—online gambling.",
+      "rating": 5.5,
+      "genre_ids": [
+        35,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1403688": {
+    "backdrop_path": "/uKHxtIF0wgvU9ftlPUEsWfOlRkt.jpg",
+    "trailer": "https://www.youtube.com/watch?v=puE_ccYWtZ4"
+  },
+  "a pale view of hills|2025": [
+    "ok",
+    {
+      "tmdb_id": 1337985,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Pale View of Hills",
+      "tmdb_year": "2025",
+      "poster": "/9A9FOqFH4UX9EGPxg9SFxO9gnag.jpg",
+      "backdrop": "/AiHIpQXEcRFi1YLpmNs7h2KhqaI.jpg",
+      "overview": "Dual timelines explore a Japanese widow's memories spanning post-war Nagasaki in 1950s and England during 1980s Cold War era, unraveling secrets that intertwine her past and present experiences across borders.",
+      "rating": 7.095,
+      "genre_ids": [
+        18,
+        36
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1337985": {
+    "backdrop_path": "/AiHIpQXEcRFi1YLpmNs7h2KhqaI.jpg",
+    "trailer": "https://www.youtube.com/watch?v=BmNdQIawzcg"
+  },
+  "serpentine pink|2025": [
+    "none",
+    null
+  ],
+  "neo-noir thriller|": [
+    "none",
+    null
+  ],
+  "john wayne|": [
+    "ok",
+    {
+      "tmdb_id": 813910,
+      "tmdb_type": "movie",
+      "tmdb_title": "I, John Wayne",
+      "tmdb_year": "2021",
+      "poster": "/5jo38ykqeeHFH8hZuTxKLfB63l.jpg",
+      "backdrop": "/675fD1LUZ9fVLBzZBwKeLhwagxG.jpg",
+      "overview": "Fascinated by pop culture male figures, a man loses his identity in the search to replicate them",
+      "rating": 5.0,
+      "genre_ids": [
+        53
+      ],
+      "score": 0.91
+    }
+  ],
+  "the severed sun|2024": [
+    "ok",
+    {
+      "tmdb_id": 1231010,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Severed Sun",
+      "tmdb_year": "2025",
+      "poster": "/j1ly4WT3a7BTV5QRLT1YB6xVJFB.jpg",
+      "backdrop": "/7dQtzjOsgBP94O6EDpSphyld3vK.jpg",
+      "overview": "Magpie lives in an isolated church community ruled over by her father, The Pastor. When a man is murdered, paranoia sets in and people start to whisper about a strange 'Beast' that lives in the forest.",
+      "rating": 5.74,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1231010": {
+    "backdrop_path": "/7dQtzjOsgBP94O6EDpSphyld3vK.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ri7m3ts_9Zw"
+  },
+  "the mannequin|2025": [
+    "ok",
+    {
+      "tmdb_id": 1169210,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Mannequin",
+      "tmdb_year": "2025",
+      "poster": "/oFTpB1gzS02LtrsenTWxOKbsMpM.jpg",
+      "backdrop": "/z6Pi72HrGhc50GDhDdREUTEh2xm.jpg",
+      "overview": "A stylist assistant investigates her sister's death in a historic LA building, only to face a vengeful ghost of a serial killer who dismembered victims decades ago. She must escape before she's next.",
+      "rating": 5.3,
+      "genre_ids": [
+        27,
+        53,
+        80,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1169210": {
+    "backdrop_path": "/z6Pi72HrGhc50GDhDdREUTEh2xm.jpg",
+    "trailer": "https://www.youtube.com/watch?v=CDmQaYnyTes"
+  },
+  "labinak: mereka ada di sini|2025": [
+    "ok",
+    {
+      "tmdb_id": 1385033,
+      "tmdb_type": "movie",
+      "tmdb_title": "Labinak: They Are Amongst Us",
+      "tmdb_year": "2025",
+      "poster": "/xIEDbEwWAeV7OpeYlJKmR1aPtwk.jpg",
+      "backdrop": "/kdzP5k5iaXSBtVOtX1MatZqvxAL.jpg",
+      "overview": "Najwa, a teacher from a small town, moves to Jakarta for the sake of her daughter Yanti’s future after accepting a teaching position at an elite school run by a foundation. However, their new home harbors both terror and clues from vengeful spirits—victims of an ancient cannibalistic practice carried out by the foundation's founders. As a deadly ritual draws near, Najwa must confront dark forces to save herself and her daughter from becoming the next sacrifices in the cannibalistic rite.",
+      "rating": 6.944,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1385033": {
+    "backdrop_path": "/kdzP5k5iaXSBtVOtX1MatZqvxAL.jpg",
+    "trailer": "https://www.youtube.com/watch?v=AjK2VIzxF7o"
+  },
+  "forgetting sarah marshall|2008": [
+    "ok",
+    {
+      "tmdb_id": 9870,
+      "tmdb_type": "movie",
+      "tmdb_title": "Forgetting Sarah Marshall",
+      "tmdb_year": "2008",
+      "poster": "/d4elOzyhNWVlxpG7BwigrumkFTe.jpg",
+      "backdrop": "/xe0kqei6uS5qzcSEb2bmokld0YN.jpg",
+      "overview": "When actress Sarah Marshall dumps aspiring musician Peter Bretter for rock star Aldous Snow, Peter's world comes crashing down. His best friend Brian suggests that Peter should get away from everything and to fly off to Hawaii to escape all his problems. After arriving in Hawaii and meeting the beautiful receptionist Rachel Jansen, Peter is shocked to see not only Aldous in Hawaii, but also Sarah.",
+      "rating": 6.515,
+      "genre_ids": [
+        35,
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:9870": {
+    "backdrop_path": "/xe0kqei6uS5qzcSEb2bmokld0YN.jpg",
+    "trailer": "https://www.youtube.com/watch?v=GSwA6QQW8P4"
+  },
+  "bears on a ship|2025": [
+    "ok",
+    {
+      "tmdb_id": 1144978,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bears on a Ship",
+      "tmdb_year": "2025",
+      "poster": "/pr5EFOU74tOUSngShUBvXmHKzmC.jpg",
+      "backdrop": "/AuebE0QtBJUPrTJeb8R8hTo8xsx.jpg",
+      "overview": "During an airline strike in Mexico, a group of stranded passengers decide to take a ship voyage back home to the United States. Unbeknownst to them however, there are two more passengers aboard that ship. More specifically; man-eating bears!",
+      "rating": 1.8,
+      "genre_ids": [
+        27,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1144978": {
+    "backdrop_path": "/AuebE0QtBJUPrTJeb8R8hTo8xsx.jpg",
+    "trailer": "https://www.youtube.com/watch?v=QJF5mriyGMc"
+  },
+  "lebih dari selamanya|2025": [
+    "ok",
+    {
+      "tmdb_id": 1507186,
+      "tmdb_type": "movie",
+      "tmdb_title": "Lebih Dari Selamanya",
+      "tmdb_year": "2025",
+      "poster": "/impAWBF3XblcjsZ4CgdTg6xCEhw.jpg",
+      "backdrop": "/hpnkVZ9S1T9yg3KQFSIqf65cb2q.jpg",
+      "overview": "Salim and Rifa had a marriage full of love and happiness, until Rifa passed away. Salim refuses to fall in love again and chooses to focus on looking after his daughter, Nasya. Salim's loyalty is tested when he meets Mila.",
+      "rating": 7.0,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "drift e-sport|": [
+    "none",
+    null
+  ],
+  "mama|2013": [
+    "ok",
+    {
+      "tmdb_id": 132232,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mama",
+      "tmdb_year": "2013",
+      "poster": "/eo8BhR8Q5STmWE9sMLsEPagxmy6.jpg",
+      "backdrop": "/cu3uaBqPORcfpKQWaIjA1GJbvEg.jpg",
+      "overview": "Guillermo del Toro presents Mama, a supernatural thriller that tells the haunting tale of two little girls who disappeared into the woods the day that their parents were killed. When they are rescued years later and begin a new life, they find that someone or something still wants to come tuck them in at night.",
+      "rating": 6.289,
+      "genre_ids": [
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:132232": {
+    "backdrop_path": "/cu3uaBqPORcfpKQWaIjA1GJbvEg.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1lNyP7w3CuQ"
+  },
+  "warden|2025": [
+    "ok",
+    {
+      "tmdb_id": 1441567,
+      "tmdb_type": "movie",
+      "tmdb_title": "Warden",
+      "tmdb_year": "2025",
+      "poster": "/nGbDC6KcX3zkUxnLJVpW2ornWND.jpg",
+      "backdrop": "/kyFYCrZTQBoLCePqAppG1ao18BP.jpg",
+      "overview": "A docu-style science fiction thriller exploring the real-world impact of a young man discovering his superpowers. It delves into how his presence influences society, attracting followers, sparking conflict, and changing the lives of everyone around him.",
+      "rating": 6.3,
+      "genre_ids": [
+        878,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1441567": {
+    "backdrop_path": "/kyFYCrZTQBoLCePqAppG1ao18BP.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fsdO16A70Us"
+  },
+  "pamali : the little devil|2025": [
+    "ok",
+    {
+      "tmdb_id": 1314239,
+      "tmdb_type": "movie",
+      "tmdb_title": "Pamali: The Little Devil",
+      "tmdb_year": "2025",
+      "poster": "/5QPIqDVkhhOkJHKuYgxOmtJwOqB.jpg",
+      "backdrop": "/6Aq2U9yhkhKDbOMvtTME7XyWxlU.jpg",
+      "overview": "When Putri's mother suddenly disappeared mysteriously, she decided to trace the available clues to find her mother again, starting from walking through a haunter forest, an abandoned factory, until arriving at an old house which turned out to be inhabited by \"tuyul\" and the terrifying black \"kuntilanak\".",
+      "rating": 7.625,
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1314239": {
+    "backdrop_path": "/6Aq2U9yhkhKDbOMvtTME7XyWxlU.jpg",
+    "trailer": "https://www.youtube.com/watch?v=v4rEZxnmMxc"
+  },
+  "player|": [
+    "ok",
+    {
+      "tmdb_id": 82032,
+      "tmdb_type": "tv",
+      "tmdb_title": "Player",
+      "tmdb_year": "2018",
+      "poster": "/jURS8h0iiifH348g8FTJVD4VCXC.jpg",
+      "backdrop": "/d4GcNpwpyDjPhWWXmHj56SYywyx.jpg",
+      "overview": "The story about the revenge of four talented individuals in their respective fields who create an elite team to solve crimes.",
+      "rating": 7.8,
+      "genre_ids": [
+        80,
+        10759,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "misteri rumah darah|2025": [
+    "ok",
+    {
+      "tmdb_id": 1292032,
+      "tmdb_type": "movie",
+      "tmdb_title": "Misteri Rumah Darah",
+      "tmdb_year": "2025",
+      "poster": "/6xghYbKVULbefQrUXKLQTlJnOTq.jpg",
+      "backdrop": "/nvrXcGEYOWdlt4r8j4RF4mJQvh2.jpg",
+      "overview": "Shafeera, a rising host, is given the chance to host the remake of Percaya Ngga Percaya. While studying old footage, she discovers an unaired tape labeled \"Rumah Darah,\" leading to disturbing paranormal events that threaten her life. As she investigates the mystery behind Rumah Darah, she uncovers dark secrets from the past that put her soul at risk.",
+      "rating": 0.0,
+      "genre_ids": [
+        27,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1292032": {
+    "backdrop_path": "/nvrXcGEYOWdlt4r8j4RF4mJQvh2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=4TO2pzJap1U"
+  },
+  "sekte|2019": [
+    "ok",
+    {
+      "tmdb_id": 592298,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sekte",
+      "tmdb_year": "2019",
+      "poster": "/bQ383vAoFx7wzpFuo5sv6CPzmz8.jpg",
+      "backdrop": "/s7WooK4eRkzDuM1pOY8ViZxUEbX.jpg",
+      "overview": "Lia is experiencing memory loss after an accident. When awakened, she is in a large, isolated house. It is a place of community consisting of people who do not have a home and relatives. They live in harmony and look after each other. They are the ones who help Lia when she was injured. Because she does not remember who she was and where to go, she stays there to get treatment. The days pass. Lia, who begins to recover, realizes there is something strange about the situation where she stays. It turns out that the inhabitants of the house consist of followers of cults and those who enter the house can never come out again.",
+      "rating": 4.2,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:592298": {
+    "backdrop_path": "/s7WooK4eRkzDuM1pOY8ViZxUEbX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1RjhqsY28Eg"
+  },
+  "2026 hi|": [
+    "none",
+    null
+  ],
+  "no escape|2015": [
+    "ok",
+    {
+      "tmdb_id": 192141,
+      "tmdb_type": "movie",
+      "tmdb_title": "No Escape",
+      "tmdb_year": "2015",
+      "poster": "/6WLnzTG4Hz3lFvfZGSsyB8NFGgM.jpg",
+      "backdrop": "/e3xcYVsoR5dfVM0kq1l0BTkSgzJ.jpg",
+      "overview": "In their new overseas home, an American family soon finds themselves caught in the middle of a coup, and they frantically look for a safe escape in an environment where foreigners are being immediately executed.",
+      "rating": 6.949,
+      "genre_ids": [
+        53,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:192141": {
+    "backdrop_path": "/e3xcYVsoR5dfVM0kq1l0BTkSgzJ.jpg",
+    "trailer": "https://www.youtube.com/watch?v=DOjj07EuO50"
+  },
+  "bro 24|": [
+    "none",
+    null
+  ],
+  "9 (or ) 10|": [
+    "none",
+    null
+  ],
+  "wuthering heights|2011": [
+    "ok",
+    {
+      "tmdb_id": 9364,
+      "tmdb_type": "movie",
+      "tmdb_title": "Wuthering Heights",
+      "tmdb_year": "2011",
+      "poster": "/7gEcoCve3lmPOIPRp54K73b6rDv.jpg",
+      "backdrop": "/9ObUDVAFRjF1J9fJ7aYD33hM85.jpg",
+      "overview": "Yorkshire moorlands, northern England, in the late 18th century. Young Heathcliff, rescued from the streets of Liverpool by Mr. Earnshaw, the owner of Wuthering Heights, an isolated farm, develops over the years an insane passion for Cathy, his foster sister, a sick obsession destined to end tragically.",
+      "rating": 5.904,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:9364": {
+    "backdrop_path": "/9ObUDVAFRjF1J9fJ7aYD33hM85.jpg",
+    "trailer": "https://www.youtube.com/watch?v=nvsdsj7GBno"
+  },
+  "super win mega win|": [
+    "none",
+    null
+  ],
+  "viraata parvam|2022": [
+    "ok",
+    {
+      "tmdb_id": 609096,
+      "tmdb_type": "movie",
+      "tmdb_title": "Viraata Parvam",
+      "tmdb_year": "2022",
+      "poster": "/1t7fDEtiX911jSB6iT8Hu53krPS.jpg",
+      "backdrop": "/ylDxZwmMIZQ29j1Ev4Parkzxihn.jpg",
+      "overview": "Vennela has fallen for Aranya aka Ravanna’s poetry and the man both. What happens when she sets out on an arduous journey to be with him?",
+      "rating": 5.4,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:609096": {
+    "backdrop_path": "/ylDxZwmMIZQ29j1Ev4Parkzxihn.jpg",
+    "trailer": ""
+  },
+  "(pac-man, donkey kong) sci-fi|": [
+    "none",
+    null
+  ],
+  "jack the giant slayer|2013": [
+    "ok",
+    {
+      "tmdb_id": 81005,
+      "tmdb_type": "movie",
+      "tmdb_title": "Jack the Giant Slayer",
+      "tmdb_year": "2013",
+      "poster": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
+      "backdrop": "/djSAd6HUm66eVNC3PiZbYwOpD5A.jpg",
+      "overview": "The story of an ancient war that is reignited when a young farmhand unwittingly opens a gateway between our world and a fearsome race of giants. Unleashed on the Earth for the first time in centuries, the giants strive to reclaim the land they once lost, forcing the young man, Jack into the battle of his life to stop them. Fighting for a kingdom, its people, and the love of a brave princess, he comes face to face with the unstoppable warriors he thought only existed in legend–and gets the chance to become a legend himself.",
+      "rating": 5.92,
+      "genre_ids": [
+        14,
+        28,
+        12
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:81005": {
+    "backdrop_path": "/djSAd6HUm66eVNC3PiZbYwOpD5A.jpg",
+    "trailer": "https://www.youtube.com/watch?v=xpkcEIsgGmU"
+  },
+  "the meltdown el deshielo|2026": [
+    "none",
+    null
+  ],
+  "drama mystery thriller (chilean film 108 mins)|": [
+    "none",
+    null
+  ],
+  "rotten tomatoes 89|": [
+    "none",
+    null
+  ],
+  "the descent|2005": [
+    "ok",
+    {
+      "tmdb_id": 9392,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Descent",
+      "tmdb_year": "2005",
+      "poster": "/mxFPI4KYBk5ri9cPteIS8jiDFgj.jpg",
+      "backdrop": "/9T5D5RGuCsC6CeqYZJTv4rT4RPy.jpg",
+      "overview": "After a personal tragedy, Sarah joins her friends on a caving expedition in the Appalachian Mountains. But when a rockfall traps them deep underground, their adventure turns into a nightmare. As they search for a way out, the group discovers they are not alone—lurking in the darkness are savage, cave-dwelling creatures. With rising tension and dwindling trust, the women must fight to survive against both the predators and each other.",
+      "rating": 6.992,
+      "genre_ids": [
+        12,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:9392": {
+    "backdrop_path": "/9T5D5RGuCsC6CeqYZJTv4rT4RPy.jpg",
+    "trailer": "https://www.youtube.com/watch?v=_onLUDusszw"
+  },
+  "the raid collection (2011 2014)|": [
+    "none",
+    null
+  ],
+  "imdb 7.6 10 & 7.9 10|": [
+    "none",
+    null
+  ],
+  "rama|": [
+    "none",
+    null
+  ],
+  "scrooge: a christmas carol|2022": [
+    "ok",
+    {
+      "tmdb_id": 1001865,
+      "tmdb_type": "movie",
+      "tmdb_title": "Scrooge: A Christmas Carol",
+      "tmdb_year": "2022",
+      "poster": "/oyGb5JpEYMEqDDjfJKLEvPTVSjK.jpg",
+      "backdrop": "/wMNY6tU9WOUeAMRfqbCYwceOl9u.jpg",
+      "overview": "On a cold Christmas Eve, selfish miser Ebenezer Scrooge has one night left to face his past — and change the future — before time runs out.",
+      "rating": 6.795,
+      "genre_ids": [
+        16,
+        10751,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1001865": {
+    "backdrop_path": "/wMNY6tU9WOUeAMRfqbCYwceOl9u.jpg",
+    "trailer": "https://www.youtube.com/watch?v=tZylTiyaWV8"
+  },
+  "prahaar: the untold story of ujjwal nikam|2026": [
+    "ok",
+    {
+      "tmdb_id": 1081010,
+      "tmdb_type": "movie",
+      "tmdb_title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "tmdb_year": "2026",
+      "poster": "/6hnz23BtyAo0vuMOcYUoTejL953.jpg",
+      "backdrop": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+      "overview": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "rating": 9.2,
+      "genre_ids": [
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1081010": {
+    "backdrop_path": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+    "trailer": ""
+  }
 }
