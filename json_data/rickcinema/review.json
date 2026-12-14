@@ -16339,5 +16339,26 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13167",
+    "raw_title": "Pompoko",
+    "query": "Pompoko",
+    "tmdb": {
+      "tmdb_id": 15283,
+      "tmdb_type": "movie",
+      "tmdb_title": "Pom Poko",
+      "tmdb_year": "1994",
+      "poster": "/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
+      "backdrop": "/2uv0VEoyWxb3KgsiF5FInWP18wQ.jpg",
+      "overview": "The Raccoons of the Tama Hills are being forced from their homes by the rapid development of houses and shopping malls. As it becomes harder to find food and shelter, they decide to band together and fight back. The Raccoons practice and perfect the ancient art of transformation until they are even able to appear as humans in hilarious circumstances.",
+      "rating": 7.178,
+      "genre_ids": [
+        12,
+        16,
+        14
+      ],
+      "score": 0.93
+    }
   }
 ]
