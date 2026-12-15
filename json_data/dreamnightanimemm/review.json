@@ -15238,5 +15238,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/dreamnightanimemm/3147",
+    "raw_title": "Nayyi Navelli",
+    "query": "Nayyi Navelli",
+    "tmdb": {
+      "tmdb_id": 1654581,
+      "tmdb_type": "movie",
+      "tmdb_title": "Nayyi Navelli",
+      "tmdb_year": "2026",
+      "poster": "/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "backdrop": "/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "overview": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
+      "rating": 4.35,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/dreamnightanimemm/3148",
+    "raw_title": "Nia Liston: The Merciless Maiden",
+    "query": "Nia Liston: The Merciless Maiden",
+    "tmdb": {
+      "tmdb_id": 312850,
+      "tmdb_type": "tv",
+      "tmdb_title": "Nia Liston: The Merciless Maiden",
+      "tmdb_year": "2026",
+      "poster": "/vsEJaex0keh3dmBC9sVymiKfSwA.jpg",
+      "backdrop": "/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
+      "overview": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
+      "rating": 7.7,
+      "genre_ids": [
+        16,
+        10765
+      ],
+      "score": 1.0
+    }
   }
 ]
