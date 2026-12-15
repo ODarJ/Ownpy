@@ -237897,5 +237897,558 @@
   "korea series 1000|": [
     "none",
     null
-  ]
+  ],
+  "i-l-l-u a-r-j-u-n-a|2026": [
+    "none",
+    null
+  ],
+  "j-i-x-n|2026": [
+    "none",
+    null
+  ],
+  "supernatural horror|": [
+    "none",
+    null
+  ],
+  "percy jackson & the olympians: the lightning thief|2010": [
+    "ok",
+    {
+      "tmdb_id": 32657,
+      "tmdb_type": "movie",
+      "tmdb_title": "Percy Jackson & the Olympians: The Lightning Thief",
+      "tmdb_year": "2010",
+      "poster": "/brzpTyZ5bnM7s53C1KSk1TmrMO6.jpg",
+      "backdrop": "/ugiV9SpJburMOPeIyjBJyAnO1So.jpg",
+      "overview": "Accident prone teenager, Percy discovers he's actually a demi-God, the son of Poseidon, and he is needed when Zeus' lightning is stolen. Percy must master his new found skills in order to prevent a war between the Gods that could devastate the entire world.",
+      "rating": 6.208,
+      "genre_ids": [
+        12,
+        14,
+        10751
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:32657": {
+    "backdrop_path": "/ugiV9SpJburMOPeIyjBJyAnO1So.jpg",
+    "trailer": "https://www.youtube.com/watch?v=R86InkfdboA"
+  },
+  "percy jackson: sea of monsters|2013": [
+    "ok",
+    {
+      "tmdb_id": 76285,
+      "tmdb_type": "movie",
+      "tmdb_title": "Percy Jackson: Sea of Monsters",
+      "tmdb_year": "2013",
+      "poster": "/tAu90qEpLqwqiZLsMqpaMVr55oN.jpg",
+      "backdrop": "/fvrGb6zfQaQ8RD9pC8o9vv1b7W2.jpg",
+      "overview": "In their quest to confront the ultimate evil, Percy and his friends battle swarms of mythical creatures to find the mythical Golden Fleece and to stop an ancient evil from rising.",
+      "rating": 6.018,
+      "genre_ids": [
+        12,
+        10751,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:76285": {
+    "backdrop_path": "/fvrGb6zfQaQ8RD9pC8o9vv1b7W2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=xg3znoE9m7I"
+  },
+  "after-school exorcism club: girls' night|2026": [
+    "ok",
+    {
+      "tmdb_id": 1707874,
+      "tmdb_type": "movie",
+      "tmdb_title": "After-School Exorcism Club: Girls' Night",
+      "tmdb_year": "2026",
+      "poster": "/pyGiBexVanxJkyiUd883uhnDiC6.jpg",
+      "backdrop": "/sygjNt2UwMp9M4Pmn3A1nX6MLNp.jpg",
+      "overview": "At Palja Girls' High School, where ominous energy seems to be part of the curriculum, strange incidents unfold one after another. The principal secretly recruits five girls whose fates are perfectly aligned, tasking them with a mission to exorcise ghosts haunting the school. After 30 years, the After-School Exorcism Club of Palja Girls' High returns!",
+      "rating": 4.0,
+      "genre_ids": [
+        35,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1707874": {
+    "backdrop_path": "/sygjNt2UwMp9M4Pmn3A1nX6MLNp.jpg",
+    "trailer": ""
+  },
+  "p-r-o-x-i-e-s|2026": [
+    "none",
+    null
+  ],
+  "erotic-thriller|": [
+    "none",
+    null
+  ],
+  "tv mauricia gigi kontrabida academy|": [
+    "none",
+    null
+  ],
+  "bigbug|2022": [
+    "ok",
+    {
+      "tmdb_id": 665828,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bigbug",
+      "tmdb_year": "2022",
+      "poster": "/jDJOojbuqgnNVGmKgmuYzBpaIgP.jpg",
+      "backdrop": "/uQUquwEvPuCg0ACRxU5NiCGgJLN.jpg",
+      "overview": "Set in the world of 2045, where communities have robotic helpers, a group of suburbanites are locked in for their protection by their household robots, while a rogue, self-aware AI android revolt uprising takes place outside.",
+      "rating": 5.264,
+      "genre_ids": [
+        878,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:665828": {
+    "backdrop_path": "/uQUquwEvPuCg0ACRxU5NiCGgJLN.jpg",
+    "trailer": "https://www.youtube.com/watch?v=FWUkh23vBhs"
+  },
+  "wave pay|": [
+    "none",
+    null
+  ],
+  "kpay|": [
+    "none",
+    null
+  ],
+  "bank|": [
+    "none",
+    null
+  ],
+  "line|": [
+    "none",
+    null
+  ],
+  "viber channel|": [
+    "none",
+    null
+  ],
+  "scb easy bank|": [
+    "none",
+    null
+  ],
+  "wave to wave 50000 600000|": [
+    "none",
+    null
+  ],
+  "kpay to kpay 50000 600000|": [
+    "none",
+    null
+  ],
+  "vip free channel|": [
+    "none",
+    null
+  ],
+  "premium channel|": [
+    "none",
+    null
+  ],
+  "viber channel: join lucky fish on viber|": [
+    "none",
+    null
+  ],
+  "viber: 959685634568|": [
+    "none",
+    null
+  ],
+  "akomaung80|": [
+    "none",
+    null
+  ],
+  "bharat ane nenu|2018": [
+    "ok",
+    {
+      "tmdb_id": 501987,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bharat Ane Nenu",
+      "tmdb_year": "2018",
+      "poster": "/a0hFV8G0ofyPgPEjVcYrueuxFex.jpg",
+      "backdrop": "/n2pVLNjVxGMQZvZFVDXN4Guw3Qd.jpg",
+      "overview": "Bharat, a graduate from Oxford, is forced to take up his father's position as the chief minister after his sudden demise. He is not happy with the way government is functioning in the state and tries to reform the corrupt society but faces obstacles from his enemies.",
+      "rating": 6.402,
+      "genre_ids": [
+        18,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:501987": {
+    "backdrop_path": "/n2pVLNjVxGMQZvZFVDXN4Guw3Qd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KMWS5y2gZ6E"
+  },
+  "the maze runner 123|": [
+    "none",
+    null
+  ],
+  "norma: antara mertua dan menantu (20 25)|": [
+    "none",
+    null
+  ],
+  "norma: antara mertua dan menantu|": [
+    "ok",
+    {
+      "tmdb_id": 1317938,
+      "tmdb_type": "movie",
+      "tmdb_title": "Norma: Antara Mertua dan Menantu",
+      "tmdb_year": "2025",
+      "poster": "/oEWtL2Rr5AuufFq57BjB7YZvLKv.jpg",
+      "backdrop": "/ngAmo1lK9KUewNbeqNR2itDkV84.jpg",
+      "overview": "When a young woman learns of an affair between her mother and her husband, she faces a difficult decision: forgive or seek justice.",
+      "rating": 6.8,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "bhoomi|2017": [
+    "ok",
+    {
+      "tmdb_id": 456567,
+      "tmdb_type": "movie",
+      "tmdb_title": "Bhoomi",
+      "tmdb_year": "2017",
+      "poster": "/zVh5RNjIcM3Wggp0Be3fGdLxz75.jpg",
+      "backdrop": "/cQIlzmotvLanRUnKM3PysgMN8E1.jpg",
+      "overview": "A shoe-smith Arun Sachdeva is shattered when he discovers that his daughter, Bhoomi has been raped by Dhauli and his gang of three. The father and daughter grieve for a bit before planning revenge.",
+      "rating": 6.0,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:456567": {
+    "backdrop_path": "/cQIlzmotvLanRUnKM3PysgMN8E1.jpg",
+    "trailer": ""
+  },
+  "mercy for none mmsub|": [
+    "none",
+    null
+  ],
+  "nan gi jun bong san bong san joowoon nan gi seok|": [
+    "none",
+    null
+  ],
+  "gi jun bosank 11 joo woon gi seok|": [
+    "none",
+    null
+  ],
+  "a cure for wellness|2017": [
+    "ok",
+    {
+      "tmdb_id": 340837,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Cure for Wellness",
+      "tmdb_year": "2017",
+      "poster": "/8QWJtne0pTsNoJ86KE993aQYTLW.jpg",
+      "backdrop": "/uXx9wjfJEzLlfqB8GW67SYBrhVT.jpg",
+      "overview": "An ambitious young executive is sent to retrieve his company's CEO from an idyllic but mysterious \"wellness center\" at a remote location in the Swiss Alps but soon suspects that the spa's miraculous treatments are not what they seem.",
+      "rating": 6.354,
+      "genre_ids": [
+        27,
+        9648,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:340837": {
+    "backdrop_path": "/uXx9wjfJEzLlfqB8GW67SYBrhVT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=JF1rLFCdewU"
+  },
+  "light shop|": [
+    "ok",
+    {
+      "tmdb_id": 226529,
+      "tmdb_type": "tv",
+      "tmdb_title": "Light Shop",
+      "tmdb_year": "2024",
+      "poster": "/iRgH73xibpeNZ8zzPDkIpxuoKgC.jpg",
+      "backdrop": "/bGcMuFVzW0LitMJWSzp4EjmzQ0b.jpg",
+      "overview": "In a mysterious shop that sells lamps, the dead may return to the world of the living, while the living may not walk out alive.",
+      "rating": 8.438,
+      "genre_ids": [
+        9648,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "moving light shop jung won-young|": [
+    "none",
+    null
+  ],
+  "the day the earth stood still (mmsub)|": [
+    "none",
+    null
+  ],
+  "dookudu|": [
+    "ok",
+    {
+      "tmdb_id": 80276,
+      "tmdb_type": "movie",
+      "tmdb_title": "Dookudu",
+      "tmdb_year": "2011",
+      "poster": "/ifQli7l6lYoQYl4PnsGG8rUxnL8.jpg",
+      "backdrop": "/dSJ3sHoeaypnyB0ucyl0J5m4NTB.jpg",
+      "overview": "To protect his father recovering from a coma, a relentless cop must pose as the political leader his father always envisioned while hunting the men who tried to kill him.",
+      "rating": 6.8,
+      "genre_ids": [
+        28,
+        35,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "douluo continent|": [
+    "ok",
+    {
+      "tmdb_id": 112202,
+      "tmdb_type": "tv",
+      "tmdb_title": "Douluo Continent",
+      "tmdb_year": "2021",
+      "poster": "/PFPD5SZxauigsTiYDzarHUQoEj.jpg",
+      "backdrop": "/6z2Pw8NO30UW25E5N5gellf7NhI.jpg",
+      "overview": "It tells the story of Tang San who overcomes many difficulties to protect his loved ones, bring honor to his sect, help his country and become the strongest and bravest soul master.",
+      "rating": 6.609,
+      "genre_ids": [
+        10759,
+        10765,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "m is s ion: i mp os-si-bl e (8): th e f in al r ec ko-ning|2025": [
+    "none",
+    null
+  ],
+  "rotten tomatoes 80 , imdb 7.8 10 300 million mi|": [
+    "none",
+    null
+  ],
+  "tom cruise artificial intelligence ai|": [
+    "none",
+    null
+  ],
+  "game changer|2025": [
+    "ok",
+    {
+      "tmdb_id": 811944,
+      "tmdb_type": "movie",
+      "tmdb_title": "Game Changer",
+      "tmdb_year": "2025",
+      "poster": "/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg",
+      "backdrop": "/aBw406SvghTKV6CTK9t84Bo9Xik.jpg",
+      "overview": "Ram, a newly appointed district collector, takes charge in a city in Andhra Pradesh and immediately confronts the deeply entrenched corruption and inefficiency plaguing the government. Determined to bring reforms, he initiates sweeping changes, sparking a fierce conflict with a powerful state Minister.",
+      "rating": 4.919,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:811944": {
+    "backdrop_path": "/aBw406SvghTKV6CTK9t84Bo9Xik.jpg",
+    "trailer": "https://www.youtube.com/watch?v=QSu9-DBjMPI"
+  },
+  "butterfly|2025": [
+    "ok",
+    {
+      "tmdb_id": 227114,
+      "tmdb_type": "tv",
+      "tmdb_title": "Butterfly",
+      "tmdb_year": "2025",
+      "poster": "/8x1W0TR2VIe7ORaRI9zwDqeJn9q.jpg",
+      "backdrop": "/kPOm8uBC7ajkjCWC0NM2lRbhRLs.jpg",
+      "overview": "David Jung, a mysterious former US intelligence operative living in hiding in South Korea, has his life blown to pieces when the consequences of an impossible decision from his past come back to haunt him, and he finds himself hunted by Rebecca, a deadly young assassin, and Caddis, the sinister spy organization she works for.",
+      "rating": 7.2,
+      "genre_ids": [
+        10759,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:227114": {
+    "backdrop_path": "/kPOm8uBC7ajkjCWC0NM2lRbhRLs.jpg",
+    "trailer": "https://www.youtube.com/watch?v=RBmyiyZba3s"
+  },
+  "yunchu’s vengeance|2026": [
+    "ok",
+    {
+      "tmdb_id": 310818,
+      "tmdb_type": "tv",
+      "tmdb_title": "Yunchu's Vengeance",
+      "tmdb_year": "2026",
+      "poster": "/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
+      "backdrop": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+      "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+      "rating": 7.6,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:310818": {
+    "backdrop_path": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+    "trailer": "https://www.youtube.com/watch?v=f6c_a5GNQfk"
+  },
+  "tiktok bl|": [
+    "none",
+    null
+  ],
+  "my ex's wedding|": [
+    "ok",
+    {
+      "tmdb_id": 323506,
+      "tmdb_type": "tv",
+      "tmdb_title": "My Ex's Wedding",
+      "tmdb_year": "2026",
+      "poster": "/hrou9Eo7EqOEoXPsFgflyhFxKpC.jpg",
+      "backdrop": "/ah8lJAYz1YfqvCzkPi10QjfX8c0.jpg",
+      "overview": "As old wounds reopen and forgotten emotions resurface, attending one wedding may change everything.",
+      "rating": 7.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "fantasy island|2020": [
+    "ok",
+    {
+      "tmdb_id": 125116,
+      "tmdb_type": "tv",
+      "tmdb_title": "Fantasy Island",
+      "tmdb_year": "2021",
+      "poster": "/bl6qV6nO0Cd4N9boVJo08pJUoB2.jpg",
+      "backdrop": "/fRwC1fjN1rp1Cw5iE4ObPEpoZWh.jpg",
+      "overview": "This contemporary version of the classic drama series delves into the “what if” questions that keep us awake at night. Each episode tells emotional, provocative stories about people who walk in with a desire, but end up reborn to themselves through the magical realism of Fantasy Island.",
+      "rating": 5.9,
+      "genre_ids": [
+        18,
+        10765
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:125116": {
+    "backdrop_path": "/fRwC1fjN1rp1Cw5iE4ObPEpoZWh.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ddFk1HLseh4"
+  },
+  "adrian helmsley|": [
+    "none",
+    null
+  ],
+  "jackson curtis|": [
+    "none",
+    null
+  ],
+  "shadow of vengeance|2024": [
+    "ok",
+    {
+      "tmdb_id": 1102607,
+      "tmdb_type": "movie",
+      "tmdb_title": "Shadow of Vengeance",
+      "tmdb_year": "2024",
+      "poster": "/qG0ianG2hTkR0ZuEiCnEySBTXrC.jpg",
+      "backdrop": "/rgEqSxTRMXMxneBHyTRIjXNtxdz.jpg",
+      "overview": "Dos Jonze is an Ex Navy Seal and winner of the prestigious Medal Of Honor who is pushed to the brink when the man who murdered his mother is released early from prison and his niece is beaten within an inch of her life. Avenging the blood of the innocent, Dos decides to take the law into his own hands and clean up the streets one scumbag at a time.",
+      "rating": 5.7,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1102607": {
+    "backdrop_path": "/rgEqSxTRMXMxneBHyTRIjXNtxdz.jpg",
+    "trailer": "https://www.youtube.com/watch?v=9f9LM4Uc5UY"
+  },
+  "paper tiger|2026": [
+    "ok",
+    {
+      "tmdb_id": 1381273,
+      "tmdb_type": "movie",
+      "tmdb_title": "Paper Tiger",
+      "tmdb_year": "2026",
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "backdrop": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "rating": 7.0,
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1381273": {
+    "backdrop_path": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+    "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
+  },
+  "john doe|2026": [
+    "ok",
+    {
+      "tmdb_id": 1655020,
+      "tmdb_type": "movie",
+      "tmdb_title": "John Doe",
+      "tmdb_year": "2026",
+      "poster": "/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "backdrop": "/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "rating": 8.0,
+      "genre_ids": [
+        28,
+        9648,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1655020": {
+    "backdrop_path": "/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+    "trailer": ""
+  },
+  "the westies|2026": [
+    "ok",
+    {
+      "tmdb_id": 286709,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Westies",
+      "tmdb_year": "2026",
+      "poster": "/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
+      "backdrop": "/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
+      "overview": "As the Javits Center construction project ignites a battle for profit in early 1980s Hell's Kitchen, a generational rift threatens the uneasy peace between violent Irish gang the Westies and the Mafia, and draws FBI heat.",
+      "rating": 7.311,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:286709": {
+    "backdrop_path": "/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
+    "trailer": "https://www.youtube.com/watch?v=FxE1kOCS5js"
+  }
 }
