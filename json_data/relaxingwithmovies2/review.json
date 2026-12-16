@@ -20577,5 +20577,44 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4663",
+    "raw_title": "New York မြို့ကြီးကို ရာဇဝတ်ဂိုဏ်းတစ်ခုက သိမ်းပိုက်ဖို့ ကြိုးစားနေပြီး လူသားတွေ မတားဆီးနိုင်တော့တဲ့အချိန်မှာ မြို့အောက်မြေပြင်ကနေ မထင်မှတ်ထားတဲ့ နင်ဂျာသူရဲကောင်းလေးကောင် ပေါ်ထွက်လာသောအခါ…",
+    "query": "New York",
+    "tmdb": {
+      "tmdb_id": 202296,
+      "tmdb_type": "tv",
+      "tmdb_title": "East New York",
+      "tmdb_year": "2022",
+      "poster": "/vOos5pwq3tzPCwFohG80i2SXAgR.jpg",
+      "backdrop": "/vac3SIBwaqB3RoFbEO0yJd8PbYJ.jpg",
+      "overview": "Regina Haywood is the newly promoted deputy inspector of East New York, a working-class neighborhood at the edge of Brooklyn. She leads a diverse group of officers and detectives, some of whom are reluctant to deploy her creative methods of serving and protecting in the midst of social upheaval and the early seeds of gentrification.",
+      "rating": 7.0,
+      "genre_ids": [
+        80,
+        18
+      ],
+      "score": 0.76
+    }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4664",
+    "raw_title": "သာမန်လူတွေ မမြင်နိုင်တဲ့ ဆေးပညာဆိုင်ရာ အသေးစိတ်အချက်အလက်တွေကို ထူးခြားတဲ့ ဉာဏ်ရည်နဲ့ မြင်နိုင်စွမ်းရှိတဲ့ လူငယ်ဆရာဝန်တစ်ဦးဟာ သူ့ရဲ့အရည်အချင်းကို ဘယ်သူမှ မယုံကြည်ကြတဲ့ ဆေးရုံကြီးတစ်ခုမှာ လူနာတွေရဲ့အသက်",
+    "query": "Medical Drama, Drama",
+    "tmdb": {
+      "tmdb_id": 1015496,
+      "tmdb_type": "movie",
+      "tmdb_title": "Medical Drama",
+      "tmdb_year": "2017",
+      "poster": "/4KdSjjXSUWlYslVtKemEgseDact.jpg",
+      "backdrop": "/eX9qkW2jq3t7Dy8GyiofZVgdtVS.jpg",
+      "overview": "A struggling actor abandons all logic when she finds a stranger unconscious in her laundry room.",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.81
+    }
   }
 ]

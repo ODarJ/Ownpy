@@ -56503,5 +56503,62 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/34912",
+    "raw_title": "⏩ စလော့ ကစားမလား",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/34933",
+    "raw_title": "Pay to pay လာပါပြီ",
+    "query": "Pay to pay",
+    "tmdb": {
+      "tmdb_id": 136582,
+      "tmdb_type": "tv",
+      "tmdb_title": "Pay to Ace",
+      "tmdb_year": "2021",
+      "poster": "/y0jB1ZJc2VoXHmkf9GoZDxdZCOZ.jpg",
+      "backdrop": "/6vIhwCOkTDJPvrY7goGjgs6v8cU.jpg",
+      "overview": "\"Pay to Ace\" realistically depicts the middle school entrance exam process while highlighting modern-day family and educational problems that are rampant in society. Not your ordinary entrance exam story, \"Pay to Ace\" is a drama about winning in life that features kids fighting to get into their dream middle school. What do we need to teach our children today so they can sail through the future?",
+      "rating": 7.5,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.8
+    }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/34939",
+    "raw_title": "Pay to Pay လာပါပြီ",
+    "query": "Pay to Pay",
+    "tmdb": {
+      "tmdb_id": 136582,
+      "tmdb_type": "tv",
+      "tmdb_title": "Pay to Ace",
+      "tmdb_year": "2021",
+      "poster": "/y0jB1ZJc2VoXHmkf9GoZDxdZCOZ.jpg",
+      "backdrop": "/6vIhwCOkTDJPvrY7goGjgs6v8cU.jpg",
+      "overview": "\"Pay to Ace\" realistically depicts the middle school entrance exam process while highlighting modern-day family and educational problems that are rampant in society. Not your ordinary entrance exam story, \"Pay to Ace\" is a drama about winning in life that features kids fighting to get into their dream middle school. What do we need to teach our children today so they can sail through the future?",
+      "rating": 7.5,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.8
+    }
   }
 ]
