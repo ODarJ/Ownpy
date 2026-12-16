@@ -16417,5 +16417,22 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13179",
+    "raw_title": "Signal Season 2 : The Second Signal (2026)",
+    "query": "The Second Signal",
+    "tmdb": {
+      "tmdb_id": 752422,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Second Signal",
+      "tmdb_year": "2020",
+      "poster": "/dk5TLLPBi3sSzYHBhl7xrJ6xu9A.jpg",
+      "backdrop": null,
+      "overview": "1987. Up-and-coming video artist K. Weston has abandoned her NYC post and returned to her empty childhood home in Santa Fe, NM. She works alone, but a mysterious \"second signal\" keeps appearing on the VHS tapes she records. Is it mundane interference, paranoid delusion, or is someone (or something) trying to communicate with her?",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
   }
 ]
