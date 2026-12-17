@@ -4785,5 +4785,26 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4535",
+    "raw_title": "ဖင်ကြီးတဲ့ကျောင်းသူလေး",
+    "query": "chat",
+    "tmdb": {
+      "tmdb_id": 1735476,
+      "tmdb_type": "movie",
+      "tmdb_title": "CHAT",
+      "tmdb_year": "2026",
+      "poster": "/vrRq1li3Yfbz5ntRnH7k7zRkarO.jpg",
+      "backdrop": "/cVCFsTKdeNX7iA3PW850cqwjPU8.jpg",
+      "overview": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
+      "rating": 6.667,
+      "genre_ids": [
+        27,
+        35,
+        53
+      ],
+      "score": 1.0
+    }
   }
 ]

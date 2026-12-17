@@ -20616,5 +20616,45 @@
       ],
       "score": 0.81
     }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4673",
+    "raw_title": "အမျိုးသမီးတွေကို စည်းမျဉ်းတွေနဲ့ ချုပ်ချယ်ထားတဲ့ ခေတ်ကြီးမှာ ကိုယ့်အိပ်မက်နဲ့ အချစ်အတွက် အရာအားလုံးကို ဆန့်ကျင်ရဲတဲ့ ကဗျာဆရာမလေး Emily Dickinson…",
+    "query": "Biography, Comedy",
+    "tmdb": {
+      "tmdb_id": 242899,
+      "tmdb_type": "tv",
+      "tmdb_title": "Biography: Comedy Icons",
+      "tmdb_year": "2019",
+      "poster": "/5FYqz6d9bvsOokit1YUyvngpCnX.jpg",
+      "backdrop": "/nMEn1VmoyN5u33zuU2yDf8hl5gc.jpg",
+      "overview": "Part of the award-winning Biography series, A&E Network will premiere three new documentaries exploring the lives and careers of comedy giants Chris Farley, Jeff Dunham and Jeff Foxworthy. Airing across two days, the specials will delve deep into the careers and personal lives of these dynamic performers to give viewers an insider’s look at what it took for each to reach the top.",
+      "rating": 0.0,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.84
+    }
+  },
+  {
+    "post_link": "https://t.me/relaxingwithmovies2/4674",
+    "raw_title": "တစ်နှစ်မှာ တစ်ညတည်းသာ ဥပဒေအားလုံးကို ရပ်ဆိုင်းပြီး ရာဇဝတ်မှုမှန်သမျှကို ခွင့်ပြုလိုက်တဲ့ အမေရိကန်နိုင်ငံမှာ လူသားတွေရဲ့ အမှောင်ဆုံးစိတ်ဆန္ဒတွေ ပေါ်ထွက်လာသောအခါ...",
+    "query": "The Purge",
+    "tmdb": {
+      "tmdb_id": 80213,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Purge",
+      "tmdb_year": "2018",
+      "poster": "/9CaS2XFd0Db42grzzVBnWcSkrbg.jpg",
+      "backdrop": "/9PARvL1FQtyjNhLF6AT6Oanqg1U.jpg",
+      "overview": "Set in a dystopian America ruled by a totalitarian political party, the series follows several seemingly unrelated characters living in a small city. Tying them all together is a mysterious savior who’s impeccably equipped for everything the night throws at them. As the clock winds down with their fates hanging in the balance, each character is forced to reckon with their pasts as they discover how far they will go to survive the night.",
+      "rating": 6.906,
+      "genre_ids": [
+        9648,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

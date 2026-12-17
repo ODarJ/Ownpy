@@ -16455,5 +16455,24 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13194",
+    "raw_title": "Little Forest (2018/2015)",
+    "query": "Healing",
+    "tmdb": {
+      "tmdb_id": 20464,
+      "tmdb_type": "tv",
+      "tmdb_title": "Healing Hands",
+      "tmdb_year": "1998",
+      "poster": "/8zwsCXcFb7JsLyEcgdKt83NtGDE.jpg",
+      "backdrop": "/zAcrcbwHvNDnlcET0j1t6hX8Jhn.jpg",
+      "overview": "Medical drama that focuses on the lives and loves of the doctors and nurses at the fictional Yan Oi Hospital in Hong Kong.",
+      "rating": 7.6,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.7
+    }
   }
 ]

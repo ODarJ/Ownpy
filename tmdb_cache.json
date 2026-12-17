@@ -239513,5 +239513,238 @@
   "details:movie:1003596": {
     "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
-  }
+  },
+  "spider-man: brand new|2026": [
+    "ok",
+    {
+      "tmdb_id": 969681,
+      "tmdb_type": "movie",
+      "tmdb_title": "Spider-Man: Brand New Day",
+      "tmdb_year": "2026",
+      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "rating": 8.4,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "score": 0.9
+    }
+  ],
+  "rocky remake underdog rocky (sylvester stallone) rocky|": [
+    "none",
+    null
+  ],
+  "(anthony ippolito) chuck wepner rocky|": [
+    "none",
+    null
+  ],
+  "avengers marvel|": [
+    "none",
+    null
+  ],
+  "multiverse|": [
+    "ok",
+    {
+      "tmdb_id": 660833,
+      "tmdb_type": "movie",
+      "tmdb_title": "Multiverse",
+      "tmdb_year": "2021",
+      "poster": "/jMhWb00KXwnYbneENxImQslRzUs.jpg",
+      "backdrop": "/ycylamLkpWFMpt7Mn7aCjeii8nB.jpg",
+      "overview": "Four brilliant university students are forced to confront themselves in terrifying ways when their Quantum Physics experiment leads to an entangled parallel existence that leaves them questioning who they are and what is real.",
+      "rating": 6.62,
+      "genre_ids": [
+        878,
+        53,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "grade 12|": [
+    "none",
+    null
+  ],
+  "vvip hi|": [
+    "none",
+    null
+  ],
+  "vvip ( 21 )|": [
+    "none",
+    null
+  ],
+  "adult content 18|": [
+    "none",
+    null
+  ],
+  "thesheepdetectives|2026": [
+    "ok",
+    {
+      "tmdb_id": 1301421,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Sheep Detectives",
+      "tmdb_year": "2026",
+      "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+      "backdrop": "/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+      "rating": 7.841,
+      "genre_ids": [
+        35,
+        9648,
+        10751
+      ],
+      "score": 0.95
+    }
+  ],
+  "little forest (2018 2015)|": [
+    "none",
+    null
+  ],
+  "healing|": [
+    "review",
+    {
+      "tmdb_id": 20464,
+      "tmdb_type": "tv",
+      "tmdb_title": "Healing Hands",
+      "tmdb_year": "1998",
+      "poster": "/8zwsCXcFb7JsLyEcgdKt83NtGDE.jpg",
+      "backdrop": "/zAcrcbwHvNDnlcET0j1t6hX8Jhn.jpg",
+      "overview": "Medical drama that focuses on the lives and loves of the doctors and nurses at the fictional Yan Oi Hospital in Hong Kong.",
+      "rating": 7.6,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.7
+    }
+  ],
+  "(ravana) (rama)|": [
+    "none",
+    null
+  ],
+  "the boroughs|2026": [
+    "ok",
+    {
+      "tmdb_id": 224941,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Boroughs",
+      "tmdb_year": "2026",
+      "poster": "/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
+      "backdrop": "/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
+      "overview": "In a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time.",
+      "rating": 7.127,
+      "genre_ids": [
+        10765,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:224941": {
+    "backdrop_path": "/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
+    "trailer": "https://www.youtube.com/watch?v=PsvUvqXoTpE"
+  },
+  "woody woodpecker|2017": [
+    "ok",
+    {
+      "tmdb_id": 111489,
+      "tmdb_type": "tv",
+      "tmdb_title": "Woody Woodpecker",
+      "tmdb_year": "2018",
+      "poster": "/mCbgJFHJ2xStZ2BLQVIqIevmqkz.jpg",
+      "backdrop": "/baLypcS9pQJeAVzdGrFOj0HOjZN.jpg",
+      "overview": "A reboot of the classic cartoon.",
+      "rating": 5.8,
+      "genre_ids": [
+        16,
+        10762
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:111489": {
+    "backdrop_path": "/baLypcS9pQJeAVzdGrFOj0HOjZN.jpg",
+    "trailer": ""
+  },
+  "mmsub|2026": [
+    "none",
+    null
+  ],
+  "woody|": [
+    "none",
+    null
+  ],
+  "woody woodpecker goes to camp|2024": [
+    "ok",
+    {
+      "tmdb_id": 1239146,
+      "tmdb_type": "movie",
+      "tmdb_title": "Woody Woodpecker Goes to Camp",
+      "tmdb_year": "2024",
+      "poster": "/6hw6zvAsBSMyDxnk68XPpjZZyvz.jpg",
+      "backdrop": "/cIztAxDn3H8JylRaJwiHHpkGe53.jpg",
+      "overview": "After getting kicked out of the forest, Woody thinks he's found a forever home at Camp Woo Hoo — until an inspector threatens to shut down the camp.",
+      "rating": 6.342,
+      "genre_ids": [
+        10751,
+        35,
+        16
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1239146": {
+    "backdrop_path": "/cIztAxDn3H8JylRaJwiHHpkGe53.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ZYjbfLQDYvg"
+  },
+  "emily dickinson|": [
+    "none",
+    null
+  ],
+  "dickinson (2019 2021)|": [
+    "none",
+    null
+  ],
+  "biography, comedy|": [
+    "review",
+    {
+      "tmdb_id": 242899,
+      "tmdb_type": "tv",
+      "tmdb_title": "Biography: Comedy Icons",
+      "tmdb_year": "2019",
+      "poster": "/5FYqz6d9bvsOokit1YUyvngpCnX.jpg",
+      "backdrop": "/nMEn1VmoyN5u33zuU2yDf8hl5gc.jpg",
+      "overview": "Part of the award-winning Biography series, A&E Network will premiere three new documentaries exploring the lives and careers of comedy giants Chris Farley, Jeff Dunham and Jeff Foxworthy. Airing across two days, the specials will delve deep into the careers and personal lives of these dynamic performers to give viewers an insider’s look at what it took for each to reach the top.",
+      "rating": 0.0,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.84
+    }
+  ],
+  "the purge movie collection (2013 2021)|": [
+    "none",
+    null
+  ],
+  "the purge|": [
+    "ok",
+    {
+      "tmdb_id": 80213,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Purge",
+      "tmdb_year": "2018",
+      "poster": "/9CaS2XFd0Db42grzzVBnWcSkrbg.jpg",
+      "backdrop": "/9PARvL1FQtyjNhLF6AT6Oanqg1U.jpg",
+      "overview": "Set in a dystopian America ruled by a totalitarian political party, the series follows several seemingly unrelated characters living in a small city. Tying them all together is a mysterious savior who’s impeccably equipped for everything the night throws at them. As the clock winds down with their fates hanging in the balance, each character is forced to reckon with their pasts as they discover how far they will go to survive the night.",
+      "rating": 6.906,
+      "genre_ids": [
+        9648,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ]
 }
