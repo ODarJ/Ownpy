@@ -240640,5 +240640,216 @@
   "details:movie:1375156": {
     "backdrop_path": "/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
     "trailer": ""
-  }
+  },
+  "u-d-t-a t-e-e-r|2026": [
+    "none",
+    null
+  ],
+  "family matters season 2|2026": [
+    "none",
+    null
+  ],
+  "season 1 family matters season 2|": [
+    "none",
+    null
+  ],
+  "(bae doona)|": [
+    "none",
+    null
+  ],
+  "zendaya|": [
+    "none",
+    null
+  ],
+  "challengers|2024": [
+    "ok",
+    {
+      "tmdb_id": 937287,
+      "tmdb_type": "movie",
+      "tmdb_title": "Challengers",
+      "tmdb_year": "2024",
+      "poster": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
+      "backdrop": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+      "overview": "Tennis player turned coach Tashi has taken her husband, Art, and transformed him into a world-famous Major champion. To jolt him out of his recent losing streak, she signs him up for a \"Challenger\" event — close to the lowest level of pro tournament — where he finds himself standing across the net from his former best friend and Tashi's former boyfriend.",
+      "rating": 6.913,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:937287": {
+    "backdrop_path": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-2N3hmRmwHQ"
+  },
+  "the dam|": [
+    "ok",
+    {
+      "tmdb_id": 1446765,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Dam",
+      "tmdb_year": "2025",
+      "poster": "/uAc9a1l2H5lLPW5a1j7aVahjdPp.jpg",
+      "backdrop": "/cmQNqcCIcL3w6OdBY3g6NSiQzix.jpg",
+      "overview": "The film takes place during the full-scale Russian invasion of Ukraine. After the Kakhovka dam is blown up, a detachment of Ukrainian soldiers led by a female fighter with the call sign Mara finds themselves in a secret Soviet bunker at the bottom of a reservoir where the USSR conducted human experiments during the Cold War. The consequences of these experiments are still in the bunker in the form of the half-living corpses of Soviet soldiers. Now, in order to survive, Ukrainians need to defeat the Soviet zombies, their own fear, as well as overcome internal disputes and trust each other.",
+      "rating": 5.656,
+      "genre_ids": [
+        28,
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "alek teeradetch|": [
+    "none",
+    null
+  ],
+  "shahkrit yamnam denise|": [
+    "none",
+    null
+  ],
+  "got7 bambam|": [
+    "none",
+    null
+  ],
+  "thechristophers|2026": [
+    "ok",
+    {
+      "tmdb_id": 1400357,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Christophers",
+      "tmdb_year": "2026",
+      "poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+      "backdrop": "/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+      "overview": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
+      "rating": 6.912,
+      "genre_ids": [
+        18,
+        35
+      ],
+      "score": 0.97
+    }
+  ],
+  "details:movie:1400357": {
+    "backdrop_path": "/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=42GkXhRVLUQ"
+  },
+  "you can't leave|2026": [
+    "ok",
+    {
+      "tmdb_id": 1760638,
+      "tmdb_type": "movie",
+      "tmdb_title": "You Can't Leave",
+      "tmdb_year": "2026",
+      "poster": "/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "backdrop": "/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "overview": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late.",
+      "rating": 7.5,
+      "genre_ids": [
+        27,
+        9648,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1760638": {
+    "backdrop_path": "/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=rHcdXSC8jr8"
+  },
+  "gino|": [
+    "ok",
+    {
+      "tmdb_id": 271261,
+      "tmdb_type": "movie",
+      "tmdb_title": "Gino",
+      "tmdb_year": "1994",
+      "poster": "/5ZD0wCFLHImeCdcGZ3Mr0duOF0L.jpg",
+      "backdrop": null,
+      "overview": "Gino Pallazetti is in love with Lucia Petri and his career as a stand up comedian is about to take off.",
+      "rating": 7.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  ],
+  "unholy night|2026": [
+    "ok",
+    {
+      "tmdb_id": 1629109,
+      "tmdb_type": "movie",
+      "tmdb_title": "Unholy Night",
+      "tmdb_year": "2026",
+      "poster": "/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+      "backdrop": "/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+      "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+      "rating": 6.7,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1629109": {
+    "backdrop_path": "/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "trailer": "https://www.youtube.com/watch?v=NK6jh04qNyY"
+  },
+  "winifred|": [
+    "review",
+    {
+      "tmdb_id": 826933,
+      "tmdb_type": "movie",
+      "tmdb_title": "Winifred Meeks",
+      "tmdb_year": "2021",
+      "poster": "/q6C6jQ0DGI6SUjX7EpZcN4uslvQ.jpg",
+      "backdrop": "/cgTWb7dJqrnAzAqPh9IlcnNyDlb.jpg",
+      "overview": "Successful writer Anna James rents a remote farmhouse in England to begin work on the latest of a series of teen crime novels. But soon her idyll becomes unsettled by the presence of an unquiet spirit - former lady of the house, Winifred Meeks. As Anna delves into her writing, she also determines to uncover the history of the property and with that, unwittingly move closer to a disturbing confrontation with the tragic figure that continues to hold sway within the walls of Seaview House.",
+      "rating": 4.7,
+      "genre_ids": [
+        27
+      ],
+      "score": 0.73
+    }
+  ],
+  "the curse (2023 2024)|": [
+    "none",
+    null
+  ],
+  "whitney asher siegel|": [
+    "none",
+    null
+  ],
+  "johnny english|": [
+    "ok",
+    {
+      "tmdb_id": 9486,
+      "tmdb_type": "movie",
+      "tmdb_title": "Johnny English",
+      "tmdb_year": "2003",
+      "poster": "/mmzW88tnkB2MnOV3Un2F9IUxSnZ.jpg",
+      "backdrop": "/tGcIy7gA8jwYpi5W2UB1Rxrk2i6.jpg",
+      "overview": "A lowly pencil pusher working for MI7, Johnny English is suddenly promoted to super spy after Agent One is assassinated and every other agent is blown up at his funeral. When a billionaire entrepreneur sponsors the exhibition of the Crown Jewels—and the valuable gems disappear on the opening night and on English's watch—the newly-designated agent must jump into action to find the thief and recover the missing gems.",
+      "rating": 6.306,
+      "genre_ids": [
+        12,
+        28,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "johnny english movie collection (2003 2018)|": [
+    "none",
+    null
+  ],
+  "imdb 6.2 6.3 10|": [
+    "none",
+    null
+  ],
+  "action, adventure, comedy|": [
+    "none",
+    null
+  ]
 }

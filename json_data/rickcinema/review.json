@@ -16474,5 +16474,25 @@
       ],
       "score": 0.7
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13200",
+    "raw_title": "'Winter Spring Summer or Fall'",
+    "query": "'Winter Spring Summer or Fall'",
+    "tmdb": {
+      "tmdb_id": 1059073,
+      "tmdb_type": "movie",
+      "tmdb_title": "Winter Spring Summer or Fall",
+      "tmdb_year": "2024",
+      "poster": "/mEPi5ISa5RmzpzeDfwkhX0CcNsf.jpg",
+      "backdrop": "/6GGsUgmef5MIfJnnp2fGvkFWRg6.jpg",
+      "overview": "Remi and Barnes, two very different teenagers, meet by chance in the winter of their senior year, then spend four  days together over the course of a year that will change their lives forever.",
+      "rating": 7.3,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
