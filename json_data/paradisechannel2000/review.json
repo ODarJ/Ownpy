@@ -13803,5 +13803,48 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/paradisechannel2000/11082",
+    "raw_title": "📣မှန်ကန်မြန်ဆန်သော ဝန်ဆောင်မှုနဲ့အတူ ယုံကြည်စိတ်ချစွာ ဆော့ကစားလို့ရတဲ့",
+    "query": "hours",
+    "tmdb": {
+      "tmdb_id": 3719,
+      "tmdb_type": "tv",
+      "tmdb_title": "48 Hours",
+      "tmdb_year": "1988",
+      "poster": "/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
+      "backdrop": "/dsf201EcCENveE99OHK6vwYgekn.jpg",
+      "overview": "This newsmagazine series investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening — and resolution — of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart.",
+      "rating": 7.0,
+      "genre_ids": [
+        10763,
+        80,
+        99
+      ],
+      "score": 0.77
+    }
+  },
+  {
+    "post_link": "https://t.me/paradisechannel2000/11083",
+    "raw_title": "အီဘင်နီဇာ [ ၂၀၂၆ ] ရုံတင်ကားကြီး",
+    "query": "A Christmas Carol",
+    "tmdb": {
+      "tmdb_id": 17979,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Christmas Carol",
+      "tmdb_year": "2009",
+      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
+      "backdrop": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+      "rating": 6.914,
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
