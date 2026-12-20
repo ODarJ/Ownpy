@@ -13884,5 +13884,27 @@
       ],
       "score": 0.77
     }
+  },
+  {
+    "post_link": "https://t.me/paradisechannel2000/11100",
+    "raw_title": "အီဘင်နီဇာ [ ၂၀၂၆ ] ရုံတင်ကားကြီး",
+    "query": "A Christmas Carol",
+    "tmdb": {
+      "tmdb_id": 17979,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Christmas Carol",
+      "tmdb_year": "2009",
+      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
+      "backdrop": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+      "rating": 6.914,
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

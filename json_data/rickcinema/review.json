@@ -16536,5 +16536,27 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13215",
+    "raw_title": "🎞 Memoirs of A Hunter Girl (2012)",
+    "query": "Memoirs of A Hunter Girl",
+    "tmdb": {
+      "tmdb_id": 204755,
+      "tmdb_type": "movie",
+      "tmdb_title": "Fusé: Memoirs of a Huntress",
+      "tmdb_year": "2012",
+      "poster": "/juZoY7FRaSqYmuGy1rFnhp55mtW.jpg",
+      "backdrop": "/8fuztL0ofp8QHrz60cznyfrAj3I.jpg",
+      "overview": "Hamaji, a young huntress from the mountains, stumbles into the middle of a shogun’s vendetta against a group of human-dog hybrids, the Fusé. Rumors of Fusé murdering innocent people in the bustling city of Edo have sparked a bounty for their heads. Along with her brother, Hamaji joins the hunt for this dangerous quarry, but after accidentally befriending one of them, Hamaji is torn between two worlds: her life as a self-reliant huntress, and the young woman her new friend has helped her to uncover.",
+      "rating": 6.7,
+      "genre_ids": [
+        16,
+        28,
+        18,
+        36
+      ],
+      "score": 0.72
+    }
   }
 ]

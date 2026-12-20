@@ -8775,5 +8775,64 @@
       ],
       "score": 0.82
     }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11072",
+    "raw_title": "Sword & Silence Ep-12",
+    "query": "SwordSilence",
+    "tmdb": {
+      "tmdb_id": 301354,
+      "tmdb_type": "tv",
+      "tmdb_title": "Sword & Silence",
+      "tmdb_year": "2026",
+      "poster": "/jlHH1OGMrupWfVSeiGkxPabmSYN.jpg",
+      "backdrop": "/ohxUMg44IaMTtdaSmPn1M1QW3Js.jpg",
+      "overview": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+      "rating": 7.5,
+      "genre_ids": [
+        10759,
+        10768
+      ],
+      "score": 0.96
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11073",
+    "raw_title": "အာဆင်နယ် 🔠🔡 မန်ယူ",
+    "query": "(11:00 PM)",
+    "tmdb": {
+      "tmdb_id": 1534284,
+      "tmdb_type": "movie",
+      "tmdb_title": "11:00pm",
+      "tmdb_year": "2025",
+      "poster": "/pvy8zBS5AJdQYPGendtZ3tYVj5r.jpg",
+      "backdrop": null,
+      "overview": "What would you do if you found a note you didn't make?",
+      "rating": 0.0,
+      "genre_ids": [
+        53,
+        27
+      ],
+      "score": 0.92
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11075",
+    "raw_title": "Gift Ep-6",
+    "query": "Gift",
+    "tmdb": {
+      "tmdb_id": 314647,
+      "tmdb_type": "tv",
+      "tmdb_title": "GIFT",
+      "tmdb_year": "2026",
+      "poster": "/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg",
+      "backdrop": "/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "overview": "A reclusive genius astrophysicist takes on the challenge of transforming a struggling wheelchair rugby team into Japan’s champions, discovering teamwork, resilience, and purpose along the way.",
+      "rating": 8.2,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
