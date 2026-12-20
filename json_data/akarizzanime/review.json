@@ -1,0 +1,87 @@
+[
+  {
+    "post_link": "https://t.me/akarizzanime/31",
+    "raw_title": "📺 The Devil Is a Part-Timer!",
+    "query": "The Devil Is a Part-Timer!",
+    "tmdb": {
+      "tmdb_id": 45997,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Devil Is a Part-Timer!",
+      "tmdb_year": "2013",
+      "poster": "/55jYHFT8iJuASF8Mzg0V8Dh3N3M.jpg",
+      "backdrop": "/lQoR4D4TJRx4Rm87Jr0e8eQD8RB.jpg",
+      "overview": "Foiled by a hero when he’s inches away from conquering the world, the devil finds himself in modern-day Tokyo. With no real-world skills to speak of, the devil is forced to make ends meet flipping burgers at a fast food joint! To stall any further plans of world domination, the hero tracks the devil’s trail and takes on the lowly tasks of a telemarketer.",
+      "rating": 7.367,
+      "genre_ids": [
+        16,
+        35,
+        10759,
+        10765
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/akarizzanime/3",
+    "raw_title": "📺 Shangri-La Frontier",
+    "query": "Shangri-La Frontier",
+    "tmdb": {
+      "tmdb_id": 205050,
+      "tmdb_type": "tv",
+      "tmdb_title": "Shangri-La Frontier",
+      "tmdb_year": "2023",
+      "poster": "/aCGdpgNkgz66R1winFkTFsMAhlC.jpg",
+      "backdrop": "/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
+      "overview": "Rakuro Hizutome only cares about one thing: beating crappy VR games. He devotes his entire life to these buggy games and could clear them all in his sleep. One day, he decides to challenge himself and play a popular god-tier game called Shangri-La Frontier. But he quickly learns just how difficult it is. Will his expert skills be enough to uncover its hidden secrets?",
+      "rating": 0.0,
+      "genre_ids": [
+        10765,
+        10759,
+        35,
+        16
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/akarizzanime/12",
+    "raw_title": "📺 DARLING in the FRANXX (2018) LimitedSeries",
+    "query": "Zero Two",
+    "tmdb": {
+      "tmdb_id": 26121,
+      "tmdb_type": "movie",
+      "tmdb_title": "Moon Zero Two",
+      "tmdb_year": "1969",
+      "poster": "/1IIIKlNZXj9vVBrQXZeWttzFoNm.jpg",
+      "backdrop": "/gBcz5u6LxdBtGoG55RHmmzBLRRc.jpg",
+      "overview": "On the Moon in the year 2021, a former-astronaut-turned-salvager helps a millionaire space industrialist capture a 6000-ton sapphire asteroid, while also assisting a woman in finding her missing miner/prospector brother",
+      "rating": 4.8,
+      "genre_ids": [
+        878
+      ],
+      "score": 0.76
+    }
+  },
+  {
+    "post_link": "https://t.me/akarizzanime/15",
+    "raw_title": "📺 The Promised Neverland",
+    "query": "The Promised Neverland",
+    "tmdb": {
+      "tmdb_id": 83097,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Promised Neverland",
+      "tmdb_year": "2019",
+      "poster": "/oBgRCpAbtMpk1v8wfdsIph7lPQE.jpg",
+      "backdrop": "/u7Q2C10SQlhPoKm7ersFL5f991q.jpg",
+      "overview": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing.",
+      "rating": 8.3,
+      "genre_ids": [
+        16,
+        18,
+        9648,
+        10765
+      ],
+      "score": 1.0
+    }
+  }
+]
