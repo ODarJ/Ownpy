@@ -2982,5 +2982,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie07/1115",
+    "raw_title": "Cri043",
+    "query": "The Godfather 2",
+    "tmdb": {
+      "tmdb_id": 240,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Godfather Part II",
+      "tmdb_year": "1974",
+      "poster": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+      "backdrop": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+      "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+      "rating": 8.575,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "score": 0.78
+    }
+  },
+  {
+    "post_link": "https://t.me/soramovie07/1117",
+    "raw_title": "အက်ရှင် ဇာတ်ကားများ",
+    "query": "Drama",
+    "tmdb": {
+      "tmdb_id": 1325734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Drama",
+      "tmdb_year": "2026",
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "rating": 6.903,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "score": 0.71
+    }
   }
 ]

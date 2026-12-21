@@ -3124,5 +3124,45 @@
       ],
       "score": 0.71
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie02/1247",
+    "raw_title": "အက်ရှင် ဇာတ်ကားများ",
+    "query": "Drama",
+    "tmdb": {
+      "tmdb_id": 1325734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Drama",
+      "tmdb_year": "2026",
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "rating": 6.903,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "score": 0.71
+    }
+  },
+  {
+    "post_link": "https://t.me/soramovie02/1248",
+    "raw_title": "📌အွန်လိုင်ဂိမ်ဝါသနာပါတဲ့ လူကြိးမင်တို့အတွက် ငွေကြေးပိုင်ယုံကြည်စိတ်ချရပြိ ငွေကြေးခိုင်မာမှုရှိတဲ့ညိမတိုရဲ့ဂိမ်းဆိုက်ကြိးနဲ့မိတ်ဆတ်ပေပါရစေရှင့် 😀",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

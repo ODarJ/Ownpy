@@ -11330,5 +11330,44 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9762",
+    "raw_title": "🥹😞😙😎😅☺️😆🙃🤓🙂🤩🙂",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9768",
+    "raw_title": "A-n-y-M-a-r-t (2026)",
+    "query": "AnyMart",
+    "tmdb": {
+      "tmdb_id": 1616908,
+      "tmdb_type": "movie",
+      "tmdb_title": "AnyMart",
+      "tmdb_year": "2026",
+      "poster": "/9qt3Vkm8a2q6CmEWAx5tz6gXDn2.jpg",
+      "backdrop": "/lv9A4JuBWQWTAWc1Pdd3O1PMlWh.jpg",
+      "overview": "A supermarket as both a microcosm of Japanese society and the setting for a socially critical horror film. Expressionless faces and a supervisor who demands zombie-like friendliness. Only the young Sakai doesn’t stop hoping.",
+      "rating": 6.571,
+      "genre_ids": [
+        27,
+        35
+      ],
+      "score": 1.0
+    }
   }
 ]
