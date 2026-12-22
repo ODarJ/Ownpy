@@ -9726,5 +9726,26 @@
       ],
       "score": 0.71
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie1/9143",
+    "raw_title": "အက်ရှင် ဇာတ်ကားများ",
+    "query": "Drama",
+    "tmdb": {
+      "tmdb_id": 1325734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Drama",
+      "tmdb_year": "2026",
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "rating": 6.903,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "score": 0.71
+    }
   }
 ]

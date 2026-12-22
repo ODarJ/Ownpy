@@ -4844,5 +4844,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4568",
+    "raw_title": "The Lord of the Rings: The Rings of Power (Season 3) ထွက်ပါပြီ",
+    "query": "The Lord of the Rings: The Rings of Power (Season 3)",
+    "tmdb": {
+      "tmdb_id": 84773,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Lord of the Rings: The Rings of Power",
+      "tmdb_year": "2022",
+      "poster": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "rating": 7.224,
+      "genre_ids": [
+        10759,
+        10765
+      ],
+      "score": 0.9
+    }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4569",
+    "raw_title": "➡️လူကြားထဲမှာ ယီးခိုးစုပ်တယ်",
+    "query": "VIP",
+    "tmdb": {
+      "tmdb_id": 4397,
+      "tmdb_type": "tv",
+      "tmdb_title": "V.I.P.",
+      "tmdb_year": "1998",
+      "poster": "/2pHBPVGn2DpYEAHBdT62nc0untt.jpg",
+      "backdrop": "/axanatjrKAXS34wMOBtwYjXTbAb.jpg",
+      "overview": "While attending a Hollywood premiere with a famous action star, a crazed fan pulls a gun—but her movie hunk turns into a coward, and it's Vallery who becomes the hero. Suddenly, she's thrown into a world of action and danger as owner of a Hollywood protection agency, Vallery Irons Protection (V.I.P.), taking risks to protect others at a price few are willing to pay.",
+      "rating": 5.31,
+      "genre_ids": [
+        10759,
+        35,
+        80
+      ],
+      "score": 1.0
+    }
   }
 ]

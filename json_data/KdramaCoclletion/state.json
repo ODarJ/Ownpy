@@ -1,7 +1,4 @@
 {
-  "last_id": 0,
-  "pending": {
-    "top_id": 9300,
-    "before": 378
-  }
+  "last_id": 9300,
+  "pending": null
 }
