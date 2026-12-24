@@ -4885,5 +4885,41 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4576",
+    "raw_title": "9-1-1 Original Series 👑👑👑",
+    "query": "Member",
+    "tmdb": {
+      "tmdb_id": 122814,
+      "tmdb_type": "movie",
+      "tmdb_title": "Member",
+      "tmdb_year": "2001",
+      "poster": "/eZn6QTvQiefCBsQHdlAxK7XL5Fe.jpg",
+      "backdrop": null,
+      "overview": "In a kaleidoscopic road tour through nocturnal Los Angeles, a young man plans the perfect insurance-scam car crash.",
+      "rating": 6.7,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4577",
+    "raw_title": "🔤🔤🔤🔤🔤",
+    "query": "Cha Cha",
+    "tmdb": {
+      "tmdb_id": 2452,
+      "tmdb_type": "tv",
+      "tmdb_title": "Cha Cha Cha",
+      "tmdb_year": "1993",
+      "poster": "/dIo7EfD9VX87jh5BwOBjhoGgDk7.jpg",
+      "backdrop": null,
+      "overview": "Cha Cha Cha was an Argentine sketch comedy television program aired in the 1990s on América TV, starring Alfredo Casero, Fabio Alberti, Diego Capusotto, and others. It was characterized by absurd humour, sometimes bordering on the surreal. In 2012 it was announced by Casero that the show will return as a motion picture.",
+      "rating": 4.7,
+      "genre_ids": [
+        35
+      ],
+      "score": 0.78
+    }
   }
 ]

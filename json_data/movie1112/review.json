@@ -11627,5 +11627,27 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/9848",
+    "raw_title": "G-o-d S-k-i-n (2026)",
+    "query": "Mirage",
+    "tmdb": {
+      "tmdb_id": 529216,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mirage",
+      "tmdb_year": "2018",
+      "poster": "/hmhYM1CNBhpWTYjUEZ4leQDmIYw.jpg",
+      "backdrop": "/jOGRt1JEzfgmXbC88vGv4DwDppj.jpg",
+      "overview": "During a mysterious thunderstorm, Vera, a young mother, manages to save a life in danger, but her good deed causes a disturbing chain of unexpected consequences.",
+      "rating": 7.5,
+      "genre_ids": [
+        53,
+        18,
+        9648,
+        14
+      ],
+      "score": 1.0
+    }
   }
 ]

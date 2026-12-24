@@ -8948,5 +8948,45 @@
       ],
       "score": 0.97
     }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11100",
+    "raw_title": "Family Register Ep-107",
+    "query": "FamilyRegister",
+    "tmdb": {
+      "tmdb_id": 320406,
+      "tmdb_type": "tv",
+      "tmdb_title": "Family Register",
+      "tmdb_year": "2026",
+      "poster": "/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
+      "backdrop": "/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
+      "overview": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+      "rating": 10.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11102",
+    "raw_title": "Mission Mompossible Ep-62",
+    "query": "MissionMompossible",
+    "tmdb": {
+      "tmdb_id": 329190,
+      "tmdb_type": "tv",
+      "tmdb_title": "Mission: Mompossible",
+      "tmdb_year": "2026",
+      "poster": "/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
+      "backdrop": "/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
+      "overview": "Two women from seemingly-opposite backgrounds both navigate the difficulties of mothering adult children.",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
   }
 ]

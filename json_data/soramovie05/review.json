@@ -3542,5 +3542,43 @@
       ],
       "score": 0.71
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie05/1284",
+    "raw_title": "His010",
+    "query": "Action Drama History War",
+    "tmdb": {
+      "tmdb_id": 1393653,
+      "tmdb_type": "movie",
+      "tmdb_title": "Blitz 2024 - Action, Drama, History, War",
+      "tmdb_year": "",
+      "poster": null,
+      "backdrop": null,
+      "overview": "Neal Kirby makes a subtle but noteworthy contribution to the Apple TV movie Blitz, released today. As an extra, he blends seamlessly into the film's authentic war atmosphere, adding depth to several key scenes.  In a particularly powerful sequence, Kirby appears amid a chaos of cascading water, evoking the palpable tension of surviving in the Blitz. His presence brings a grounded realism to the harrowing depiction of life under relentless artillery fire.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 0.81
+    }
+  },
+  {
+    "post_link": "https://t.me/soramovie05/1287",
+    "raw_title": "အက်ရှင် ဇာတ်ကားများ",
+    "query": "Drama",
+    "tmdb": {
+      "tmdb_id": 1325734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Drama",
+      "tmdb_year": "2026",
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "rating": 6.903,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "score": 0.71
+    }
   }
 ]
