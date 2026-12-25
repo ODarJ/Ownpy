@@ -57332,5 +57332,26 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/35824",
+    "raw_title": "🤩 Happy Merry Christmas 🤩",
+    "query": "Happy Merry Christmas",
+    "tmdb": {
+      "tmdb_id": 275166,
+      "tmdb_type": "tv",
+      "tmdb_title": "Happy Christmas",
+      "tmdb_year": "2014",
+      "poster": "/eqHHz9rRlNGgpcIja9NMoE6ot65.jpg",
+      "backdrop": "/yzU9s1L8U6leBgeuJoiATPsO6Hg.jpg",
+      "overview": "What do you do when you lose everything and have to start all over again? Ten-year-old Lucas, the middle child of a wealthy family, lives in an expensive neighborhood in a large house, equipped with every luxury. Everything changes completely when Lucas, while searching for his Sinterklaas surprise, finds a large box of unpaid bills. Father Maarten turns out to have enormous financial problems and the family loses everything. The family is evicted and, with the help of their cleaner Nina, finds shelter in an old office building among other new poor people. While father (Jeroen Spitzenberger) and mother (Hadewych Minis) have a hard time with themselves and each other, and big brother Thomas (15) and sister Emma (7) have a terrible time getting used to the new situation, Lucas tries to make the best of it with the highest goal: a Merry Christmas for the whole family.",
+      "rating": 9.5,
+      "genre_ids": [
+        10762,
+        18,
+        10751
+      ],
+      "score": 0.83
+    }
   }
 ]

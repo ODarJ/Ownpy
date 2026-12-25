@@ -4921,5 +4921,45 @@
       ],
       "score": 0.78
     }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4579",
+    "raw_title": "Prison Break HD (မြန်မာစာတန်းထိုး)",
+    "query": "Prison Break",
+    "tmdb": {
+      "tmdb_id": 2288,
+      "tmdb_type": "tv",
+      "tmdb_title": "Prison Break",
+      "tmdb_year": "2005",
+      "poster": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
+      "backdrop": "/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
+      "overview": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
+      "rating": 8.1,
+      "genre_ids": [
+        10759,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4582",
+    "raw_title": "ကျောင်းသူအသန့်လေး",
+    "query": "Admin",
+    "tmdb": {
+      "tmdb_id": 1719947,
+      "tmdb_type": "movie",
+      "tmdb_title": "Admin",
+      "tmdb_year": "2026",
+      "poster": "/hi5MJ4WF45w31Gr9I8Kub61cfiW.jpg",
+      "backdrop": "/d4xQxXEig7x4hdfeVX6mg68Saio.jpg",
+      "overview": "The relationship between a female casting director and her assistant unravels after a powerful auteur crosses a line during a meeting.",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

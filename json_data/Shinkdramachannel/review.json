@@ -8988,5 +8988,64 @@
       ],
       "score": 0.97
     }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11112",
+    "raw_title": "Family Register Ep-108",
+    "query": "FamilyRegister",
+    "tmdb": {
+      "tmdb_id": 320406,
+      "tmdb_type": "tv",
+      "tmdb_title": "Family Register",
+      "tmdb_year": "2026",
+      "poster": "/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
+      "backdrop": "/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
+      "overview": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+      "rating": 10.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11114",
+    "raw_title": "Mission Mompossible Ep-63",
+    "query": "MissionMompossible",
+    "tmdb": {
+      "tmdb_id": 329190,
+      "tmdb_type": "tv",
+      "tmdb_title": "Mission: Mompossible",
+      "tmdb_year": "2026",
+      "poster": "/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
+      "backdrop": "/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
+      "overview": "Two women from seemingly-opposite backgrounds both navigate the difficulties of mothering adult children.",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11119",
+    "raw_title": "1007.On Your Ground (2026)",
+    "query": "OnYourGround",
+    "tmdb": {
+      "tmdb_id": 302986,
+      "tmdb_type": "tv",
+      "tmdb_title": "On Your Ground",
+      "tmdb_year": "2026",
+      "poster": "/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "backdrop": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+      "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.92
+    }
   }
 ]

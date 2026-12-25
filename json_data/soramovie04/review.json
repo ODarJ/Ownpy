@@ -3761,5 +3761,46 @@
       ],
       "score": 0.78
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie04/1276",
+    "raw_title": "🇹🇭💙🩵🩵🩵💙💙💙💙💙🇲🇲",
+    "query": "ID",
+    "tmdb": {
+      "tmdb_id": 71007,
+      "tmdb_type": "tv",
+      "tmdb_title": "ID-0",
+      "tmdb_year": "2017",
+      "poster": "/zUKVdmHb99Bhefuh80XXUsRbmCI.jpg",
+      "backdrop": "/qlZEqWKGdk3bpvv66hUJd0MWhUY.jpg",
+      "overview": "I-Machines are the general term for robots that operate in extreme environments. While Alliance Academy student Maya Mikuri is in the middle of operating an I-Machine, she gets involved in an incident with pirates, and ends up serving as a crew member on an excavation company's spaceship.",
+      "rating": 6.158,
+      "genre_ids": [
+        16,
+        10765
+      ],
+      "score": 0.8
+    }
+  },
+  {
+    "post_link": "https://t.me/soramovie04/1278",
+    "raw_title": "အက်ရှင် ဇာတ်ကားများ",
+    "query": "Drama",
+    "tmdb": {
+      "tmdb_id": 1325734,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Drama",
+      "tmdb_year": "2026",
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "rating": 6.903,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "score": 0.71
+    }
   }
 ]
