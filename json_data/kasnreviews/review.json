@@ -42790,5 +42790,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15047",
+    "raw_title": "Enemy at the gates",
+    "query": "Enemy at the gates",
+    "tmdb": {
+      "tmdb_id": 853,
+      "tmdb_type": "movie",
+      "tmdb_title": "Enemy at the Gates",
+      "tmdb_year": "2001",
+      "poster": "/cHRAbVdsCWFaQrswRsBP7Bn255W.jpg",
+      "backdrop": "/wSMaPDDwqfYbwg1GX9B5MaMnmxe.jpg",
+      "overview": "A Russian and a German sniper play a game of cat-and-mouse during the Battle of Stalingrad in WWII.",
+      "rating": 7.427,
+      "genre_ids": [
+        10752,
+        36
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15051",
+    "raw_title": "Veer-Zaara",
+    "query": "Veer-Zaara",
+    "tmdb": {
+      "tmdb_id": 4251,
+      "tmdb_type": "movie",
+      "tmdb_title": "Veer-Zaara",
+      "tmdb_year": "2004",
+      "poster": "/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
+      "backdrop": "/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
+      "overview": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound.",
+      "rating": 7.5,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
   }
 ]

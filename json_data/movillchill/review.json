@@ -17019,5 +17019,41 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movillchill/6934",
+    "raw_title": "🎰 ရှမ်း / စလော့ စိတ်ကြိက်ဝုန်းလို့ရပြီး",
+    "query": "24 hrs",
+    "tmdb": {
+      "tmdb_id": 473032,
+      "tmdb_type": "movie",
+      "tmdb_title": "24 Hrs",
+      "tmdb_year": "2010",
+      "poster": "/5JDNbhFP2lC5JfJU9juZKhPaJX.jpg",
+      "backdrop": null,
+      "overview": "An innocent man gets mistaken to be the killer of a mafia don's brother. The don orders the man dead in 24 hours.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/movillchill/6937",
+    "raw_title": "📌😀😀😍😍😀😀🌟🌟🎁",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
