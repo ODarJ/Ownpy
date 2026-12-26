@@ -16674,5 +16674,25 @@
       ],
       "score": 0.78
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13262",
+    "raw_title": "My Rival & Me  (2026)",
+    "query": "My Rival & Me",
+    "tmdb": {
+      "tmdb_id": 321231,
+      "tmdb_type": "tv",
+      "tmdb_title": "My Rival and Me",
+      "tmdb_year": "2026",
+      "poster": "/9aBVRpE1jIMIbn0eKQoClJh3sCW.jpg",
+      "backdrop": "/bYpPDEgcRC1qWI3i3BApU9HYIbx.jpg",
+      "overview": "A rising actor becomes obsessed with a fan site shipping him with his sworn rival, unaware the seemingly aloof star has already fallen for him.",
+      "rating": 8.25,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 0.85
+    }
   }
 ]

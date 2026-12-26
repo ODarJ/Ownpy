@@ -4961,5 +4961,44 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4586",
+    "raw_title": "Lucifer",
+    "query": "Lucifer",
+    "tmdb": {
+      "tmdb_id": 63174,
+      "tmdb_type": "tv",
+      "tmdb_title": "Lucifer",
+      "tmdb_year": "2016",
+      "poster": "/ekZobS8isE6mA53RAiGDG93hBxL.jpg",
+      "backdrop": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
+      "overview": "Bored and unhappy as the Lord of Hell, Lucifer Morningstar abandoned his throne and retired to Los Angeles, where he has teamed up with LAPD detective Chloe Decker to take down criminals. But the longer he's away from the underworld, the greater the threat that the worst of humanity could escape.",
+      "rating": 8.428,
+      "genre_ids": [
+        80,
+        10765
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/Thae_Movie1/4589",
+    "raw_title": "တစ်တော့ပေါ်မှာ လူပြောများနေတဲ့ ရွှေကြိုသရုပ်ဆောင် နွေးနွေးသူအောင်ရဲ့...",
+    "query": "Vd",
+    "tmdb": {
+      "tmdb_id": 474301,
+      "tmdb_type": "movie",
+      "tmdb_title": "VD",
+      "tmdb_year": "1972",
+      "poster": "/vZms7YVAL4pRD7fTaMUSLI3a1hm.jpg",
+      "backdrop": "/wivhDus1b9rOjfqYbusBpkiZipW.jpg",
+      "overview": "Cornelis van Doorn is the CEO of VD, a meat factory as well as a developer of contraceptives. Cornelis is the patriarch of the Van Doorn family: a decadent bunch of loose morals who only lust for money and power. When the man is thinking about retiring, he has to find the right heir to take over the family business.",
+      "rating": 5.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

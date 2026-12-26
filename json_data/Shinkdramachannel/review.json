@@ -9047,5 +9047,83 @@
       ],
       "score": 0.92
     }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11124",
+    "raw_title": "Family Register Ep-109",
+    "query": "FamilyRegister",
+    "tmdb": {
+      "tmdb_id": 320406,
+      "tmdb_type": "tv",
+      "tmdb_title": "Family Register",
+      "tmdb_year": "2026",
+      "poster": "/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
+      "backdrop": "/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
+      "overview": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+      "rating": 10.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11126",
+    "raw_title": "Mission Mompossible Ep-65",
+    "query": "MissionMompossible",
+    "tmdb": {
+      "tmdb_id": 329190,
+      "tmdb_type": "tv",
+      "tmdb_title": "Mission: Mompossible",
+      "tmdb_year": "2026",
+      "poster": "/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
+      "backdrop": "/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
+      "overview": "Two women from seemingly-opposite backgrounds both navigate the difficulties of mothering adult children.",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "score": 0.97
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11129",
+    "raw_title": "Gift Ep-7",
+    "query": "Gift",
+    "tmdb": {
+      "tmdb_id": 314647,
+      "tmdb_type": "tv",
+      "tmdb_title": "GIFT",
+      "tmdb_year": "2026",
+      "poster": "/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg",
+      "backdrop": "/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "overview": "A reclusive genius astrophysicist takes on the challenge of transforming a struggling wheelchair rugby team into Japan’s champions, discovering teamwork, resilience, and purpose along the way.",
+      "rating": 8.2,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/Shinkdramachannel/11131",
+    "raw_title": "On Your Ground Ep-2",
+    "query": "OnYourGround",
+    "tmdb": {
+      "tmdb_id": 302986,
+      "tmdb_type": "tv",
+      "tmdb_title": "On Your Ground",
+      "tmdb_year": "2026",
+      "poster": "/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "backdrop": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+      "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+      "rating": 0.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 0.92
+    }
   }
 ]
