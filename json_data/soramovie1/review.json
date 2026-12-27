@@ -9852,5 +9852,24 @@
       ],
       "score": 0.71
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie1/9184",
+    "raw_title": "Act074",
+    "query": "Action Adventure",
+    "tmdb": {
+      "tmdb_id": 275642,
+      "tmdb_type": "tv",
+      "tmdb_title": "Action Figure Adventure",
+      "tmdb_year": "2020",
+      "poster": "/4aszTAPWDOPFrxl7ak2FGxgP9GR.jpg",
+      "backdrop": null,
+      "overview": "Follow collector Jay Bartlett across North America as he hopes to build the ultimate action figure auction in the name of charity.",
+      "rating": 0.0,
+      "genre_ids": [
+        99
+      ],
+      "score": 0.82
+    }
   }
 ]

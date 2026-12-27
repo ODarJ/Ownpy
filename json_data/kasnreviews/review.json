@@ -42866,5 +42866,110 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15061",
+    "raw_title": "Saving Private Ryan",
+    "query": "Saving Private Ryan",
+    "tmdb": {
+      "tmdb_id": 857,
+      "tmdb_type": "movie",
+      "tmdb_title": "Saving Private Ryan",
+      "tmdb_year": "1998",
+      "poster": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+      "backdrop": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+      "overview": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
+      "rating": 8.236,
+      "genre_ids": [
+        10752,
+        18,
+        36
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15062",
+    "raw_title": "Black Hawk Down",
+    "query": "Black Hawk Down",
+    "tmdb": {
+      "tmdb_id": 855,
+      "tmdb_type": "movie",
+      "tmdb_title": "Black Hawk Down",
+      "tmdb_year": "2001",
+      "poster": "/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
+      "backdrop": "/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
+      "overview": "When U.S. Rangers and an elite Delta Force team attempt to kidnap two underlings of a Somali warlord, their Black Hawk helicopters are shot down, and the Americans suffer heavy casualties, facing intense fighting from the militia on the ground.",
+      "rating": 7.407,
+      "genre_ids": [
+        28,
+        10752,
+        36
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15066",
+    "raw_title": "Hacksaw Ridge",
+    "query": "Hacksaw Ridge",
+    "tmdb": {
+      "tmdb_id": 324786,
+      "tmdb_type": "movie",
+      "tmdb_title": "Hacksaw Ridge",
+      "tmdb_year": "2016",
+      "poster": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "backdrop": "/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+      "overview": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+      "rating": 8.193,
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15070",
+    "raw_title": "Insomnia",
+    "query": "Insomnia",
+    "tmdb": {
+      "tmdb_id": 320,
+      "tmdb_type": "movie",
+      "tmdb_title": "Insomnia",
+      "tmdb_year": "2002",
+      "poster": "/riVXh3EimGO0y5dgQxEWPRy5Itg.jpg",
+      "backdrop": "/jU8MC5uSgBkZXyZYGtZgMsMsfeN.jpg",
+      "overview": "Two Los Angeles homicide detectives are dispatched to a northern town where the sun doesn't set to investigate the methodical murder of a local teen.",
+      "rating": 6.959,
+      "genre_ids": [
+        53,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15073",
+    "raw_title": "Oppenheimer",
+    "query": "Oppenheimer",
+    "tmdb": {
+      "tmdb_id": 872585,
+      "tmdb_type": "movie",
+      "tmdb_title": "Oppenheimer",
+      "tmdb_year": "2023",
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "rating": 8.023,
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "score": 1.0
+    }
   }
 ]

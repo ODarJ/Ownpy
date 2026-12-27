@@ -16694,5 +16694,51 @@
       ],
       "score": 0.85
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13267",
+    "raw_title": "​\"ဘဝဆိုတာ ဘာလဲ... လူသားတွေ ဘာကြောင့် အို၊ နာ၊ သေ ခြင်းတွေနဲ့ ရင်ဆိုင်ပြီး ဒုက္ခရောက်နေကြရတာလဲ?\" 🪷✨",
+    "query": "Osamu Tezuka’s Buddha: The Great Departure",
+    "tmdb": {
+      "tmdb_id": 115969,
+      "tmdb_type": "movie",
+      "tmdb_title": "Buddha: The Great Departure",
+      "tmdb_year": "2011",
+      "poster": "/2hPrb9XuZSwmY6MVtWjUvczPQtG.jpg",
+      "backdrop": "/bHtZJiGIHozTz9EgBswDFMJ70ly.jpg",
+      "overview": "Prince Siddhartha is heir to the Shakya kingdom, which is constantly at war with the more powerful Kosala kingdom. His father tries to raise as him as a warrior leader and to shield him from the miseries of the world. Meeting the young outcast girl Migaila, Siddhartha experiences love for the first time but also witnesses the suffering that afflicts humankind. Meanwhile, in Kosala, Chapra rises through the military, despite his lowly origins, to become a hero and general of the army. A final showdown between the two kingdoms forces Siddhartha to re-evaluate the path he is following.",
+      "rating": 7.435,
+      "genre_ids": [
+        12,
+        16,
+        18,
+        36
+      ],
+      "score": 0.79
+    }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13269",
+    "raw_title": "​🧠 Yumi's Cells - Season 1",
+    "query": "(The Beginning: ?)",
+    "tmdb": {
+      "tmdb_id": 77529,
+      "tmdb_type": "tv",
+      "tmdb_title": "B: The Beginning",
+      "tmdb_year": "2018",
+      "poster": "/icgDgsRLKZR7IkYEjUjY0xRSzoK.jpg",
+      "backdrop": "/sVepiHYpQRnNvOpyWUIBy7n6azy.jpg",
+      "overview": "Genius investigator Keith Flick rejoins the royal police force just as serial killer \"B\" emerges. Mysterious youth Koku may be an ally, or a target.",
+      "rating": 7.589,
+      "genre_ids": [
+        10759,
+        16,
+        18,
+        80,
+        9648,
+        10765
+      ],
+      "score": 0.93
+    }
   }
 ]
