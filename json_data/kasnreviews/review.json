@@ -42971,5 +42971,65 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15076",
+    "raw_title": "Memento",
+    "query": "Memento",
+    "tmdb": {
+      "tmdb_id": 77,
+      "tmdb_type": "movie",
+      "tmdb_title": "Memento",
+      "tmdb_year": "2000",
+      "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+      "backdrop": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+      "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+      "rating": 8.175,
+      "genre_ids": [
+        9648,
+        53
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15077",
+    "raw_title": "The Prestige",
+    "query": "The Prestige",
+    "tmdb": {
+      "tmdb_id": 1124,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Prestige",
+      "tmdb_year": "2006",
+      "poster": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+      "backdrop": "/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+      "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+      "rating": 8.2,
+      "genre_ids": [
+        18,
+        9648,
+        878
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15078",
+    "raw_title": "18+မို့အမြင်မသင့်တော်ရင်ကျော်သွားပေးကြပါ🙏",
+    "query": "viva max",
+    "tmdb": {
+      "tmdb_id": 66485,
+      "tmdb_type": "movie",
+      "tmdb_title": "Viva Max!",
+      "tmdb_year": "1969",
+      "poster": "/9FRqnAuDNKmMtESwv98RaGMLgsE.jpg",
+      "backdrop": "/8DpmFCxyNckvLtnXe3AMMGX5jao.jpg",
+      "overview": "In order to prove his greatness to his unimpressed girlfriend, Mexican general Max takes a group of men across the border and recaptures the Alamo - international hijinks ensue!",
+      "rating": 5.4,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
   }
 ]
