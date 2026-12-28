@@ -12736,5 +12736,64 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/channelA2004/8850",
+    "raw_title": "🥹😞😙😎😅☺️😆🙃🤓🙂🤩🙂",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/channelA2004/8856",
+    "raw_title": "အပျင်းပြေဆော့ချင်တယ်ဆို ယုံကြည်ရတဲ့ ⭐⭐",
+    "query": "Cashback",
+    "tmdb": {
+      "tmdb_id": 12225,
+      "tmdb_type": "movie",
+      "tmdb_title": "Cashback",
+      "tmdb_year": "2007",
+      "poster": "/iXJKrcjHXrL148OfmovdGPBvnSw.jpg",
+      "backdrop": "/3g8KRLnSoyG2vV7HctDPBsEqbFb.jpg",
+      "overview": "After a painful breakup, Ben develops insomnia. To kill time, he starts working the late night shift at the local supermarket, where his artistic imagination runs wild.",
+      "rating": 6.952,
+      "genre_ids": [
+        18,
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/channelA2004/8857",
+    "raw_title": "As Go..od as De..ad 2 (2026)",
+    "query": "DEA",
+    "tmdb": {
+      "tmdb_id": 19248,
+      "tmdb_type": "tv",
+      "tmdb_title": "DEA",
+      "tmdb_year": "1990",
+      "poster": null,
+      "backdrop": null,
+      "overview": "D.E.A. is a short-lived television program which was aired by Fox Broadcasting Company as part of its 1990-91 lineup.\n\nD.E.A. was based on true stories of the Drug Enforcement Administration. Shot in cinéma vérité style, the program combined recreated scenes using actors with actual surveillance footage and film of actual newscasts covering the stories depicted.\n\nFox apparently had considerable confidence in this concept. When the initial version garnered low ratings and was put on hiatus, before its return the program was retooled into DEA—Special Task Force, which placed more emphasis on the agents' personal lives and showed less graphic violence. The revamped show premiered in April 1991, but also failed to achieve significant ratings and the program was canceled for good in June 1991.",
+      "rating": 6.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
