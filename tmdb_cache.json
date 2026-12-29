@@ -477153,5 +477153,984 @@
   "hanna erik heller|": [
     "none",
     null
-  ]
+  ],
+  "kang dae-man noh tae-soo|": [
+    "none",
+    null
+  ],
+  "yeochi|": [
+    "none",
+    null
+  ],
+  "b-a-c-h-e-l-o-r p-a-r-t-y d'-e-u-x|2026": [
+    "none",
+    null
+  ],
+  "amal neerad|": [
+    "none",
+    null
+  ],
+  "kunchacko boban tovino thomas soubin shahir naslen sreenath bhasi|": [
+    "none",
+    null
+  ],
+  "sharafudheen action, crime, comedy|": [
+    "none",
+    null
+  ],
+  "m9 shan koe mee|": [
+    "none",
+    null
+  ],
+  "dragon (20 25)|": [
+    "none",
+    null
+  ],
+  "100 triple-s|": [
+    "none",
+    null
+  ],
+  "mission: cross ( 20 24 )|": [
+    "none",
+    null
+  ],
+  "imdb rating 6.1 10, rotten 81|": [
+    "none",
+    null
+  ],
+  "allegants|2016": [
+    "none",
+    null
+  ],
+  "chicago|": [
+    "ok",
+    {
+      "tmdb_id": 1574,
+      "tmdb_type": "movie",
+      "tmdb_title": "Chicago",
+      "tmdb_year": "2002",
+      "poster": "/3ED8cWCXY9zkx77Sd0N5qMbsdDP.jpg",
+      "backdrop": "/urzdsMoUGkyu033YV3IP1i8dl5k.jpg",
+      "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago.",
+      "rating": 7.137,
+      "genre_ids": [
+        35,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "abnegation amity candor erudite dauntless divergent|": [
+    "none",
+    null
+  ],
+  "bahubali|2015": [
+    "none",
+    null
+  ],
+  "acto85|": [
+    "none",
+    null
+  ],
+  "the hobbit an unexpected journey|2012": [
+    "ok",
+    {
+      "tmdb_id": 49051,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Hobbit: An Unexpected Journey",
+      "tmdb_year": "2012",
+      "poster": "/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+      "backdrop": "/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+      "overview": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
+      "rating": 7.392,
+      "genre_ids": [
+        12,
+        14,
+        28
+      ],
+      "score": 1.0
+    }
+  ],
+  "medical top team|2013": [
+    "ok",
+    {
+      "tmdb_id": 62614,
+      "tmdb_type": "tv",
+      "tmdb_title": "Medical Top Team",
+      "tmdb_year": "2013",
+      "poster": "/r8S5PPexZgRLdIjysFCgTHj8TLI.jpg",
+      "backdrop": "/lNViBSJ253rcdwUW9WljPHlxtIq.jpg",
+      "overview": "The medical drama focuses on the lives of doctors and nurses who are members of an elite medical team from the fictional Gwang Hae University Hospital.",
+      "rating": 7.5,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:62614": {
+    "backdrop_path": "/lNViBSJ253rcdwUW9WljPHlxtIq.jpg",
+    "trailer": ""
+  },
+  "copyright channel join|": [
+    "none",
+    null
+  ],
+  "salut d'amour|2015": [
+    "ok",
+    {
+      "tmdb_id": 329253,
+      "tmdb_type": "movie",
+      "tmdb_title": "Salut d'Amour",
+      "tmdb_year": "2015",
+      "poster": "/zOaSxeHzzDym3Qsxwi3fF6myfT5.jpg",
+      "backdrop": "/iUgvTjYY8rjQ5omQmVmHrt7iWxj.jpg",
+      "overview": "Sung-chil works at the Jang-soo Store which is owned by Jang-soo. Sung-chil is stubborn and has a bad temper, but he changes after meeting Geum-nim. Geun-nim runs a flower shop and her daughter Min-jung does not like her meeting Sung-chil.",
+      "rating": 7.9,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:329253": {
+    "backdrop_path": "/iUgvTjYY8rjQ5omQmVmHrt7iWxj.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ZWVS8hRW7s4"
+  },
+  "2015 thriller|": [
+    "none",
+    null
+  ],
+  "park sung-woong , bae seong-woo go ah-sung|": [
+    "none",
+    null
+  ],
+  "got7 jinyoung hiarchery, 18 again|": [
+    "none",
+    null
+  ],
+  "roh jeong-eui mystery romance|": [
+    "none",
+    null
+  ],
+  "moving , light shop|": [
+    "none",
+    null
+  ],
+  "hello, love, again|2024": [
+    "ok",
+    {
+      "tmdb_id": 1292359,
+      "tmdb_type": "movie",
+      "tmdb_title": "Hello, Love, Again",
+      "tmdb_year": "2024",
+      "poster": "/7R940b9RNNKLDrAI1GmCjOd5ta.jpg",
+      "backdrop": "/7HD80No4QO71recMEgmkwuZWl99.jpg",
+      "overview": "Five years on from when Joy said goodbye to Ethan and Hong Kong to pursue her dreams in Canada. After fighting for their love to conquer the time, distance and a global shutdown that kept them apart, Joy and Ethan meet again in Canada but realize that they have also changed a lot, individually.",
+      "rating": 6.316,
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:1292359": {
+    "backdrop_path": "/7HD80No4QO71recMEgmkwuZWl99.jpg",
+    "trailer": "https://www.youtube.com/watch?v=uRBHJPic9zc"
+  },
+  "lee jung-jae ,choi min-sik ,hwang jung-min|": [
+    "none",
+    null
+  ],
+  "(prequel) the queen who crowns: fateful encounter at dano|2025": [
+    "none",
+    null
+  ],
+  "lee kyu hyung|": [
+    "none",
+    null
+  ],
+  "golden kamuy -the hunt of prisoners in hokkaido|2024": [
+    "ok",
+    {
+      "tmdb_id": 259882,
+      "tmdb_type": "tv",
+      "tmdb_title": "Golden Kamuy -The Hunt of Prisoners in Hokkaido-",
+      "tmdb_year": "2024",
+      "poster": "/xMQZTyo79DfSvepx3PbEfFlr51k.jpg",
+      "backdrop": "/25lGEIekLkbZ8ys4YNLlhBAYfF9.jpg",
+      "overview": "With two map pieces secured, Sugimoto ans Asirpa continue their hunt for the remaining 22 tattooed convicts whose bodies hold the key to hidden treasure.",
+      "rating": 7.8,
+      "genre_ids": [
+        10759,
+        35,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:259882": {
+    "backdrop_path": "/25lGEIekLkbZ8ys4YNLlhBAYfF9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=oaNPC5KDqvE"
+  },
+  "imdb....7.4|": [
+    "none",
+    null
+  ],
+  "talentless takano|2024": [
+    "ok",
+    {
+      "tmdb_id": 270654,
+      "tmdb_type": "tv",
+      "tmdb_title": "Talentless TAKANO",
+      "tmdb_year": "2024",
+      "poster": "/woWQDi47nVldcViSJoWWcqBX75e.jpg",
+      "backdrop": "/yFpeLNbp5V6fXPE2yL4fhCd6nTy.jpg",
+      "overview": "She looks super competent at work but has no idea what she's doing. He seems like a mess, but he's great at his job. Together — they make quite a team.",
+      "rating": 7.125,
+      "genre_ids": [
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:270654": {
+    "backdrop_path": "/yFpeLNbp5V6fXPE2yL4fhCd6nTy.jpg",
+    "trailer": ""
+  },
+  "anyway thirty|2025": [
+    "ok",
+    {
+      "tmdb_id": 282881,
+      "tmdb_type": "tv",
+      "tmdb_title": "Anyway Thirty",
+      "tmdb_year": "2025",
+      "poster": "/i2bdpMT2hUMmMcZ8oMbEFgkGfgY.jpg",
+      "backdrop": "/zrlECkhDRUlZfl5jguWz0dGeULw.jpg",
+      "overview": "As she approaches 30, stylist Seo Eun faces setbacks in work and love but embarks on a journey of growth through unexpected encounters.",
+      "rating": 0.0,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:282881": {
+    "backdrop_path": "/zrlECkhDRUlZfl5jguWz0dGeULw.jpg",
+    "trailer": ""
+  },
+  "my girlfriend's child|2024": [
+    "ok",
+    {
+      "tmdb_id": 255851,
+      "tmdb_type": "tv",
+      "tmdb_title": "My Girlfriend's Child",
+      "tmdb_year": "2024",
+      "poster": "/9AVaYqE6cfoa0vDnSFYAkNuVMvL.jpg",
+      "backdrop": "/VVfLrn63j5sfqmALcnoh6wh2ph.jpg",
+      "overview": "Sachi and her boyfriend Takara are a young couple who both attend different high schools. However, one night, Sachi gets the feeling something isn't right with her body, and later, after taking a test, she discovers she is pregnant. The two teenagers then have to face the harsh reality and question of whether they can give birth to and raise a child - a decision that will change their lives forever.",
+      "rating": 5.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:255851": {
+    "backdrop_path": "/VVfLrn63j5sfqmALcnoh6wh2ph.jpg",
+    "trailer": ""
+  },
+  "the joseon gunman|2014": [
+    "none",
+    null
+  ],
+  "yu oh-seong|": [
+    "none",
+    null
+  ],
+  "our youth|2024": [
+    "ok",
+    {
+      "tmdb_id": 272512,
+      "tmdb_type": "tv",
+      "tmdb_title": "Our Youth",
+      "tmdb_year": "2024",
+      "poster": "/wgjVCLLzDmH3Y5leC8mStrblhrG.jpg",
+      "backdrop": "/oWTWIOAH0sof449XFIwa3lgyFpS.jpg",
+      "overview": "Jin Minase, a dedicated student, finds his routine disrupted when he repeatedly encounters Hirukawa, a classmate from a rough neighborhood. Their unexpected interactions make Jin question his own life choices.",
+      "rating": 8.658,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:272512": {
+    "backdrop_path": "/oWTWIOAH0sof449XFIwa3lgyFpS.jpg",
+    "trailer": "https://www.youtube.com/watch?v=xBZWI7khwP8"
+  },
+  "lee dong wook|": [
+    "none",
+    null
+  ],
+  "death's game , doom at your service|": [
+    "none",
+    null
+  ],
+  "seo in guk, good partner|": [
+    "none",
+    null
+  ],
+  "nam ji hyun|": [
+    "none",
+    null
+  ],
+  "after school doctor|2024": [
+    "ok",
+    {
+      "tmdb_id": 271360,
+      "tmdb_type": "tv",
+      "tmdb_title": "After School Doctor",
+      "tmdb_year": "2024",
+      "poster": "/lc5SdhsxHwVBjuatJkXs0EbYvzC.jpg",
+      "backdrop": "/8ueIcC39li5WZrKOFdVgAd9DpfP.jpg",
+      "overview": "Makino, a paediatrician stuck working in an elementary school, annoys his colleagues with his bad attitude but everyone values his brilliant diagnoses.",
+      "rating": 7.3,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:271360": {
+    "backdrop_path": "/8ueIcC39li5WZrKOFdVgAd9DpfP.jpg",
+    "trailer": ""
+  },
+  "take me, i'm yours|2024": [
+    "none",
+    null
+  ],
+  "aaro -the all-domain anomaly resolution office|2024": [
+    "ok",
+    {
+      "tmdb_id": 261792,
+      "tmdb_type": "tv",
+      "tmdb_title": "AARO -All-domain Anomaly Resolution Office-",
+      "tmdb_year": "2024",
+      "poster": "/eyx0hdkEWfCHmhiWVcogKMd7hVD.jpg",
+      "backdrop": "/4N0j4LvqaSCryixxbO2SCusJMbW.jpg",
+      "overview": "A special investigative unit tackles everything from mysterious disappearances and shadowy figures to eerie supernatural phenomena.",
+      "rating": 6.9,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 0.95
+    }
+  ],
+  "details:tv:261792": {
+    "backdrop_path": "/4N0j4LvqaSCryixxbO2SCusJMbW.jpg",
+    "trailer": ""
+  },
+  "a matter of interpretation|2014": [
+    "ok",
+    {
+      "tmdb_id": 296769,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Matter of Interpretation",
+      "tmdb_year": "2015",
+      "poster": "/8bI2pqsJ32KF0U3fDZ1Sff0xrF9.jpg",
+      "backdrop": "/zVFaAppJ28Ty13B33tRt5bTLH3a.jpg",
+      "overview": "One winter day, nobody comes to see a play. One of the drama’s actresses becomes angry and leaves the theater. She goes to a park, drinks and meets people.",
+      "rating": 5.6,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:296769": {
+    "backdrop_path": "/zVFaAppJ28Ty13B33tRt5bTLH3a.jpg",
+    "trailer": "https://www.youtube.com/watch?v=mUothohqjpY"
+  },
+  "futureless things|2014": [
+    "ok",
+    {
+      "tmdb_id": 279662,
+      "tmdb_type": "movie",
+      "tmdb_title": "Futureless Things",
+      "tmdb_year": "2014",
+      "poster": "/75mDNqXRLNdcOTpsKLqcAyDBdPV.jpg",
+      "backdrop": "/sUtnvAaU9VmN53pex5FcjTiWBs8.jpg",
+      "overview": "The various faces of youth and people in an enclosed space of a convenience store for 12 hours.",
+      "rating": 6.3,
+      "genre_ids": [
+        18,
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:279662": {
+    "backdrop_path": "/sUtnvAaU9VmN53pex5FcjTiWBs8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=80pnfnPgumQ"
+  },
+  "set me free|2014": [
+    "ok",
+    {
+      "tmdb_id": 300498,
+      "tmdb_type": "movie",
+      "tmdb_title": "Set Me Free",
+      "tmdb_year": "2014",
+      "poster": "/6Oqk8KwMr89vEGObXmsEp6ZwBD.jpg",
+      "backdrop": "/i0MYidSB2sICFcJwK3KJVOxEojT.jpg",
+      "overview": "A teenage boy is nearly too old to stay at a children's home his father left him at – but he reaches a breaking point when his brother is left behind, too.",
+      "rating": 7.1,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "the gangs, the oscars, and the walking dead|2019": [
+    "ok",
+    {
+      "tmdb_id": 630453,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Gangs, the Oscars, and the Walking Dead",
+      "tmdb_year": "2019",
+      "poster": "/gv7LEjUmY4QpTpTX3t0xD05umKA.jpg",
+      "backdrop": "/1mooHV04xdvYIpQykpOsYC7iE9r.jpg",
+      "overview": "Two friends want to make a genre movie. However, there is not enough money. Therefore, besides their regular jobs as being flmmakers in the day time, they join the local gang in order to make extra petty cash at nights. One day, big boss is deeply favored by him.",
+      "rating": 5.4,
+      "genre_ids": [
+        80,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:630453": {
+    "backdrop_path": "/1mooHV04xdvYIpQykpOsYC7iE9r.jpg",
+    "trailer": ""
+  },
+  "kang mak|2024": [
+    "none",
+    null
+  ],
+  "pee mak remake pee mak kang mak|": [
+    "none",
+    null
+  ],
+  "made in china|2014": [
+    "none",
+    null
+  ],
+  "park ki woong|": [
+    "none",
+    null
+  ],
+  "action, romance, melodrama|": [
+    "none",
+    null
+  ],
+  "(tele copy right|": [
+    "none",
+    null
+  ],
+  "cr private )|": [
+    "none",
+    null
+  ],
+  "1122: for a happy marriage|2024": [
+    "ok",
+    {
+      "tmdb_id": 251824,
+      "tmdb_type": "tv",
+      "tmdb_title": "1122: For a Happy Marriage",
+      "tmdb_year": "2024",
+      "poster": "/pwoaUOL4NzFUNN0ODb2vdnRwkDM.jpg",
+      "backdrop": "/43lZHn0jJfYr44QvJEjTH7Fni3u.jpg",
+      "overview": "Ichiko and Otoya are happily married, despite not having sex for the last two years. The secret to their happiness is Otoya's affair with Mitsuki, which Ichiko approves. Everything is going well until Otoya rejects Ichiko's advances on the night of their seventh anniversary. In shock, Ichiko seeks advice from her friend who suggests she exercise her right to have a boyfriend of her own.",
+      "rating": 6.1,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:251824": {
+    "backdrop_path": "/43lZHn0jJfYr44QvJEjTH7Fni3u.jpg",
+    "trailer": ""
+  },
+  "the gift of your heart|2024": [
+    "ok",
+    {
+      "tmdb_id": 240772,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Gift of Your Heart",
+      "tmdb_year": "2024",
+      "poster": "/1TyfYxJzJNbtnKHwOVEyENsKoe9.jpg",
+      "backdrop": "/lfyZ9OFMCSUvQZ3q46w7CFNW4oK.jpg",
+      "overview": "When Aihara Ame was a high school student in Nagasaki, she wasn’t confident in herself due to her past. Asano Taiyo was a student attending the same school as Aihara Ame. He was the only person who talked to her brightly. With him, she was able to see her life positively for the first time in her life. She had feelings for him. After her graduation, she went to Tokyo to fulfill her dream of becoming a patissier without telling Asano Taiyo about her feelings for him.\n\nAfter 8 years, she returns to Nagasaki. One day, she meets Asano Taiyo, whom she has never forgotten, and is elated to see him again. An accident soon occurs, and Aihara Ame falls into deep despair. A man appears in front of her and introduces himself as a guide from the afterlife. He tells her that if she gives her heart to him, he will make a miracle for her.",
+      "rating": 9.2,
+      "genre_ids": [
+        18,
+        10765
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:240772": {
+    "backdrop_path": "/lfyZ9OFMCSUvQZ3q46w7CFNW4oK.jpg",
+    "trailer": ""
+  },
+  "lee dong wook stranger, sisyphus cho seung woo|": [
+    "none",
+    null
+  ],
+  "melting me softly, she would never know won jin-ah|": [
+    "none",
+    null
+  ],
+  "squid game s2 sl !!|": [
+    "none",
+    null
+  ],
+  "sl cast lee jung jae, lee byung hun, wi ha joon, gong yoo|": [
+    "none",
+    null
+  ],
+  "im si wan, kang ha neul, park sung hoon|": [
+    "none",
+    null
+  ],
+  "very ordinary couple|2013": [
+    "ok",
+    {
+      "tmdb_id": 180252,
+      "tmdb_type": "movie",
+      "tmdb_title": "Very Ordinary Couple",
+      "tmdb_year": "2013",
+      "poster": "/lLdDMgoxq7xuDzkJ2wgjjJUdtXF.jpg",
+      "backdrop": "/ftOAcyZtYA78ALvdilDGXvMoIt9.jpg",
+      "overview": "After a trivial quarrel, co-workers Dong-hee and Young decide to take a break from their relationship. But they realise that they still love each other as their attempts to find new partners fail.",
+      "rating": 5.986,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:180252": {
+    "backdrop_path": "/ftOAcyZtYA78ALvdilDGXvMoIt9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2lMiRr70tXA"
+  },
+  "sori: voice from the heart|2016": [
+    "ok",
+    {
+      "tmdb_id": 380254,
+      "tmdb_type": "movie",
+      "tmdb_title": "Sori: Voice from the Heart",
+      "tmdb_year": "2016",
+      "poster": "/ssSm8ZpOdKffynphV0z2ENYUNwm.jpg",
+      "backdrop": "/kckxCJXjj0yhUf4OO1Nt8MfgfSU.jpg",
+      "overview": "While desperately searching for his missing daughter, Hae-kwan comes across an AI satellite robot that remembers sounds from all over the world. Rejuvenated by the robot's abilities, Hae-kwan begins to track down his daughter's voice. As they continue their journey, they form an unforgettable bond.",
+      "rating": 6.7,
+      "genre_ids": [
+        18,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:380254": {
+    "backdrop_path": "/kckxCJXjj0yhUf4OO1Nt8MfgfSU.jpg",
+    "trailer": ""
+  },
+  "handsome guys the first responders|": [
+    "none",
+    null
+  ],
+  "gong seung yeon|": [
+    "none",
+    null
+  ],
+  "perfect game|2011": [
+    "ok",
+    {
+      "tmdb_id": 118469,
+      "tmdb_type": "movie",
+      "tmdb_title": "Perfect Game",
+      "tmdb_year": "2011",
+      "poster": "/mWJYtvAIvT9C6XCMNFVP8GT2SfD.jpg",
+      "backdrop": "/h5vli8v7ZIFe4Yoqrh3cLT2YJAp.jpg",
+      "overview": "During the 1980s when Korean baseball was at its finest, Choi Dong-won and Seon Dong-yeol had the best competition as the most famous rivals.",
+      "rating": 6.824,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:118469": {
+    "backdrop_path": "/h5vli8v7ZIFe4Yoqrh3cLT2YJAp.jpg",
+    "trailer": ""
+  },
+  "venus and mars|2007": [
+    "ok",
+    {
+      "tmdb_id": 59185,
+      "tmdb_type": "movie",
+      "tmdb_title": "Venus and Mars",
+      "tmdb_year": "2007",
+      "poster": "/eHDMsME9D3nZEeUad6biYswir6K.jpg",
+      "backdrop": "/sMMUcmzgxXClpR2fxzgOQfm7fTJ.jpg",
+      "overview": "A divorced husband and wife, instead of going their separate ways, dedicate their time and energy to taking revenge against each other.",
+      "rating": 6.0,
+      "genre_ids": [
+        10749,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:59185": {
+    "backdrop_path": "/sMMUcmzgxXClpR2fxzgOQfm7fTJ.jpg",
+    "trailer": ""
+  },
+  "no heaven, but love|2024": [
+    "ok",
+    {
+      "tmdb_id": 884139,
+      "tmdb_type": "movie",
+      "tmdb_title": "No Heaven, But Love.",
+      "tmdb_year": "2024",
+      "poster": "/a6bVq6qJMbkxeFMuoON6PkY7qqB.jpg",
+      "backdrop": "/6XQIukr8kNXr4NMNsFcekSi2Sds.jpg",
+      "overview": "1999— The Age of Apocalypse, where violence was rampant. In those days, nothing was easy. A story about the love and friendship of girls, which was hotter than any other summer... Joo-young and Ye-ji’s relationship is tender but ultimately feels like an impossible one.",
+      "rating": 7.75,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "score": 1.0
+    }
+  ],
+  "invisible us|2024": [
+    "ok",
+    {
+      "tmdb_id": 271236,
+      "tmdb_type": "tv",
+      "tmdb_title": "Invisible Us",
+      "tmdb_year": "2024",
+      "poster": "/vH21rdYAszif6MXFfrKKR6p1hPy.jpg",
+      "backdrop": "/dbo7oEl75Kv12qX8M3GTjftfj84.jpg",
+      "overview": "Realizing that a violent killer could be someone she went to high school with, a gossip reporter reconnects with her past to uncover the truth.",
+      "rating": 6.5,
+      "genre_ids": [
+        80,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:271236": {
+    "backdrop_path": "/dbo7oEl75Kv12qX8M3GTjftfj84.jpg",
+    "trailer": ""
+  },
+  "erewlng love|2024": [
+    "none",
+    null
+  ],
+  "watching|2019": [
+    "ok",
+    {
+      "tmdb_id": 585830,
+      "tmdb_type": "movie",
+      "tmdb_title": "Watching",
+      "tmdb_year": "2019",
+      "poster": "/vpKk8ARxhNVDna9Nx4JZamhAKOQ.jpg",
+      "backdrop": "/vPRPBcK9MMcL8UgHzeJWS2HDCIM.jpg",
+      "overview": "Young-woo is a career woman and a workaholic. One night, she is kidnapped by Joon-ho in the company's parking garage. Joon-ho works security for the building. Young-woo struggles to escape from Joon-ho.",
+      "rating": 6.0,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:585830": {
+    "backdrop_path": "/vPRPBcK9MMcL8UgHzeJWS2HDCIM.jpg",
+    "trailer": ""
+  },
+  "imdb ...... 6.5|": [
+    "none",
+    null
+  ],
+  "lee sung-min, kim sang-ho, jin kyung kwak si-yang|": [
+    "none",
+    null
+  ],
+  "the king's letters|2019": [
+    "ok",
+    {
+      "tmdb_id": 572988,
+      "tmdb_type": "movie",
+      "tmdb_title": "The King's Letters",
+      "tmdb_year": "2019",
+      "poster": "/cuYQgRziV15TjXqWRKFt2n0MXJU.jpg",
+      "backdrop": "/qn1tRfTtb4rPWwe5afILoomjAhx.jpg",
+      "overview": "In the 15th century, despite so many accomplishments he has made for the people, King Sejong, his biggest goal is still remaining; the invention of original letters that can be read and written by all the people. But courtiers who want to dominate the knowledge and the power, are against his will and discourage his belief. Frustrated King Sejong hears about a bonze Sinmi a phonogram expert, and secretly brings him in the palace.",
+      "rating": 7.105,
+      "genre_ids": [
+        36,
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:572988": {
+    "backdrop_path": "/qn1tRfTtb4rPWwe5afILoomjAhx.jpg",
+    "trailer": "https://www.youtube.com/watch?v=j4JFTIqrOv8"
+  },
+  "imdb... 6|": [
+    "none",
+    null
+  ],
+  "ma dong seok, kim young min, lee yi kyung, teo yoo, park so dam|": [
+    "none",
+    null
+  ],
+  "the president's barber|2004": [
+    "ok",
+    {
+      "tmdb_id": 38053,
+      "tmdb_type": "movie",
+      "tmdb_title": "The President's Barber",
+      "tmdb_year": "2004",
+      "poster": "/cu31e4jAyOkUWmFzEUvZ7gvp3A7.jpg",
+      "backdrop": "/cibGJ4cQZqlM7RJS5tHAiTNHcHc.jpg",
+      "overview": "A well-meaning but politically naive barber gets pulled into the inner circle of the South Korean dictator Park Chung-Hee, with rather baleful consequences for his hapless family. This sharp political satire covers roughly twenty years in South Korean political history, from the viewpoint of the barber's son.",
+      "rating": 7.071,
+      "genre_ids": [
+        36,
+        18,
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:38053": {
+    "backdrop_path": "/cibGJ4cQZqlM7RJS5tHAiTNHcHc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=mHFwNW0G1uY"
+  },
+  "two guys|2004": [
+    "ok",
+    {
+      "tmdb_id": 49290,
+      "tmdb_type": "movie",
+      "tmdb_title": "Two Guys",
+      "tmdb_year": "2004",
+      "poster": "/kaJH7dwyJYv86cKCSou6ODKNY0J.jpg",
+      "backdrop": "/q7v49vE4UViAqnXxwLK1udzKfG5.jpg",
+      "overview": "Hun is a famous Casanova who works as a part-time valet parker at a bar. He suffers from a huge amount of credit card debt, since he has spent money on his girls. Meanwhile, Hun's usurer hires Joong-tae to threaten Hun for getting his money back. One day, Hun and Joong-tae witness a murder scene, and they fall into the real trouble.",
+      "rating": 6.045,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:49290": {
+    "backdrop_path": "/q7v49vE4UViAqnXxwLK1udzKfG5.jpg",
+    "trailer": ""
+  },
+  "mrs. cop 2|2016": [
+    "none",
+    null
+  ],
+  "mrs.cop season 2|": [
+    "none",
+    null
+  ],
+  "season season 1 kim min jong|": [
+    "none",
+    null
+  ],
+  "2024 season2|": [
+    "none",
+    null
+  ],
+  "canola|2016": [
+    "ok",
+    {
+      "tmdb_id": 387886,
+      "tmdb_type": "movie",
+      "tmdb_title": "Canola",
+      "tmdb_year": "2016",
+      "poster": "/2pEgQwzWGhJY2Y41wNhPfwfcGMA.jpg",
+      "backdrop": "/ehkHx2e4aYfCXHTfMFnNZTwqXc6.jpg",
+      "overview": "A girl who went missing after an accident returns 10 years later and reunites with her grandmother.",
+      "rating": 7.897,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:387886": {
+    "backdrop_path": "/ehkHx2e4aYfCXHTfMFnNZTwqXc6.jpg",
+    "trailer": "https://www.youtube.com/watch?v=MJUnT6tzlYc"
+  },
+  "a vlrtuous buslness|2024": [
+    "none",
+    null
+  ],
+  "12:12 the day the point men hwang jung min connection|": [
+    "none",
+    null
+  ],
+  "love next door jung hae in 7|": [
+    "none",
+    null
+  ],
+  "mob psycho 100 season 3|2022": [
+    "none",
+    null
+  ],
+  "muhammad ali|": [
+    "ok",
+    {
+      "tmdb_id": 128907,
+      "tmdb_type": "tv",
+      "tmdb_title": "Muhammad Ali",
+      "tmdb_year": "2021",
+      "poster": "/yj3ddO67Am65Fi2TLmw81nMuYne.jpg",
+      "backdrop": "/o4wo385SkRVcq1sAAyp6M4beNvR.jpg",
+      "overview": "Muhammad Ali brings to life the iconic heavyweight boxing champion who became an inspiration to people everywhere.",
+      "rating": 8.06,
+      "genre_ids": [
+        99
+      ],
+      "score": 1.0
+    }
+  ],
+  "the greatest|2026": [
+    "ok",
+    {
+      "tmdb_id": 258989,
+      "tmdb_type": "tv",
+      "tmdb_title": "The Greatest",
+      "tmdb_year": "2026",
+      "poster": "/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
+      "backdrop": "/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+      "overview": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
+      "rating": 5.828,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:258989": {
+    "backdrop_path": "/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+    "trailer": "https://www.youtube.com/watch?v=RnRf-r-RdA4"
+  },
+  "spider-man 2|2004": [
+    "ok",
+    {
+      "tmdb_id": 558,
+      "tmdb_type": "movie",
+      "tmdb_title": "Spider-Man 2",
+      "tmdb_year": "2004",
+      "poster": "/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+      "backdrop": "/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+      "overview": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
+      "rating": 7.3,
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "score": 1.0
+    }
+  ],
+  "monster summer|2024": [
+    "ok",
+    {
+      "tmdb_id": 928480,
+      "tmdb_type": "movie",
+      "tmdb_title": "Monster Summer",
+      "tmdb_year": "2024",
+      "poster": "/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
+      "backdrop": "/sJL9R7V1VZcB7i6so6zrQSfYrWa.jpg",
+      "overview": "When a mysterious force begins to disrupt their big summer fun, Noah and his friends team up with a retired police detective to embark on a monstrous adventure to save their island.",
+      "rating": 6.3,
+      "genre_ids": [
+        12,
+        14,
+        9648,
+        27
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:928480": {
+    "backdrop_path": "/sJL9R7V1VZcB7i6so6zrQSfYrWa.jpg",
+    "trailer": "https://www.youtube.com/watch?v=totDR8MOWFk"
+  },
+  "a thousand words|2012": [
+    "ok",
+    {
+      "tmdb_id": 72358,
+      "tmdb_type": "movie",
+      "tmdb_title": "A Thousand Words",
+      "tmdb_year": "2012",
+      "poster": "/hSxVSMHrW3epffELvi2CC5XdFXb.jpg",
+      "backdrop": "/eec2tDpexGhAQOjwSno13PFP978.jpg",
+      "overview": "Jack McCall is a fast-talking literary agent, who can close any deal, any time, any way. He has set his sights on New Age guru Dr. Sinja for his own selfish purposes. But Dr. Sinja is on to him, and Jack’s life comes unglued after a magical Bodhi tree mysteriously appears in his backyard. With every word Jack speaks, a leaf falls from the tree and he realizes that when the last leaf falls, both he and the tree are toast. Words have never failed Jack McCall, but now he’s got to stop talking and conjure up some outrageous ways to communicate or he’s a goner.",
+      "rating": 6.1,
+      "genre_ids": [
+        18,
+        35,
+        14
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:movie:72358": {
+    "backdrop_path": "/eec2tDpexGhAQOjwSno13PFP978.jpg",
+    "trailer": "https://www.youtube.com/watch?v=BsohmWonrCg"
+  },
+  "we were liars|2025": [
+    "ok",
+    {
+      "tmdb_id": 215522,
+      "tmdb_type": "tv",
+      "tmdb_title": "We Were Liars",
+      "tmdb_year": "2025",
+      "poster": "/3RQoNwSkJkh92KL2TwpMlHP5FkT.jpg",
+      "backdrop": "/trSbjzHQlCxykhGfnS0JMgsGbCC.jpg",
+      "overview": "One year after a mysterious accident left her with amnesia, 17-year-old Cadence returns to Beechwood, an island off Martha's Vineyard, seeking answers. As three generations of the distinguished Sinclair family gather at their private summer utopia, no one will talk about the accident – neither her childhood friends \"The Liars\" nor her first love Gat, forcing her to uncover the truth herself.",
+      "rating": 0.0,
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "score": 1.0
+    }
+  ],
+  "details:tv:215522": {
+    "backdrop_path": "/trSbjzHQlCxykhGfnS0JMgsGbCC.jpg",
+    "trailer": "https://www.youtube.com/watch?v=uoMLuX42pCk"
+  }
 }

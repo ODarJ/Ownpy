@@ -984,5 +984,26 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/zakarasone/1654",
+    "raw_title": "Allegants (2016)",
+    "query": "Chicago",
+    "tmdb": {
+      "tmdb_id": 1574,
+      "tmdb_type": "movie",
+      "tmdb_title": "Chicago",
+      "tmdb_year": "2002",
+      "poster": "/3ED8cWCXY9zkx77Sd0N5qMbsdDP.jpg",
+      "backdrop": "/urzdsMoUGkyu033YV3IP1i8dl5k.jpg",
+      "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago.",
+      "rating": 7.137,
+      "genre_ids": [
+        35,
+        80,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]
