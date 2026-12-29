@@ -43048,5 +43048,41 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15114",
+    "raw_title": "🤩 ဖဲချပ်ကောင်းတွေနဲ့ကစားလို့ရတဲ့ M9 Shan Koe Mee အပြင်",
+    "query": "24 hrs",
+    "tmdb": {
+      "tmdb_id": 473032,
+      "tmdb_type": "movie",
+      "tmdb_title": "24 Hrs",
+      "tmdb_year": "2010",
+      "poster": "/5JDNbhFP2lC5JfJU9juZKhPaJX.jpg",
+      "backdrop": null,
+      "overview": "An innocent man gets mistaken to be the killer of a mafia don's brother. The don orders the man dead in 24 hours.",
+      "rating": 0.0,
+      "genre_ids": [],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15117",
+    "raw_title": "18+မို့အမြင်မသင့်တော်ရင်ကျော်သွားပေးကြပါ🙏",
+    "query": "viva max",
+    "tmdb": {
+      "tmdb_id": 66485,
+      "tmdb_type": "movie",
+      "tmdb_title": "Viva Max!",
+      "tmdb_year": "1969",
+      "poster": "/9FRqnAuDNKmMtESwv98RaGMLgsE.jpg",
+      "backdrop": "/8DpmFCxyNckvLtnXe3AMMGX5jao.jpg",
+      "overview": "In order to prove his greatness to his unimpressed girlfriend, Mexican general Max takes a group of men across the border and recaptures the Alamo - international hijinks ensue!",
+      "rating": 5.4,
+      "genre_ids": [
+        35
+      ],
+      "score": 1.0
+    }
   }
 ]
