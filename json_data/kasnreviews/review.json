@@ -43084,5 +43084,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15120",
+    "raw_title": "Beast",
+    "query": "Beast",
+    "tmdb": {
+      "tmdb_id": 1185344,
+      "tmdb_type": "movie",
+      "tmdb_title": "The Beast",
+      "tmdb_year": "2026",
+      "poster": "/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+      "backdrop": "/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
+      "overview": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
+      "rating": 5.011,
+      "genre_ids": [
+        28,
+        53
+      ],
+      "score": 0.71
+    }
+  },
+  {
+    "post_link": "https://t.me/kasnreviews/15124",
+    "raw_title": "Ek Tha Tiger",
+    "query": "Ek Tha Tiger",
+    "tmdb": {
+      "tmdb_id": 85985,
+      "tmdb_type": "movie",
+      "tmdb_title": "Ek Tha Tiger",
+      "tmdb_year": "2012",
+      "poster": "/uxBppXOYY2QKeBTHIQMxmgegJcz.jpg",
+      "backdrop": "/jM8C4mURyEkQorqyGF5wPFp4M5J.jpg",
+      "overview": "A top Indian agent is sent to observe the actions of a scientist but the mission complicates when he falls in love with the scientist's Pakistani caretaker.",
+      "rating": 6.2,
+      "genre_ids": [
+        28,
+        53,
+        10749
+      ],
+      "score": 1.0
+    }
   }
 ]
