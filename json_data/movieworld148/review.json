@@ -48100,5 +48100,45 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movieworld148/8321",
+    "raw_title": "😎 အမြဲရှုးနေလို အနိုင်ရလာဒ်ရှာနေတာဆိုရင် ဆာဗာလုံးဝမထိန်းတဲ့ \" ရွှေလက် \"ကိုလာခဲ့နော်  😎",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/movieworld148/8325",
+    "raw_title": "ဇာတ်လမ်းကတော့ အဏ္ဏဝါဗေဒ သုတေသနအဖွဲ့တစ်ခုဟာ ပစိဖိတ်သမုဒ္ဒရာရဲ့ အနက်ရှိုင်းဆုံးနေရာဖြစ်တဲ့ မာရီယာနာချောက်ကြီး (Mariana Trench) ရဲ့ အောက်ခြေအထိ ဆင်းပြီး စူးစမ်းလေ့လာကြရာကနေ စတာပေါ့။ အဲ့ဒီလို ဆင်းသွားရင်း",
+    "query": "(Mariana Trench)",
+    "tmdb": {
+      "tmdb_id": 1313513,
+      "tmdb_type": "movie",
+      "tmdb_title": "Mariana's Trench",
+      "tmdb_year": "2024",
+      "poster": "/g8J1xb9F9WqVUv74cZJ5UDY0jaX.jpg",
+      "backdrop": "/gAoOADuIfS5dx41GcFlhNeuJstT.jpg",
+      "overview": "Since her little brother Tim drowned in Trieste, Paula has lost the will to live. When she encounters old Helmut, a widower who wants to drive the ashes of his late wife to South Tyrol, she sees a way out – to go to Trieste and take her own life on Tim's birthday. But during the journey, an unexpected friendship develops with Helmut – and her lust for life is reborn.",
+      "rating": 7.3,
+      "genre_ids": [
+        35,
+        18,
+        12
+      ],
+      "score": 0.97
+    }
   }
 ]
