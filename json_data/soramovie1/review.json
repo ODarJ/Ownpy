@@ -9955,5 +9955,26 @@
       ],
       "score": 0.71
     }
+  },
+  {
+    "post_link": "https://t.me/soramovie1/9220",
+    "raw_title": "Act096",
+    "query": "Batman V Superman Dawn of Justice",
+    "tmdb": {
+      "tmdb_id": 209112,
+      "tmdb_type": "movie",
+      "tmdb_title": "Batman v Superman: Dawn of Justice",
+      "tmdb_year": "2016",
+      "poster": "/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+      "backdrop": "/tfAUzY0nnlBXoqdKR3vpkdqk5IN.jpg",
+      "overview": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City’s own formidable, forceful vigilante takes on Metropolis’s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs. And with Batman and Superman at war with one another, a new threat quickly arises, putting mankind in greater danger than it’s ever known before.",
+      "rating": 6.013,
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "score": 1.0
+    }
   }
 ]
