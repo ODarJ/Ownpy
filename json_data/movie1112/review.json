@@ -12208,5 +12208,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movie1112/10056",
+    "raw_title": "T-h-e C-h-a-m-p-s (2026)",
+    "query": "Marco",
+    "tmdb": {
+      "tmdb_id": 1186350,
+      "tmdb_type": "movie",
+      "tmdb_title": "Marco",
+      "tmdb_year": "2024",
+      "poster": "/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg",
+      "backdrop": "/a6RkQIOZ6wThQOEDv6lHsfH53hD.jpg",
+      "overview": "The adoptive son of the Adattu family, Marco, sets off on a ruthless quest for vengeance after his brother is brutally murdered, finding only betrayal, loss and unimaginable brutality at every step.",
+      "rating": 6.526,
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/movie1112/10057",
+    "raw_title": "Happy New Year ပါ ဘော်ဘော်တို‌့ရေ",
+    "query": "Happy New Year",
+    "tmdb": {
+      "tmdb_id": 1743298,
+      "tmdb_type": "movie",
+      "tmdb_title": "Happy New Year",
+      "tmdb_year": "",
+      "poster": "/6AfIg8eoBjyPcgGm0yfotbn82Ze.jpg",
+      "backdrop": "/rMyVdHgcX20MGiO77oiVU7Gc977.jpg",
+      "overview": "Romania, New Year's Eve, 2009  A woman arrives at a remote cabin in the mountains, where she must confront a painful memory from her recent past.",
+      "rating": 0.0,
+      "genre_ids": [
+        16,
+        14
+      ],
+      "score": 1.0
+    }
   }
 ]
