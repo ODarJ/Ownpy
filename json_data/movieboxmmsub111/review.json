@@ -14682,5 +14682,26 @@
       "genre_ids": [],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/movieboxmmsub111/8105",
+    "raw_title": "🔥 နေ့ရက်တိုင်းကို အထုတ်လက်နဲ့မပြတ်ချင်တဲ့ Player တို့ရှိကြလား?",
+    "query": "Player ?",
+    "tmdb": {
+      "tmdb_id": 82032,
+      "tmdb_type": "tv",
+      "tmdb_title": "Player",
+      "tmdb_year": "2018",
+      "poster": "/jURS8h0iiifH348g8FTJVD4VCXC.jpg",
+      "backdrop": "/d4GcNpwpyDjPhWWXmHj56SYywyx.jpg",
+      "overview": "The story about the revenge of four talented individuals in their respective fields who create an elite team to solve crimes.",
+      "rating": 7.8,
+      "genre_ids": [
+        80,
+        10759,
+        18
+      ],
+      "score": 1.0
+    }
   }
 ]

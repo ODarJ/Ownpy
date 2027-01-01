@@ -57635,5 +57635,44 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/36607",
+    "raw_title": "📌ငွေကြေးပိုင်းမှာ ဖြင့်▶️",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/lhnmovieworld/36629",
+    "raw_title": "🧡 Happy New Year 😚",
+    "query": "Happy New Year",
+    "tmdb": {
+      "tmdb_id": 1743298,
+      "tmdb_type": "movie",
+      "tmdb_title": "Happy New Year",
+      "tmdb_year": "",
+      "poster": "/6AfIg8eoBjyPcgGm0yfotbn82Ze.jpg",
+      "backdrop": "/rMyVdHgcX20MGiO77oiVU7Gc977.jpg",
+      "overview": "Romania, New Year's Eve, 2009  A woman arrives at a remote cabin in the mountains, where she must confront a painful memory from her recent past.",
+      "rating": 0.0,
+      "genre_ids": [
+        16,
+        14
+      ],
+      "score": 1.0
+    }
   }
 ]

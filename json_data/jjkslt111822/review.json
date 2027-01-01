@@ -37576,5 +37576,46 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/jjkslt111822/6907",
+    "raw_title": "📌ငွေကြေးပိုင်းမှာ ဖြင့်▶️",
+    "query": "Telegram",
+    "tmdb": {
+      "tmdb_id": 612813,
+      "tmdb_type": "movie",
+      "tmdb_title": "Telegram",
+      "tmdb_year": "2001",
+      "poster": "/3pR3Ob7XVGfcrh8Hbtnwywd1XHd.jpg",
+      "backdrop": "/81PPHe35pYryAAffpGqccrBa2vl.jpg",
+      "overview": "In Jakarta, a young journalist struggling to escape from the confines of familiar obligations, receives a telegram informing him that his mother is dying.",
+      "rating": 10.0,
+      "genre_ids": [
+        18
+      ],
+      "score": 1.0
+    }
+  },
+  {
+    "post_link": "https://t.me/jjkslt111822/6908",
+    "raw_title": "Synopsis",
+    "query": "Sell Your Haunted House",
+    "tmdb": {
+      "tmdb_id": 121695,
+      "tmdb_type": "tv",
+      "tmdb_title": "Sell Your Haunted House",
+      "tmdb_year": "2021",
+      "poster": "/iHjLfJScdNrFWXd15nZfsqHgkNx.jpg",
+      "backdrop": "/g6whHuSMRui7vh2xqy8ujv0NkZY.jpg",
+      "overview": "A real estate agent who rids haunted buildings of vengeful ghosts, partners with a con man to solve a 20-year-old case that is close to her heart.",
+      "rating": 7.2,
+      "genre_ids": [
+        18,
+        35,
+        10765,
+        9648
+      ],
+      "score": 1.0
+    }
   }
 ]

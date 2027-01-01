@@ -12895,5 +12895,26 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/channelA2004/8876",
+    "raw_title": "Doctor X: Gekai Dai..mon Mic..hiko Special (2024)",
+    "query": "Doctor-X",
+    "tmdb": {
+      "tmdb_id": 3574,
+      "tmdb_type": "movie",
+      "tmdb_title": "Doctor X",
+      "tmdb_year": "1932",
+      "poster": "/z8hlncTkxO58t5KAvNRTXnm29Ii.jpg",
+      "backdrop": "/qNRBstFGcLro5sdbgdcaTpVoLf7.jpg",
+      "overview": "A wisecracking reporter investigates the cannibalistic 'Moon Killer' murders tied to a medical academy, culminating in a chilling reenactment experiment.",
+      "rating": 6.0,
+      "genre_ids": [
+        27,
+        53,
+        9648
+      ],
+      "score": 0.93
+    }
   }
 ]
