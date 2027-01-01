@@ -16799,5 +16799,27 @@
       ],
       "score": 1.0
     }
+  },
+  {
+    "post_link": "https://t.me/rickcinema/13307",
+    "raw_title": "Asterix The Secret Of The Magic Potion Astérix Le Secret De La Potion (2018)",
+    "query": "Asterix The Secret Of The Magic Potion Ast rix Le Secret De La Potion",
+    "tmdb": {
+      "tmdb_id": 527729,
+      "tmdb_type": "movie",
+      "tmdb_title": "Asterix: The Secret of the Magic Potion",
+      "tmdb_year": "2018",
+      "poster": "/5OvHpzWXBzOvgZwOoUsqNSouSwy.jpg",
+      "backdrop": "/9cPMIuB2tv4IP0LbeNhrK5OyDy5.jpg",
+      "overview": "Following a fall during mistletoe picking, Druid Getafix decides that it is time to secure the future of the village. Accompanied by Asterix and Obelix, he undertakes to travel the Gallic world in search of a talented young druid to transmit the Secret of the Magic Potion.",
+      "rating": 6.849,
+      "genre_ids": [
+        10751,
+        16,
+        35,
+        12
+      ],
+      "score": 0.71
+    }
   }
 ]
